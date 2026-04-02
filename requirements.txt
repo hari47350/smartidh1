@@ -1,0 +1,65 @@
+# --- Core ---
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+requests
+
+# --- AI / ML / Embeddings ---
+chromadb
+sentence-transformers
+torch
+mlflow
+groq
+
+# --- Document & OCR ---
+pytesseract
+Pillow
+opencv-python
+numpy
+pdfplumber
+PyMuPDF
+python-docx
+python-pptx
+beautifulsoup4
+lxml
+pandas
+odfpy
+pypandoc
+
+# --- Text Preprocessing ---
+pyspellchecker
+regex
+
+# --- Storage & Database ---
+pymongo
+python-dotenv
+boto3
+
+# --- Auth ---
+bcrypt
+python-jose[cryptography]
+
+# --- Scheduler ---
+apscheduler
+
+# --- Additional utilities ---
+pdf2image
+
+# --- Testing ---
+pytest
+pytest-cov
+
+# --- Optional: PaddleOCR (install separately) ---
+# paddleocr
+# paddlepaddle
+
+# --- Monitoring (optional) ---
+# prometheus-client
+# watchdog
+
+groq==0.3.0
+pydantic==2.5.0
+tenacity==8.2.3
+httpx==0.25.1
+python-dotenv==1.0.0

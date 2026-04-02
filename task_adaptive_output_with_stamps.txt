@@ -1,0 +1,3661 @@
+--- Page 1 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+Tirumala Tirupati Devasthanams:: Tirupati
+Information Technology Department
+e-Tendering
+STANDARD BID DOCUMENT
+
+--- Page 1 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+Tirumala Tirupati Devasthanams:: Tirupati
+Information Technology Department
+e-Tendering
+STANDARD BID DOCUMENT
+
+--- Page 2 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+I N D E X
+No Details Page
+No.
+1. Notice Inviting Tender (NIT) 3
+Eligibility Criteria 4
+2.
+Instructions to Tenderers. 4
+3.
+3.1 Procedure for bid submission 4
+3.2 General Instructions 7
+3.3 Tender Document 8
+3.4 Preparation of Tenders 9
+3.5 Submission of Tenders 10
+3.6 Tender Opening and Evaluation. 11
+3.7 Award of Contract. 12
+4. General Terms And Conditions of Contract 14
+5. General (Commercial) Conditions of Contract 16
+6. SCOPE OF WORK 17
+7. ANNEXURE
+Annexure   I: Checklist to Accompany the Tender 21
+Annexure-II: Proforma Bank Guarantee for 22
+Additional Security Deposit.
+Annexure   III:
+a. Proforma Bank Guarantee for EMD 23
+b. Proforma Bank Guarantee for Total EMD 24
+8. SCHEDULE   A (PRICE BID) 25
+Declaration 26
+
+--- Page 2 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+INDEX
+No.
+paves
+2.
+| _3.3TenderDocument
+| __-3.4PreparationofTenders tiCidC DD
+4. |General Terms And Conditions of Contract | 14
+'6./|SCOPE OF WORK  ess (i ; Cdr
+7. |ANNEXURE
+Annexure - I: Checklist to Accompany the Tender 21
+Annexure-II: Proforma Bank Guarantee for| 22
+Additional Security Deposit.
+Annexure - Ill:
+a. Proforma Bank Guarantee for EMD 23
+b. Proforma Bank Guarantee for Total EMD 24
+'8./|SCHEDULE-A (PRICE BID)  i; S
+| |Declaration
+
+--- Page 3 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+TIRUMALA TIRUPATI DEVASTHANAMS
+INFORMATION TECHNOLOGY DEPARTMENT
+*** *** ***
+1. NOTICE INVITING TENDERS (NIT)
+1. DEPARTMENT : IT Department
+NAME
+2. CIRCLE : IT, TTD, TIRUPATI
+3. NIT NUMBER : 11 /EDPM/TTD/TPT/2025-26
+4. NAME OF WORK : Procurement of AI Chatbot in Tirumala
+Tirupati Devasthanams.
+5. ESTIMATE : Open tender
+CONTRACT
+VALUE
+6. PERIOD OF : Three years
+COMPLETION
+7. FORM OF : TENDER WISE
+CONTRACT AND
+CLASS OF
+CONTRACT
+8. BIDDING TYPE : e-tender
+9. BID CALL NO. : 1st call
+10. TRANSACTION : Will be generated while bidding and
+FEE PAYABLE accordingly the Bidder has to pay
+TO The M. D,
+APTS, Hyderabad
+11. EMD/BID : Rs. 50,000/- (Rupees Fifty Thousands
+SECURITY Only) (drawn on/or after the date of
+tender notice). EMD shall be mandatorily
+paid in the shape of BG (Valid for 6 Months) /
+on line payment made in e-procurement
+platform, in favour of Executive Officer, TTD,
+Tirupati. (Any other mode of payment will be
+summarily rejected).
+12. EMD/BID : E. O., TTD, Tirupati.
+SECURITY DD
+PAYABLE TO
+13. BID DOCUMENT : 18.06.2025 from 5.00 P. M.
+DOWNLOADING
+START DATE
+13aPRE BID 24.06.2025 at 3.30 PM.
+MEETING
+14. BID DOCUMENT : 05.07.2025 from 1.00 P. M.
+DOWNLOADING
+END DATE
+15. LAST DATE AND
+
+--- Page 3 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+TIRUMALA TIRUPATI DEVASTHANAMS
+INFORMATION TECHNOLOGY DEPARTMENT
+2KKOK OKOKOK OKOKK
+1. NOTICE INVITING TENDERS (NIT)
+eee eee
+NAME
+(2. CIRCLE [| IT, TTD, TIRUPATI. SSS
+|3. |NITNUMBER |:| 11 /EDPM/TTD/TPT/2025-26
+4. |INAME OF WORK }:| Procurement of AI Chatbot in Tirumala
+2S swat evesthanams
+9. JESTIMATE Open tender
+eee
+VALUE
+PERIOD OF Three years
+SJeompuetion [TP
+7. [FORM OF TENDER WISE
+CLASS OF
+CONTRACT
+|8.|BIDDINGTYPE || e-tender
+9.|BIDCALLNO. |: Istcalh
+10./TRANSACTION Will be generated while bidding and
+FEE PAYABLE accordingly the Bidder has to pay
+TO The M. D,
+APTS, Hyderabad
+11. J/EMD/BID Rs. 50,000/- (Rupees Fifty Thousands
+SECURITY Only) (drawn on/or after the date of
+tender notice). EMD shall be mandatorily
+paid in the shape of BG (Valid for 6 Months) /
+on line payment made in e-procurement
+platform, in favour of Executive Officer, TTD,
+Tirupati. (Any other mode of payment will be
+Summarily rejected).
+eere en
+SECURITY DD
+PAYABLE TO
+13.; BID DOCUMENT |:| 18.06.2025 from 5.00 P. M.
+ee
+START DATE
+MMeeninc || seo 2O2ERSOPM
+MEETING
+14./BID DOCUMENT |:| 05.07.2025 from 1.00 P. M.
+a
+END DATE
+15./LAST DATE AND
+
+--- Page 4 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+TIME FOR : 05.07.2025 from 3.00 P. M.
+RECEIPT OF
+BIDS
+16. BID VALIDITY : 90 days
+17. PRE : 05.07.2025 from 4.00 P. M.
+QUALIFICATION/
+TECHNICAL BID
+OPENING DATE
+18. COMMERCIAL : 06.07.2025 from 4.00 P. M.
+BID OPENING
+DATE
+19. OFFICER : Dy GM(IT), TTD, Tirupati.
+INVITING BIDS
+20. BID OPENING Dy GM(IT), TTD, Tirupati.
+AUTHORITY
+21. ADDRESS O/o the EDP Manager, Room No.313, 2nd
+floor TTD. Admn. Building, K. T. Road,
+Tirupati. Chittoor Dt., A. P., India.
+22. CONTACT 0877-2264544, 0877-2264129
+DETAILS
+23. e-mail dygmit. ttd@tirumala. org
+edpmproc. ttd@tirumala. org
+aee1edpm. ttd@tirumala. org
+TIRUMALA TIRUPATI DEVASTHANAMS, TIRUPATI
+2. ELIGIBILITY CRITERIA:
+The tenderer should fulfil the following eligibility criteria to
+participate in the tender:
+A. The Bidder as a legal entity, must be incorporated and
+registered in India under the Indian Companies Act 1956
+and should have been in operations in Inida for minimum of
+Five (5) years.
+B. The Bidder should have experience in designing, developing,
+implementing, and maintaining an AI-based, NLP-powered
+
+--- Page 4 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+TIME FOR 7} 05.07.2025 from 3.00 P. M.
+RECEIPT OF
+BIDS
+16.|BID VALIDITY |: 90days
+ae
+QUALIFICATION/
+TECHNICAL BID
+OPENING DATE
+pres ee
+BID OPENING
+DATE
+MTinvitine sips [| YSN EP BN
+INVITING BIDS
+20./BID OPENING Dy GM(IT), TTD, Tirupati.
+Sfaurnoniry || CME EP BN
+21.|ADDRESS O/o the EDP Manager, Room No.313, 2nd
+Te Eee =
+Tirupati. Chittoor Dt., A. P., India.
+perans || eh eee
+DETAILS
+23.\e-mail dygmit. ttd@tirumala. org
+edpmproc. ttd@tirumala. org
+aeeledpm. ttd@tirumala. org
+TIRUMALA TIRUPATI DEVASTHANAMS, TIRUPATI
+
+2. ELIGIBILITY CRITERIA:
+
+The tenderer should fulfil the following eligibility criteria to
+participate in the tender:
+
+A. The Bidder as a legal entity, must be incorporated and
+registered in India under the Indian Companies Act 1956
+and should have been in operations in Inida for minimum of
+Five (5) years.
+
+B. The Bidder should have experience in designing, developing,
+implementing, and maintaining an AI-based, NLP-powered
+
+--- Page 5 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+chatbot solution in India. In this regard, the bidder must
+have successfully executed single / multiple Chatbot
+implementations worth of not less than Rupees fifty lakhs,
+for a Government / PSU / reputed private organisation in
+India, for which satisfactory completion certificate from the
+Competent Authority has to be submitted.
+C. The Bidder should have turnover of at least Rs. 100.00 Lakh in any
+one year of the last three financial years i. e., 2022 23, 2023 24,
+and 2024 25. Copies of the proof should be enclosed.
+D. The Bidder shall be ISO Certified for quality with ISO 27001:2013
+& ISO 20000-1:2018.
+E. The Bidder shall provide authorisation by offered Cloud Service
+Provider (CSP) to participate in the tender for services. The
+offered Cloud Service Provider should be compliant with CSP
+qualifying criteria mentioned in Annexure-IV and shall enclose the
+following documents pertaining to the Cloud Service Provider.
+i. Certificate of Incorporation and GST Registration Certificate of the
+Cloud Service Provider.
+ii. CSP must have experience of provisioning cloud for 10 years for
+Private/PSU/Central or State Govt. Proof of work orders and
+satisfactory performance certificate from clients shall be enclosed.
+iii. CSP Empanelment Certificate by Ministry of Electronics and
+Information Technology (MeitY).
+iv. Data Centre Tier III Certificate, certified under TIA942 or Uptime
+Institution certification.
+v. CSP should maintain relevant security standards viz., ISO/IEC
+27001, ISO/IEC 27017, ISO/IEC 27018 and proof of relevant
+certificates shall be enclosed.
+vi. The CSP should not be black listed by Private/PSU/Central or State
+Govt. Letter from authorized signatory on the letter head of CSP
+regarding non-black listing shall be enclosed.
+F. The Bidder must have valid Registration of GST and PAN. Copies of
+the same should be enclosed.
+G. The Bidder should submit/give declaration stating that they are not
+debarred/blacklisted by any State Government, Central
+Government, Central & State Govt.
+Undertakings/enterprises/Organizations and by any other Quasi
+Government bodies/Organizations in India for non-satisfactory
+performance, corrupt & Fraudulent or any other unethical
+
+--- Page 5 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+chatbot solution in India. In this regard, the bidder must
+have  successfully executed single / multiple Chatbot
+implementations worth of not less than Rupees fifty lakhs,
+for a Government / PSU / reputed private organisation in
+India, for which satisfactory completion certificate from the
+Competent Authority has to be submitted.
+
+C. The Bidder should have turnover of at least Rs. 100.00 Lakh in any
+one year of the last three financial years i. e., 2022-23, 2023-24,
+and 2024-25. Copies of the proof should be enclosed.
+
+D. The Bidder shall be ISO Certified for quality with ISO 27001:2013
+& ISO 20000-1:2018.
+
+E. The Bidder shall provide authorisation by offered Cloud Service
+Provider (CSP) to participate in the tender for services. The
+offered Cloud Service Provider should be compliant with CSP
+qualifying criteria mentioned in Annexure-IV and shall enclose the
+following documents pertaining to the Cloud Service Provider.
+
+|. Certificate of Incorporation and GST Registration Certificate of the
+Cloud Service Provider.
+
+li. CSP must have experience of provisioning cloud for 10 years for
+Private/PSU/Central or State Govt. Proof of work orders and
+Satisfactory performance certificate from clients shall be enclosed.
+
+ili. CSP Empanelment Certificate by Ministry of Electronics and
+Information Technology (MeitY).
+
+iv. Data Centre Tier III Certificate, certified under TIA942 or Uptime
+Institution certification.
+
+v. CSP should maintain relevant security standards viz., ISO/IEC
+27001, ISO/IEC 27017, ISO/IEC 27018 and proof of relevant
+certificates shall be enclosed.
+
+vi. The CSP should not be black listed by Private/PSU/Central or State
+Govt. Letter from authorized signatory on the letter head of CSP
+regarding non-black listing shall be enclosed.
+
+F. The Bidder must have valid Registration of GST and PAN. Copies of
+the same should be enclosed.
+
+G. The Bidder should submit/give declaration stating that they are not
+debarred/blacklisted by any State Government, Central
+Government, Central Si state Govt.
+Undertakings/enterprises/Organizations and by any other Quasi
+Government bodies/Organizations in India for non-satisfactory
+performance, corrupt & Fraudulent or any other unethical
+
+--- Page 6 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+business practices.
+If the Bidder is debarred/ blacklisted as mentioned above, such
+bidder becomes ineligible to participate in the bidding process. Incase of any concealing of information relating to blacklisting or
+pending of cases as mentioned above or submission of fake
+information/fake documents, TTD reserves the right to cancel the
+work order/contract allotted, apart from forfeiting TTD reserves
+the right further to take penal action on the bidder.
+H. The Bidder should produce Liquid assets and / or credit facilities of
+not less than Rs. 35.00 Lakh (Credit facility / letter of credits /
+Solvency certificates from Nationalized Banks or any scheduled
+commercial bank etc). The solvency certificate should Not older
+than one year from the date of bid submission and should have the
+validity sufficiently beyond the date of tender.
+I. EMD for an amount of Rs. 50,000/- (Rupees Fifty Thousands
+only) (drawn on/or after the date of tender notice). EMD shall be
+mandatorily paid in the shape of BG (Valid for 6 Months) / on line
+payment made in e-procurement platform, in favour of Executive
+Officer, TTD, Tirupati. (Any other mode of payment will be
+summarily rejected). Copy of the same should be enclosed.
+Note : Relevant documents in support of above should be
+furnished.
+2.1 Pre-bid meeting and clarification Requests by
+Tenderer
+The details presented in this Tender Document have been
+compiled with all reasonable care. However, it is the
+Tenderer s responsibility to ensure that the information
+provided is adequate, clearly understood and it includes all
+documents as per the index.
+Tenderer shall examine the Tender Document thoroughly in
+all respects and if any conflict, discrepancy, error or
+omission is observed, Tenderer may request clarification in
+the pre-bid meeting.
+Pre-bid meeting will be held at the office of the Dy. GM(IT),
+TTD Admin Building, Tirupati on 24.06.2025 at 3.30PM. All
+the tenderers should attend the same duly submitting their
+points which require clarification in writing by 24.06.2025.
+The queries received within due date will only be considered.
+Clarifications furnished in the pre-bid meeting will be the
+part of the bid document.
+
+--- Page 6 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+
+business practices.
+
+If the Bidder is debarred/ blacklisted as mentioned above, such
+
+bidder becomes ineligible to participate in the bidding process. Incase of any concealing of information relating to blacklisting or
+
+pending of cases as mentioned above or submission of fake
+information/fake documents, TTD reserves the right to cancel the
+
+work order/contract allotted, apart from forfeiting TTD reserves
+
+the right further to take penal action on the bidder.
+
+H. The Bidder should produce Liquid assets and / or credit facilities of
+not less than Rs. 35.00 Lakh (Credit facility / letter of credits /
+Solvency certificates from Nationalized Banks or any scheduled
+commercial bank etc). The solvency certificate should Not older
+than one year from the date of bid submission and should have the
+validity sufficiently beyond the date of tender.
+
+l EMD for an amount of Rs. 50,000/- (Rupees Fifty Thousands
+only) (drawn on/or after the date of tender notice). EMD shall be
+mandatorily paid in the shape of BG (Valid for 6 Months) / on line
+payment made in e-procurement platform, in favour of Executive
+Officer, ITD, Tirupati. (Any other mode of payment will be
+Summarily rejected). Copy of the same should be enclosed.
+
+Note : Relevant documents in support of above should be
+
+furnished.
+
+2.1 Pre-bid meeting and clarification Requests by
+
+Tenderer
+The details presented in this Tender Document have been
+compiled with all reasonable care. However, it is the
+Tenderer s responsibility to ensure that the information
+provided is adequate, clearly understood and it includes all
+documents as per the index.
+Tenderer shall examine the Tender Document thoroughly in
+all respects and if any conflict, discrepancy, error or
+omission is observed, Tenderer may request clarification in
+the pre-bid meeting.
+Pre-bid meeting will be held at the office of the Dy. GM(IT),
+TTD Admin Building, Tirupati on 24.06.2025 at 3.30PM. All
+the tenderers should attend the same duly submitting their
+points which require clarification in writing by 24.06.2025.
+The queries received within due date will only be considered.
+Clarifications furnished in the pre-bid meeting will be the
+part of the bid document.
+
+--- Page 7 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+The minutes of the pre-bid meeting will be communicated to
+all the tenderers who participate in the pre-bid meeting (by
+e-mail only). Also, a copy of the same will be published as
+corrigendum in the TTD Website www. tirumala. org. The
+minutes of the pre-bid meeting shall be submitted along with
+bid document duly signed in all pages, failing which, the
+tenders are liable for rejection. Not attending the meeting
+does not relieve the tenderers from the decisions taken at the
+pre-bid meeting.
+The response to queries / clarifications of the tenderers shall
+not form part of Tender Document unless issued as an
+Amendment/Addendum.
+3.0 INSTRUCTION TO TENDERERS:
+3.1 PROCEDURE FOR BID SUBMISSION:
+3.1.1 The bidder shall submit his response through Bid submission
+to the tender on eProcurement platform at
+www. apeprocurement. gov. in by following the procedure
+given below. The bidder would be required to register on the eprocurement market place www. apeprocurement. gov. in or
+https://tender. apeprocurement. gov. in and submit their bids
+online. Offline bids shall not be entertained by the Tender
+Inviting Authority for the tenders published in AP eprocurement platform.
+3.1.2 The bidders shall submit their eligibility and qualification
+details, Technical bid, Financial bid etc., in the online standard
+formats displayed in AP eProcurement web site. The bidders
+shall upload the scanned copies of all the relevant certificates,
+documents etc., in support of their eligibility criteria/technical
+bids and other certificate/documents in the eProcurement web
+site. The bidder shall sign on the statements, documents,
+certificates, uploaded by him, owning responsibility for their
+correctness/authenticity. The bidder shall attach all the
+required documents for the specific tender after uploading the
+same during the bid submission as per the tender notice and
+bid document.
+3.1.3 Registration with eProcurement platform: For registration and
+online bid submission bidders may contact HELP DESK of M/s
+APTS, www. apeprocurement. gov. in or
+https://tender. apeprocurement. gov. in.
+3.1.4 Digital Certificate authentication: The bidder shall authenticate
+the bid with his Digital Certificate for submitting the bid
+electronically on eProcurement platform and the bids not
+authenticated by digital certificate of the bidder will not be accepted
+on the eProcurement platform.
+For obtaining Digital Signature Certificate, you may please
+Contact: Andhra Pradesh Technology Services Limited, (A. P.
+State Government Undertaking) , 3rd Floor, R&B Building,
+
+--- Page 7 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+The minutes of the pre-bid meeting will be communicated to
+all the tenderers who participate in the pre-bid meeting (by
+e-mail only). Also, a copy of the same will be published as
+corrigendum in the TTD Website www. tirumala. org. The
+minutes of the pre-bid meeting shall be submitted along with
+bid document duly signed in all pages, failing which, the
+tenders are liable for rejection. Not attending the meeting
+does not relieve the tenderers from the decisions taken at the
+pre-bid meeting.
+
+The response to queries / clarifications of the tenderers shall
+not form part of Tender Document unless issued as an
+Amendment/Addendum.
+
+3.0 INSTRUCTION TO TENDERERS:
+
+3.1 PROCEDURE FOR BID SUBMISSION:
+
+3.1.1 The bidder shall submit his response through Bid submission
+to the tender on eProcurement platform at
+www. apeprocurement. gov. in by following the procedure
+given below. The bidder would be required to register on the eprocurement market place www. apeprocurement. gov. in or
+https://tender. apeprocurement. gov. in and submit their bids
+online. Offline bids shall not be entertained by the Tender
+Inviting Authority for the tenders published in AP eprocurement platform.
+
+3.1.2 The bidders shall submit their eligibility and qualification
+details, Technical bid, Financial bid etc., in the online standard
+formats displayed in AP eProcurement web site. The bidders
+Shall upload the scanned copies of all the relevant certificates,
+documents etc., in support of their eligibility criteria/technical
+bids and other certificate/documents in the eProcurement web
+site. The bidder shall sign on the statements, documents,
+certificates, uploaded by him, owning responsibility for their
+correctness/authenticity. The bidder shall attach all the
+required documents for the specific tender after uploading the
+Same during the bid submission as per the tender notice and
+bid document.
+
+3.1.3 Registration with eProcurement platform: For registration and
+online bid submission bidders may contact HELP DESK of M/s
+APTS, www. apeprocurement. gov. in or
+https://tender. apeprocurement. gov. in.
+
+3.1.4 Digital Certificate authentication: The bidder shall authenticate
+the bid with his Digital Certificate for submitting the bid
+electronically on eProcurement platform and the bids _ not
+authenticated by digital certificate of the bidder will not be accepted
+on the eProcurement platform.
+
+For obtaining Digital Signature Certificate, you may please
+Contact: Andhra Pradesh Technology Services Limited, (A. P.
+state Government Undertaking) , 3rd Floor, R&B Building,
+
+--- Page 8 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+M. G. Road, Labbipet , Vijayawada, Andhra Pradesh, Pin Code
+520010 , Tel:0866-2468108, 2468000 E-mail :
+md_apts@ap. gov. in, Website: https: // www. apts. gov. in
+(GSTNo:37AABCA7630E3ZW).
+(OR)
+The bidder may contact Registration Authorities of any
+Certifying Authorities in India. The list of CAs are available by
+clicking the link "https:
+//tender. apeprocurement. gov. in/Digital
+Certificate/signature. html".
+3.1.5 Hard copies:
+i) Vide ref. G. O. Ms. No.174, I&CAD dept dated:1-9-2008,
+submission of original hard copies of the uploaded scanned
+copies of BG towards EMD by participating bidders to the
+tender inviting authority before the opening of the price bid is
+dispensed forthwith.
+ii) All the bidders shall invariably upload the scanned copies of
+ONLINE PAYMENT RECEIPT in eProcurement system and this
+will be the primary requirement to consider the bid responsive.
+iii) The department shall carry out the technical evaluation
+solely based on the uploaded certificates/documents, ONLINE
+PAYMENT RECEIPT towards EMD in the eProcurement system
+and open the price bids of the responsive bidders.
+iv) The department will notify the successful bidder for
+submission of original hardcopies of all the uploaded
+documents, prior to entering into agreement.
+v) The successful bidder shall invariably furnish the original
+Certificates/Documents of the uploaded scan copies to the
+Tender Inviting Authority before entering into agreement,
+either personally or through courier or post and the receipt of
+the same within the stipulated date shall be the responsibility of
+the successful bidder. The department will not take any
+responsibility for any delay in receipt/non-receipt of
+Certificates/Documents from the successful bidder before the
+stipulated time. On receipt of documents, the department shall
+ensure the genuinety of all certificates/documents uploaded by
+the bidder in eProcurement system. In support of the
+qualification criteria before concluding the agreement.
+3.1.6 The GO. Ms. No. 174 -I&CAD dated: 1-9-2008 Deactivation of
+Bidders
+If any successful bidder fails to submit the original hard copies
+of uploaded certificates/documents, BG towards EMD within
+stipulated time or if any variation is noticed between the
+uploaded documents and the hardcopies submitted by the
+bidder, as the successful bidder will be suspended from
+participating in the tenders on eProcurement platform for a
+period of 3 years. The eProcurement system would deactivate
+the user ID of such defaulting bidder based on the
+
+--- Page 8 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+M. G. Road, Labbipet , Vijayawada, Andhra Pradesh, Pin Code -
+520010 ; Tel:0866-2468108, 2468000 E-mail
+md apts@ap. gov. in, Website: https: // www. apts. gov. in
+(GSTNo:37AABCA7630E3ZW).
+
+(OR)
+The bidder may contact Registration Authorities of any
+Certifying Authorities in India. The list of CAs are available by
+clicking the link "https:
+//tender. apeprocurement. gov. in/Digital
+Certificate/signature. html".
+3.1.5 Hard copies:
+1) Vide ref. G. O. Ms. No.174, I&CAD dept dated:1-9-2008,
+Submission of original hard copies of the uploaded scanned
+copies of BG towards EMD by participating bidders to the
+tender inviting authority before the opening of the price bid is
+dispensed forthwith.
+ii) All the bidders shall invariably upload the scanned copies of
+ONLINE PAYMENT RECEIPT in eProcurement system and this
+will be the primary requirement to consider the bid responsive.
+iii) The department shall carry out the technical evaluation
+solely based on the uploaded certificates/documents, ONLINE
+PAYMENT RECEIPT towards EMD in the eProcurement system
+and open the price bids of the responsive bidders.
+iv) The department will notify the successful bidder for
+Submission of original hardcopies of all the uploaded
+documents, prior to entering into agreement.
+v) The successful bidder shall invariably furnish the original
+Certificates/Documents of the uploaded scan copies to the
+Tender Inviting Authority before entering into agreement,
+either personally or through courier or post and the receipt of
+the same within the stipulated date shall be the responsibility of
+the successful bidder. The department will not take any
+responsibility for any delay in_ receipt/non-receipt of
+Certificates/Documents from the successful bidder before the
+stipulated time. On receipt of documents, the department shall
+ensure the genuinety of all certificates/documents uploaded by
+the bidder in eProcurement system. In support of the
+qualification criteria before concluding the agreement.
+3.1.6 The GO. Ms. No. 174 -I&CAD dated: 1-9-2008 Deactivation of
+Bidders
+If any successful bidder fails to submit the original hard copies
+of uploaded certificates/documents, BG towards EMD within
+stipulated time or if any variation is noticed between the
+uploaded documents and the hardcopies submitted by the
+bidder, as the successful bidder will be suspended from
+participating in the tenders on eProcurement platform for a
+period of 3 years. The eProcurement system would deactivate
+the user ID of such defaulting bidder based on _ the
+
+--- Page 9 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+trigger/recommendation by the Tender Inviting Authority in the
+system. Besides this, the department shall invoke all processes
+of law including criminal prosecution of such defaulting bidder
+as an act of extreme deterrence to avoid delays in the tender
+process for execution of the development schemes taken up by
+the government. Other conditions as per tender document are
+applicable.
+The bidder is requested to get a confirmed acknowledgement
+from the Tender Inviting Authority a proof of Hardcopies
+submission to avoid any discrepancy.
+3.1.7 Payment of Transaction Fee:
+It is mandatory for all the participant bidders from 1st January
+2006 to electronically pay a Non-refundable Transaction fee to
+M/s. APTS, the service provider through "Payment Gateway
+Service on E-Procurement platform". The Electronic Payment
+Gateway accepts all Master and Visa Credit Cards issued by any
+bank and Direct Debit facility/Net Banking of ICICI Bank,
+HDFC, Axis Bank to facilitate the transaction. This is in
+compliance as per G. O. Ms. 13 dated 07.05.2006.
+3.1.8 Corpus Fund: As per GO MS No.4 User departments shall
+collect 0.04% of ECV (estimated contract value) with a cap of
+Rs.10, 000 (Rupees ten thousand only) for all works with ECV
+up to Rs.50 crores and Rs.25,000/- (Rupees twenty five
+thousand only) for works with ECV above Rs.50 crores, from
+successful bidders on eProcurement platform before entering
+into agreement / issue of purchase orders, towards
+eProcurement fund in favour of Managing Director, APTS.
+There shall not be any charge towards eProcurement fund in
+case of works, goods and services with ECV less than and up
+to Rs.10 lakhs.
+The successful bidder shall pay the eProcurement fund (Corpus
+fund) online in eprocurement platform itself. The system
+automatically generates the amount to be paid in this regard.
+3.1.9 Tender Document: The bidder is requested to download the
+tender document and read all the terms and conditions
+mentioned in the tender document and seek clarification if any
+from the Tender Inviting Authority. Any offline bid submission
+clause in the tender document could be neglected. The bidder
+has to keep track of any changes by viewing the
+Addendum/Corrigenda issued by the Tender Inviting
+Authority on time-to- time basis in the ap e-Procurement
+platform. The Department calling for tenders shall not be
+responsible for any claims/problems arising out of this.
+3.1.10 Bid Submission Acknowledgement: The bidder shall
+complete all the processes and steps required for Bid
+
+--- Page 9 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+trigger/recommendation by the Tender Inviting Authority in the
+system. Besides this, the department shall invoke all processes
+of law including criminal prosecution of such defaulting bidder
+as an act of extreme deterrence to avoid delays in the tender
+process for execution of the development schemes taken up by
+the government. Other conditions as per tender document are
+applicable.
+
+The bidder is requested to get a confirmed acknowledgement
+from the Tender Inviting Authority a proof of Hardcopies
+Submission to avoid any discrepancy.
+
+3.1.7 Payment of Transaction Fee:
+
+It is mandatory for all the participant bidders from 1st January
+2006 to electronically pay a Non-refundable Transaction fee to
+M/s. APTS, the service provider through "Payment Gateway
+Service on E-Procurement platform". The Electronic Payment
+Gateway accepts all Master and Visa Credit Cards issued by any
+bank and Direct Debit facility/Net Banking of ICICI Bank,
+HDFC, Axis Bank to facilitate the transaction. This is in
+compliance as per G. O. Ms. 13 dated 07.05.2006.
+
+3.1.8 Corpus Fund: As per GO MS No.4 User departments shall
+collect 0.04% of ECV (estimated contract value) with a cap of
+Rs.10, 000 (Rupees ten thousand only) for all works with ECV
+up to Rs.50 crores and Rs.25,000/- (Rupees twenty five
+thousand only) for works with ECV above Rs.50 crores, from
+successful bidders on eProcurement platform before entering
+into agreement / issue of purchase orders, towards
+eProcurement fund in favour of Managing Director, APTS.
+There shall not be any charge towards eProcurement fund in
+case of works, goods and services with ECV less than and up
+to Rs.10 lakhs.
+
+The successful bidder shall pay the eProcurement fund (Corpus
+fund) online in eprocurement platform itself. The system
+automatically generates the amount to be paid in this regard.
+
+3.1.9 Tender Document: The bidder is requested to download the
+tender document and read all the terms and conditions
+mentioned in the tender document and seek clarification if any
+from the Tender Inviting Authority. Any offline bid submission
+clause in the tender document could be neglected. The bidder
+has to keep track of any changes by viewing the
+Addendum/Corrigenda issued by the Tender Inviting
+Authority on time-to- time basis in the ap e-Procurement
+platform. The Department calling for tenders shall not be
+responsible for any claims/problems arising out of this.
+
+3.1.10 Bid Submission Acknowledgement: The bidder shall
+complete all the processes and steps required for Bid
+
+--- Page 10 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+submission. The system will generate an acknowledgement
+with a unique bid submission number after completing all the
+prescribed steps and processes by the bidder. Users may also
+note that the bids for which an acknowledgement is not
+generated by the eProcurement system are treated as invalid or
+not saved in the system. Such invalid bids are not made
+available to the Tender Inviting Authority for processing the
+bids. The Government of AP and M/s APTS is not responsible for
+incomplete bid submission by users.
+3.1.11 Submission of Tenders offline is not considered and will
+be summarily rejected.
+3.1.12 If the lowest bidder backs out at the time of agreement,
+penalty of forfeiture of EMD will be imposed and business of
+the firm will be suspended for one year with all the
+Departments in A. P in respect of conventional tenders also vide
+G. O. Ms. No. 259 of T, R&B (R. V) dept., dt. 6.9.2008.
+3.2 GENERAL INSTRUCTIONS
+Name of work: Procurement of AI
+Chatbot in Tirumala Tirupati
+Devasthanams.
+Scope of work: Procurement of AI
+Chatbot in Tirumala Tirupati Devasthanams
+a) ECV put to
+tender. Rs. Open
+tender
+b) Period of completion. Three
+years
+3.2.1 The EDP Manager, TTD, Tirupati, invites tenders for the
+above work vide Adv. No: 03/TTD-11021(91)/18/2024-ITTTD & NIT No. 11/EDPM/TTD/ TPT/ 2025-26. Online bids
+for the above work will be received from eligible tenderers.
+The eligible tenderers shall submit bids online on
+www. apeprocurement. gov. in before the date and time
+stipulated in Notice Inviting Tender [NIT]. The online bids will
+be opened by the GM(IT)/EDP Manager, TTD or his nominee at
+his office, on the dates mentioned in NIT. If the office happens
+to be closed on the dates, the opening of tenders gets
+automatically postponed to the next working date, the time
+being unaltered, unless extended by a notification published in
+News papers or through Amendment on TTD s Web site i. e.
+www. tirumala. org.
+3.2.2 The successful tenderer is expected to complete the
+development & hosting work within the time period specified
+
+--- Page 10 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+submission. The system will generate an acknowledgement
+with a unique bid submission number after completing all the
+prescribed steps and processes by the bidder. Users may also
+note that the bids for which an acknowledgement is not
+generated by the eProcurement system are treated as invalid or
+not saved in the system. Such invalid bids are not made
+available to the Tender Inviting Authority for processing the
+bids. The Government of AP and M/s APTS is not responsible for
+incomplete bid submission by users.
+
+3.1.11 Submission of Tenders offline is not considered and will
+be summarily rejected.
+3.1.12 Ifthe lowest bidder backs out at the time of agreement,
+penalty of forfeiture of EMD will be imposed and business of
+the firm will be suspended for one year with all the
+Departments in A. P in respect of conventional tenders also vide
+G. O. Ms. No. 259 of T, R&B (R. V) dept., dt. 6.9.2008.
+3.2 GENERAL INSTRUCTIONS
+Name of work: Procurement of Al
+Chatbot in Tirumala Tirupati
+Devasthanams.
+Scope of work: Procurement  of AI
+Chatbot in Tirumala Tirupati Devasthanams
+a) ECV put to
+tender. Rs. Open
+tender
+b) Period of completion. Three
+years
+3.2.1 The EDP Manager, TID, Tirupati, invites tenders for the
+above work vide Adv. No: 03/TTD-11021(91)/18/2024-ITTTD & NIT No. 11/EDPM/TTD/ TPT/ 2025-26. Online bids
+for the above work will be received from eligible tenderers.
+The eligible tenderers  shall submit bids online on
+www. apeprocurement. gov. in before the date and time
+stipulated in Notice Inviting Tender [NIT]. The online bids will
+be opened by the GM(IT)/EDP Manager, TTD or his nominee at
+his office, on the dates mentioned in NIT. If the office happens
+to be closed on the dates, the opening of tenders gets
+automatically postponed to the next working date, the time
+being unaltered, unless extended by a notification published in
+News papers or through Amendment on TTD s Web site i. e.
+www. tirumala. org.
+3.2.2 The successful tenderer is expected to complete the
+development & hosting work within the time period specified
+
+--- Page 11 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+in the NIT. The tenderer is expected to continue support &
+minor updates / feature enhancements for a period of one year
+post Go-Live of AI Chatbot and further continue maintenance
+& enhancements of AI chatbot for two more years. Upon
+completion of three year period, extension for further two
+years, year on year basis based on the performance and
+mutual consent will be considered. In total project period
+considered is 5 year tenure, however the extension of contract
+period beyond three years is at the sole discretion of TTD. The
+tenderer is expected to quote separately for hosting of AI
+chatbot with Cloud Service Provider on annual basis and
+payables in this regard will be paid quarterly after Go-Live of
+chatbot application. The tenderer shall furnish all the
+document proofs as specified in Check-list.
+3.2.3 QUALIFICATION/DISQUALIFICATION OF THE
+TENDERER:
+3.2.3.1 The tenderer must fulfil the eligibility criteria
+prescribed in the tender with all the supporting documents
+as per the eligibility criteria. If tenderer fails to produce
+documentary evidences of the eligibility criteria, the
+tenderer will be disqualified. All the documents must be
+attached copies attested by Gazetted Officer.
+3.2.3.2 Even though the Tenderers meet the qualifying
+criteria, they are liable to be disqualified / debarred /
+suspended / blacklisted if they have
+Furnished false / fabricated particulars in the forms,
+statements and / annexures submitted in proof of the
+qualification requirements and/or
+Not turned up for entering into agreement, when called
+upon.
+Record of poor progress such as abandoning the work,
+not properly completing the contract, inordinate delays
+in completion, litigation history or financial failures etc.
+and/or
+Even while execution of the work, if found that the work
+was awarded to the Contractor based on false / fake
+certificates of experience, the Contractor will be
+blacklisted and work will be taken over invoking clause
+61 of PS to APSS.
+If the rates quoted by a tenderer is found to be either
+abnormally high or with in the permissible ceiling limits
+prescribed but under collusion or due to unethical
+practices adopted at the time of tendering process, such
+tenders shall be rejected.
+
+--- Page 11 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+in the NIT. The tenderer is expected to continue support &
+minor updates / feature enhancements for a period of one year
+post Go-Live of AI Chatbot and further continue maintenance
+& enhancements of AI chatbot for two more years. Upon
+completion of three year period, extension for further two
+years, year on year basis based on the performance and
+mutual consent will be considered. In total project period
+considered is 5 year tenure, however the extension of contract
+period beyond three years is at the sole discretion of TTD. The
+tenderer is expected to quote separately for hosting of AI
+Cchatbot with Cloud Service Provider on annual basis and
+payables in this regard will be paid quarterly after Go-Live of
+Cchatbot application. The tenderer shall furnish all the
+document proofs as specified in Check-list.
+
+3.2.3 QUALIFICATION/DISQUALIFICATION OF THE
+
+TENDERER:
+
+3.2.3.1 The tenderer must fulfil the eligibility criteria
+prescribed in the tender with all the supporting documents
+as per the eligibility criteria. If tenderer fails to produce
+documentary evidences of the eligibility criteria, the
+tenderer will be disqualified. All the documents must be
+attached copies attested by Gazetted Officer.
+3.2.3.2 Even though the Tenderers meet the qualifying
+criteria, they are liable to be disqualified / debarred /
+suspended / blacklisted if they have
+
+Furnished false / fabricated particulars in the forms,
+statements and / annexures submitted in proof of the
+qualification requirements and/or
+
+Not turned up for entering into agreement, when called
+upon.
+
+Record of poor progress such as abandoning the work,
+not properly completing the contract, inordinate delays
+in completion, litigation history or financial failures etc.
+and/or
+
+Even while execution of the work, if found that the work
+was awarded to the Contractor based on false / fake
+certificates of experience, the Contractor will be
+blacklisted and work will be taken over invoking clause
+61 of PS to APSS.
+
+If the rates quoted by a tenderer is found to be either
+abnormally high or with in the permissible ceiling limits
+prescribed but under collusion or due to _ unethical
+practices adopted at the time of tendering process, such
+tenders shall be rejected.
+
+--- Page 12 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+A tenderer submitting a Tender which the tender
+accepting authority considers excessive and or indicative
+of insufficient knowledge of current prices or definite
+attempt of profiteering will render himself liable to be
+debarred permanently from tendering or for such period
+as the tender accepting authority may decide. The
+tenderer overall percentage should be based on the
+controlled prices for the materials, if any, fixed by the
+Government or the reasonable prices permissible for the
+tenderer to charge a private purchaser under the
+provisions of clause-6 of the hoarding and profiteering
+prevention ordinance of 1943 as amended from time to
+time and on similar principle in regard to labour
+supervision on the construction.
+3.2.4 ONE TENDER PER TENDERER:
+Each Tenderer shall submit only one Tender for the work. A
+Tenderer who submits more than one Tender will cause disqualification of all the Tenders submitted by the Tenderer.
+3.3 TENDER DOCUMENT
+3.3.1 CONTENTS OF TENDER DOCUMENT.
+One set of Tender document, comprises of the following:
+Notice Inviting Tender (NIT)
+Eligibility Criteria
+Instructions to Tenderers.
+Procedure for bid submission
+General Instructions
+Tender Document
+Preparation of Tenders
+Submission of Tenders
+Tender Opening and Evaluation.
+Award of Contract.
+GENERAL TERMS AND CONDITIONS OF CONTRACT
+COMMERCIAL CONDITIONS OF CONTRACT
+SCOPE OF SERVICE
+ANNEXURE
+Annexure   I: Checklist to Accompany
+the Tender
+Annexure-II: Proforma Bank
+Guarantee for Additional Security
+Deposit.
+Annexure   III:
+a. Proforma Bank Guarantee for EMD
+b. Proforma Bank Guarantee for Total EMD
+SCHEDULE-A (PRICE BID)
+3.3.2 CLARIFICATION ON TENDER DOCUMENTS
+A prospective Tenderer requiring any clarification on
+
+--- Page 12 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+A tenderer submitting a Tender which the tender
+accepting authority considers excessive and or indicative
+of insufficient knowledge of current prices or definite
+attempt of profiteering will render himself liable to be
+debarred permanently from tendering or for such period
+as the tender accepting authority may decide. The
+tenderer overall percentage should be based on the
+controlled prices for the materials, if any, fixed by the
+Government or the reasonable prices permissible for the
+tenderer to charge a private purchaser under the
+provisions of clause-6 of the hoarding and profiteering
+prevention ordinance of 1943 as amended from time to
+time and on similar principle in regard to labour
+Supervision on the construction.
+3.2.4 ONE TENDER PER TENDERER:
+Fach Tenderer shall submit only one Tender for the work. A
+Tenderer who submits more than one Tender will cause disqualification of all the Tenders submitted by the Tenderer.
+3.3 TENDER DOCUMENT
+3.3.1 CONTENTS OF TENDER DOCUMENT.
+One set of Tender document, comprises of the following:
+Notice Inviting Tender (NIT)
+Fligibility Criteria
+Instructions to Tenderers.
+Procedure for bid submission
+General Instructions
+Tender Document
+Preparation of Tenders
+Submission of Tenders
+Tender Opening and Evaluation.
+Award of Contract.
+GENERAL TERMS AND CONDITIONS OF CONTRACT
+COMMERCIAL CONDITIONS OF CONTRACT
+SCOPE OF SERVICE
+ANNEXURE
+Annexure - I: Checklist to Accompany
+the Tender
+Annexure-lIl: Proforma Bank
+Guarantee for Additional Security
+Deposit.
+Annexure - III:
+a. Proforma Bank Guarantee for EMD
+b. Proforma Bank Guarantee for Total EMD
+SCHEDULE-A (PRICE BID)
+3.3.2 CLARIFICATION ON TENDER DOCUMENTS
+A prospective Tenderer requiring any clarification on
+
+--- Page 13 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+Tender document may contact the Tender Inviting Officer
+at the address indicated in the NIT. The Tender Inviting
+Officer will also respond to any request for clarification,
+received through post.
+3.3.3 AMENDMENT TO TENDER DOCUMENTS
+3.3.3.1 Before the last date for submission of Tenders, the
+Tender Inviting Officer may modify any of the Contents of
+the Tender Notice, Tender documents by issuing
+amendment / Addendum.
+3.3.3.2 Any addendum/amendments issued by the Tender
+Inviting Officer shall be part of the Tender Document and it
+shall either be communicated in writing to all the tenderers,
+or notified in the News Papers in which NIT was published.
+3.3.3.3 To give prospective Tenderers reasonable time to
+take an addendum into account in preparing their bids, the
+Tender Inviting Officer may extend if necessary, the last
+date for submission of tenders.
+3.4 PREPARATION OF TENDERS.
+3.4.1 LANGUAGE OF THE TENDER.
+All documents relating to the tender shall be in the English
+Language only.
+3.4.2 BID OFFER:
+3.4.2.1 Price bid with bill of quantities accompanies the
+tender document as Schedule A. It shall be explicitly
+understood that the Tender Inviting Officer does not accept
+any responsibility for the correctness or completeness of
+this price bid and this price bid is liable to alterations by
+omissions, deductions or additions at the discretion of TTD
+or as set forth in the conditions of the contract. The
+Schedule  A  shall contain the items of work. The rates
+quoted by the contractor shall be applicable to the items
+mentioned in price bid and the contractor shall execute the
+order at the quoted rates invariably.
+3.4.2.2 The Schedule  A  contains only the quantity. The
+tenderer should workout his own rates keeping in view the
+work, site conditions and quote his rates with which he
+intends to execute the work.
+3.4.2.3 All duties, taxes, and other levies payable by the
+contractor as per State /Central Government rules, shall be
+included in the quoted rate by the tenderer.
+3.4.3 VALIDITY OF TENDERS
+3.4.3.1 Tenders shall remain valid for a period of not less
+than 90 days from the last date for receipt of Tender
+specified in NIT.
+3.4.3.2 During the above mentioned period no plea by the
+tenderer for any sort of modification of the tender based
+
+--- Page 13 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+Tender document may contact the Tender Inviting Officer
+at the address indicated in the NIT. The Tender Inviting
+Officer will also respond to any request for clarification,
+received through post.
+
+3.3.3 AMENDMENT TO TENDER DOCUMENTS
+3.3.3.1 Before the last date for submission of Tenders, the
+Tender Inviting Officer may modify any of the Contents of
+the Tender Notice,  Tender documents by issuing
+amendment / Addendum.
+3.3.3.2 Any addendum/amendments issued by the Tender
+Inviting Officer shall be part of the Tender Document and it
+Shall either be communicated in writing to all the tenderers,
+or notified in the News Papers in which NIT was published.
+3.3.3.3 To give prospective Tenderers reasonable time to
+take an addendum into account in preparing their bids, the
+Tender Inviting Officer may extend if necessary, the last
+date for submission of tenders.
+
+3.4 PREPARATION OF TENDERS.
+
+3.4.1 LANGUAGE OF THE TENDER.
+
+All documents relating to the tender shall be in the English
+Language only.
+
+3.4.2 BID OFFER:
+3.4.2.1 Price bid with bill of quantities accompanies the
+tender document as Schedule A. It shall be explicitly
+understood that the Tender Inviting Officer does not accept
+any responsibility for the correctness or completeness of
+this price bid and this price bid is liable to alterations by
+omissions, deductions or additions at the discretion of TTD
+or as set forth in the conditions of the contract. The
+Schedule  A  shall contain the items of work. The rates
+quoted by the contractor shall be applicable to the items
+mentioned in price bid and the contractor shall execute the
+order at the quoted rates invariably.
+3.4.2.2 The Schedule  A  contains only the quantity. The
+tenderer should workout his own rates keeping in view the
+work, site conditions and quote his rates with which he
+intends to execute the work.
+3.4.2.3 All duties, taxes, and other levies payable by the
+contractor as per State /Central Government rules, shall be
+included in the quoted rate by the tenderer.
+
+3.4.3 VALIDITY OF TENDERS
+
+3.4.3.1 Tenders shall remain valid for a period of not less
+than 90 days from the last date for receipt of Tender
+specified in NIT.
+
+3.4.3.2 During the above mentioned period no plea by the
+tenderer for any sort of modification of the tender based
+
+--- Page 14 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+upon or arising out of any alleged misunderstanding of
+misconceptions or mistake or for any reason will be
+entertained.
+3.4.3.3 In exceptional circumstances, prior to expiry of the
+original time limit, the Tender Inviting Officer may request
+the bidders to extend the period of validity for a specified
+additional period. Such request to the Tenderers shall be
+made in writing. A Tenderer may refuse the request
+without forfeiting his E. M. D. A Tenderer agreeing to the
+request will not be permitted to modify his Tender, but will
+be required to extend the validity of his E. M. D. for a period
+of the extension.
+3.4.4 EARNEST MONEY DEPOSIT
+3.4.4.1 As per GO Ms No 174 , I & CAO (PW-Reforms)
+Department dt 01.09.2008 , that the successful bidder
+found defaulting in submission of hard copies of uploaded
+certificates/documents, within the stipulated time i. e.,
+before concluding the agreement or if any variation is
+noted between the uploaded documents and hard copies
+submitted by the successful bidder, the successful bidder
+will be suspended from participating in tenders on eprocurement plat form for a period of 3 years. If any of the
+certificates, documents, etc., furnished by the tenderer are
+found to be false / fabricated / bogus, the successful bidder
+will be suspended from participating in tenders on eprocurement plat form for a period of three years.
+3.4.4.3 Total EMD for the work will be 2.50% of the Total
+Contract Value. At the time of participating in tenders
+EMD amount as mentioned in NIT shall be paid and the
+proof of the same shall be uploaded in the e-procurement
+platform. The successful tenderer, at the time of
+concluding the agreement, has to pay the further EMD
+(further EMD = Total EMD @ 2.50% of Tender Contract
+Value   EMD paid at the time of tender as per NIT) by
+Demand Draft / Bank Guarantee from any Scheduled bank
+approved by TTD, drawn in favour of E. O., TTD, Tirupati
+and the BG shall be valid for a period of 36 months.
+3.4.4.4 If at the time of tender, EMD is paid in the form of
+BG, then the successful tenderer has to submit BG towards
+EMD for full 2.50% of TCV, in the proforma bank
+guarantee appended in the Annexure, valid for 36 months.
+On verification of this BG, the BG submitted at the time of
+tender will be returned.
+3.4.4.5 If at the time of tender, EMD is paid in the form of
+online payment , the successful tenderer can either
+submit BG (valid for 36 months)for further EMD (further
+EMD = Total EMD @ 2.50% of Tender Contract Value
+EMD paid at the time of tender as per NIT) OR if the BG is
+submitted for full EMD (2.50% of Total Contract Value),
+
+--- Page 14 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+upon or arising out of any alleged misunderstanding of
+misconceptions or mistake or for any reason will be
+entertained.
+3.4.3.3 In exceptional circumstances, prior to expiry of the
+original time limit, the Tender Inviting Officer may request
+the bidders to extend the period of validity for a specified
+additional period. Such request to the Tenderers shall be
+made in writing. A Tenderer may refuse the request
+without forfeiting his E. M. D. A Tenderer agreeing to the
+request will not be permitted to modify his Tender, but will
+be required to extend the validity of his E. M. D. for a period
+of the extension.
+
+3.4.4 EARNEST MONEY DEPOSIT
+3.4.4.1 As per GO Ms No 174 , I & CAO (PW-Reforms)
+Department dt 01.09.2008 , that the successful bidder
+found defaulting in submission of hard copies of uploaded
+certificates/documents, within the stipulated time i. e.,
+before concluding the agreement or if any variation is
+noted between the uploaded documents and hard copies
+Submitted by the successful bidder, the successful bidder
+will be suspended from participating in tenders on eprocurement plat form for a period of 3 years. If any of the
+certificates, documents, etc., furnished by the tenderer are
+found to be false / fabricated / bogus, the successful bidder
+will be suspended from participating in tenders on eprocurement plat form for a period of three years.
+3.4.4.3 Total EMD for the work will be 2.50% of the Total
+Contract Value. At the time of participating in tenders
+EMD amount as mentioned in NIT shall be paid and the
+proof of the same shall be uploaded in the e-procurement
+platform. The successful tenderer, at the time of
+concluding the agreement, has to pay the further EMD
+(further EMD = Total EMD @ 2.50% of Tender Contract
+Value - EMD paid at the time of tender as per NIT) by
+Demand Draft / Bank Guarantee from any Scheduled bank
+approved by TTD, drawn in favour of E. O., TTD, Tirupati
+and the BG shall be valid for a period of 36 months.
+3.4.4.4 If at the time of tender, EMD is paid in the form of
+BG, then the successful tenderer has to submit BG towards
+EMD for full 2.50% of TCV, in the proforma bank
+guarantee appended in the Annexure, valid for 36 months.
+On verification of this BG, the BG submitted at the time of
+tender will be returned.
+3.4.4.5 If at the time of tender, EMD is paid in the form of
+online payment , the successful tenderer can either
+submit BG (valid for 36 months)for further EMD (further
+EMD = Total EMD @ 2.50% of Tender Contract Value -
+EMD paid at the time of tender as per NIT) OR if the BG is
+Submitted for full EMD (2.50% of Total Contract Value),
+
+--- Page 15 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+valid for 36 months, on verification / confirmation of BG,
+the  EMD paid online at the time of tender  will be
+returned to the tenderer. Proforma Bank Guarantee for
+Total EMD is appended in the Annexure.
+3.4.4.6 The Earnest Money Deposited by the successful
+tenderer will not carry any interest and it will be dealt with
+as provided in the conditions stipulated in the tender.
+3.4.4.7 The E. M. D. shall be forfeited.
+In the case of a successful tenderer, if he fails to sign the
+Agreement for whatever the reason.
+In consideration of the Dy General Manager (IT)/EDP
+Manager of Tenders undertaking to investigate and to
+take into account each tender and in consideration of the
+work thereby involved, all EMD by the tenderer will be
+forfeited to the TTD, Tirupati in the event of such
+tenderer either modifying or with-drawing his tender at
+his instance within the said validity period of three
+months.
+Fails to submit the original documents of scanned and
+uploaded documents at the time of tender with in the
+defined time as mentioned in the work/supply order
+The successful bidder has to pay the further EMD at the
+time of entering into the Agreement as specified in the
+supply order.
+3.4.5 PERFORMANCE GUARANTEE IN THE FORM OF
+SECURITY DEPOSIT
+3.4.5.1 Successful Tenderer shall provide a Bank Guarantee
+of 7.5% of the value of the tender within 2 weeks from the
+date of Purchase Order from TTD and shall execute an
+agreement for faithful and satisfactory performance of
+contract. The TTD will supply the specimen of the
+agreement. The Bank Guarantee will be returned only after
+successful completion of warranty Period.
+3.4.5.2 If the Successful Tenderer fails to lodge the Bank
+Guarantee within the period of 2 weeks from the date of
+issue of work order, such failure will constitute a breach of
+terms and conditions of the tender and the Earnest Money
+deposited by him will be withheld in addition to recovery of
+any loss sustained by the Institute.
+3.4.5.3 Bank Guarantee will be forfeited for any nonperformance of the equipment or default during liability
+period.
+3.4.5.4 On satisfactory completion of the whole work, the
+bank guarantee towards ASD will be released. The EMD
+will be refunded or the corresponding bank guarantees will
+
+--- Page 15 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+valid for 36 months, on verification / confirmation of BG,
+the  EMD paid online at the time of tender  will be
+returned to the tenderer. Proforma Bank Guarantee for
+Total EMD is appended in the Annexure.
+3.4.4.6 The Earnest Money Deposited by the successful
+tenderer will not carry any interest and it will be dealt with
+as provided in the conditions stipulated in the tender.
+3.4.4.7 The E. M. D. shall be forfeited.
+=  In the case of a successful tenderer, if he fails to sign the
+
+Agreement for whatever the reason.
+
+=  In consideration of the Dy General Manager (IT)/EDP
+Manager of Tenders undertaking to investigate and to
+take into account each tender and in consideration of the
+work thereby involved, all EMD by the tenderer will be
+forfeited to the TTD, Tirupati in the event of such
+tenderer either modifying or with-drawing his tender at
+his instance within the said validity period of three
+months.
+
+Fails to submit the original documents of scanned and
+uploaded documents at the time of tender with in the
+defined time as mentioned in the work/supply order
+
+The successful bidder has to pay the further EMD at the
+time of entering into the Agreement as specified in the
+Supply order.
+
+3.4.5 PERFORMANCE GUARANTEE IN THE FORM OF
+
+SECURITY DEPOSIT
+
+3.4.5.1 Successful Tenderer shall provide a Bank Guarantee
+of 7.5% of the value of the tender within 2 weeks from the
+date of Purchase Order from TTD and shall execute an
+agreement for faithful and satisfactory performance of
+contract. The TTD will supply the specimen of the
+agreement. The Bank Guarantee will be returned only after
+successful completion of warranty Period.
+3.4.5.2 If the Successful Tenderer fails to lodge the Bank
+Guarantee within the period of 2 weeks from the date of
+issue of work order, such failure will constitute a breach of
+terms and conditions of the tender and the Earnest Money
+deposited by him will be withheld in addition to recovery of
+any loss sustained by the Institute.
+3.4.5.3. Bank Guarantee will be forfeited for any nonperformance of the equipment or default during liability
+period.
+
+3.4.5.4 On satisfactory completion of the whole work, the
+
+bank guarantee towards ASD will be released. The EMD
+
+will be refunded or the corresponding bank guarantees will
+
+--- Page 16 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+be released after the completion of the contract period
+subject to the condition that the contractor hands over the
+furniture, T&P and other inventory of articles in good
+condition to the satisfaction of the department and also on
+submission of NO DUES certificate from the concerned
+departments along with clearance of EPF, ESI, GST dues if
+any during the contract period. (However the EMD refund
+will be released on or after 6 months from date of
+completion of work.)
+3.5SUBMISSION OF TENDERS
+3.5.1 SUBMISSION OF TENDERS.
+The tenderer shall invariably ensure that the scanned
+documents confirming to the eligibility criteria are uploaded
+and attached online. The scanned and uploaded copies should
+be in good legible to view conditions. If the uploaded scanned
+copies are not visible after getting print, it will be treated as
+non submission of the record and tender will not be
+considered.
+3.5.2 Last date / time for Submission of the Tenders.
+Tenderers must submit the tender online not later than the
+date and time specified in NIT. The Dy General Manager - (IT)
+/EDP Manager, TTD, may extend the dates for issue and
+receipt of Tenders by issuing an amendment in which case all
+rights and obligations of the EDP Manager and the Tenderers
+will remain same as previously.
+NOTE: OFFLINE SUBMISSION OF TENDERS WILL
+NOT BE CONSIDERED AND ANY CONDITIONAL
+TENDER WILL NOT BE ACCEPTED.
+3.6 TENDER OPENING AND EVALUATION
+3.6.1 TENDER OPENING
+3.6.1.1 The tender opening authority shall open the bids
+online on the stipulated date and time of opening specified
+in NIT.
+3.6.1.2 Tenders which are not in accordance with the
+specifications mentioned shall be rejected.
+3.6.2 PRICE BID OPENING:
+3.6.2.1 At the specified date and time, the price bids will be
+opened online by the tender receiving authority or his
+nominee and the result will be displayed on the e market
+place which can be seen by all the bidders who participated
+in the tenders.
+3.6.2.2 Tenders shall be scrutinized in accordance with the
+conditions stipulated in the Tender document. In case of
+any discrepancy of non-adherence Conditions the Tender
+accepting authority shall communicate the same which will
+be binding both on the tender Opening authority and the
+
+--- Page 16 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+be released after the completion of the contract period
+Subject to the condition that the contractor hands over the
+furniture, T&P and other inventory of articles in good
+condition to the satisfaction of the department and also on
+submission of NO DUES certificate from the concerned
+departments along with clearance of EPF, ESI, GST dues if
+any during the contract period. (However the EMD refund
+will be released on or after 6 months from date of
+completion of work.)
+
+3.5 SUBMISSION OF TENDERS
+3.5.1 SUBMISSION OF TENDERS.
+
+The tenderer shall invariably ensure that the scanned
+documents confirming to the eligibility criteria are uploaded
+and attached online. The scanned and uploaded copies should
+be in good legible to view conditions. If the uploaded scanned
+copies are not visible after getting print, it will be treated as
+non submission of the record and tender will not be
+considered.
+
+3.9.2 Last date / time for Submission of the Tenders.
+Tenderers must submit the tender online not later than the
+date and time specified in NIT. The Dy General Manager - (IT)
+/EDP Manager, TTD, may extend the dates for issue and
+receipt of Tenders by issuing an amendment in which case all
+rights and obligations of the EDP Manager and the Tenderers
+will remain same as previously.
+
+NOTE: OFFLINE SUBMISSION OF TENDERS WILL
+NOT BE CONSIDERED AND ANY CONDITIONAL
+TENDER WILL NOT BE ACCEPTED.
+3.6 TENDER OPENING AND EVALUATION
+3.6.1 TENDER OPENING
+3.6.1.1 The tender opening authority shall open the bids
+online on the stipulated date and time of opening specified
+in NIT.
+3.6.1.2 Tenders which are not in accordance with the
+specifications mentioned shall be rejected.
+3.6.2 PRICE BID OPENING:
+3.6.2.1 At the specified date and time, the price bids will be
+opened online by the tender receiving authority or his
+nominee and the result will be displayed on the e market
+place which can be seen by all the bidders who participated
+in the tenders.
+3.6.2.2 Tenders shall be scrutinized in accordance with the
+conditions stipulated in the Tender document. In case of
+any discrepancy of non-adherence Conditions the Tender
+accepting authority shall communicate the same which will
+be binding both on the tender Opening authority and the
+
+--- Page 17 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+Tenderer. In case of any ambiguity, the decision taken by
+the Tender Accepting Authority on tenders shall be final.
+3.6.2.3 The financial bids of those who were qualified
+in technical evaluation only will be opened.
+3.6.3 EVALUATION AND COMPARISON OF PRICE
+BIDS
+The Dy General Manager - (IT) /EDP Manager will evaluate
+and compare the price bids Item Wise of all the qualified
+Tenderers.
+3.6.4 TENDER PROCESS TO BE CONFIDENTIAL.
+3.6.4.1Information relating to the examination, clarification,
+evaluation and comparison of Tenders and recommendations
+for the award of a contract shall not be disclosed to
+Tenderers or any other persons not officially concerned with
+such process until the award to the successful Tenderer has
+been announced by the tender accepting authority. Any
+effort by a Tenderer to influence the processing of Tenders
+or award decisions may result in the rejection of his Tender.
+3.6.4.2 No Tenderer shall contact the Dy General Manager -
+(IT) /EDP Manager or any authority concerned with
+finalization of tenders on any matter relating to its Tender
+from the time of the Tender opening to the time the Contract
+is awarded. If the Tenderer wishes to bring additional
+information to the notice of the Dy General Manager - (IT)
+/EDP Manager, it should do so in writing.
+3.6.4.3 Tenders will be finalized by the GM(IT), IT Dept. /
+Executive Officer / TTD Board according to the powers
+vested with them.
+3.6.4.4 Before recommending/accepting the tender, the
+tender recommending/ accepting authority shall verify the
+correctness of certificates submitted to meet the eligibility
+criteria and specifically experience. The authenticated
+agreements of previous works executed by the lowest
+tenderer shall be called for.
+3.7 AWARD OF CONTRACT
+3.7.1AWARD CRITERIA
+3.7.1.1 The Dy General Manager - (IT) /EDP Manager will
+award or recommend to the competent tender accepting
+authority for award of the contract to the Tenderer who is
+found technically qualified as per the Tender conditions and
+whose price bid is lowest.
+3.7.1.2 The tender accepting authority reserves the right to
+accept or reject any Tender or all tenders and to cancel the
+Tendering process, at any time prior to the award of
+Contract, without thereby incurring any liability to the
+affected Tenderer or Tenderers or any obligation to inform
+the affected Tenderer or Tenderers of the reasons for such
+
+--- Page 17 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+Tenderer. In case of any ambiguity, the decision taken by
+the Tender Accepting Authority on tenders shall be final.
+3.6.2.3 The financial bids of those who were qualified
+in technical evaluation only will be opened.
+
+3.6.3 EVALUATION AND COMPARISON OF PRICE
+
+BIDS
+
+The Dy General Manager - (IT) /EDP Manager will evaluate
+and compare the price bids Item Wise of all the qualified
+Tenderers.
+
+3.6.4 TENDER PROCESS TO BE CONFIDENTIAL.
+3.6.4.1 Information relating to the examination, clarification,
+evaluation and comparison of Tenders and recommendations
+for the award of a contract shall not be disclosed to
+Tenderers or any other persons not officially concerned with
+such process until the award to the successful Tenderer has
+been announced by the tender accepting authority. Any
+effort by a Tenderer to influence the processing of Tenders
+or award decisions may result in the rejection of his Tender.
+3.6.4.2 No Tenderer shall contact the Dy General Manager -
+(IT) /EDP Manager or any authority concerned with
+finalization of tenders on any matter relating to its Tender
+from the time of the Tender opening to the time the Contract
+is awarded. If the Tenderer wishes to bring additional
+information to the notice of the Dy General Manager - (IT)
+/EDP Manager, it should do so in writing.
+3.6.4.3 Tenders will be finalized by the GM(IT), IT Dept. /
+Executive Officer / TTD Board according to the powers
+vested with them.
+3.6.4.4 Before recommending/accepting the tender, the
+tender recommending/ accepting authority shall verify the
+correctness of certificates submitted to meet the eligibility
+criteria and specifically experience. The authenticated
+agreements of previous works executed by the lowest
+tenderer shall be called for.
+
+3.7 AWARD OF CONTRACT
+
+3.7.1 AWARD CRITERIA
+3.7.1.1 The Dy General Manager - (IT) /EDP Manager will
+award or recommend to the competent tender accepting
+authority for award of the contract to the Tenderer who is
+found technically qualified as per the Tender conditions and
+whose price bid is lowest.
+3.7.1.2 The tender accepting authority reserves the right to
+accept or reject any Tender or all tenders and to cancel the
+Tendering process, at any time prior to the award of
+Contract, without thereby incurring any liability to the
+affected Tenderer or Tenderers or any obligation to inform
+the affected Tenderer or Tenderers of the reasons for such
+
+--- Page 18 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+action.
+3.7.1.3 The duration of Tender / Agreement period is
+initially for three years and is extendable further two
+years, year on year basis based on the performance and
+mutual consent. The extension of the work contract period is
+at the sole discretion of TTD Management. Agency have no
+right to request or demand an extension of the contract.
+The required Hosting environment for the application shall
+be registered in the name of TTD and all the related
+credentials shall be shared to TTD. The period of hosting
+corresponds to the period explained above and effective
+from the date of Go-Live.
+3.7.2 NOTIFICATION OF AWARD AND SIGNING OF
+AGREEMENT.
+3.7.2.1 The Tenderer whose Tender has been accepted will
+be notified of the award of the work by the Dy General
+Manager - (IT) /EDP Manager , prior to expiration of the
+Tender validity period by registered letter. This letter
+(hereinafter and in the Conditions of Contract called  Letter
+of Acceptance ) will indicate the sum that the
+T. T. Devasthanams will pay the Contractor in consideration
+of complete scope of work/service by the Contractor as
+prescribed by the Contract (hereinafter and in the Contract
+called the  Contract Amount ).
+3.7.2.2 When a tender is to be accepted the concerned
+tenderer shall attend the office of the EDP Manager
+concerned on the date fixed in the Letter of acceptance.
+Upon intimation being given by the EDP Manager, of
+acceptance of his tender, the tenderers shall make payment
+of the balance E. M. D., and additional security deposit
+wherever needed by way of Demand Draft or unconditional
+and irrevocable Bank Guarantee obtained from a
+Nationalized / Scheduled Bank with a validity period of
+months, and sign an agreement in the form prescribed by
+the department for the due fulfillment of the contract.
+Failure to attend the EDP Manager office on the date fixed,
+in the written intimation, to enter into the required
+agreement shall entail forfeiture of the Earnest Money
+deposited.
+3.7.3 CORRUPT OR FRAUDULENT PRACTICES
+3.7.3.1The Government requires that the bidders / suppliers
+/ contractors under Government financed contracts, observe
+the highest standard of ethics during the
+procurement/Services and execution of such contracts. In
+pursuance of this policy, the T. T. Devasthanams.
+(a) Define for the purposes of the provision, the terms
+set forth below as follows:
+
+--- Page 18 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+
+action.
+3.7.1.3 The duration of Tender / Agreement period is
+initially for three years and is extendable further two
+years, year on year basis based on the performance and
+mutual consent. The extension of the work contract period is
+at the sole discretion of TTD Management. Agency have no
+right to request or demand an extension of the contract.
+The required Hosting environment for the application shall
+be registered in the name of TID and all the related
+credentials shall be shared to TTD. The period of hosting
+corresponds to the period explained above and effective
+from the date of Go-Live.
+
+3.7.2 NOTIFICATION OF AWARD AND SIGNING OF
+
+AGREEMENT.
+
+3.7.2.1 The Tenderer whose Tender has been accepted will
+be notified of the award of the work by the Dy General
+Manager - (IT) /EDP Manager , prior to expiration of the
+Tender validity period by registered letter. This letter
+(hereinafter and in the Conditions of Contract called  Letter
+of Acceptance ) will indicate the sum _ that . the
+T. T. Devasthanams will pay the Contractor in consideration
+of complete scope of work/service by the Contractor as
+prescribed by the Contract (hereinafter and in the Contract
+called the  Contract Amount ).
+3.7.2.2 When a tender is to be accepted the concerned
+tenderer shall attend the office of the EDP Manager
+concerned on the date fixed in the Letter of acceptance.
+Upon intimation being given by the EDP Manager, of
+acceptance of his tender, the tenderers shall make payment
+of the balance E. M. D., and additional security deposit
+wherever needed by way of Demand Draft or unconditional
+and irrevocable Bank Guarantee obtained from a
+Nationalized / Scheduled Bank with a validity period of
+months, and sign an agreement in the form prescribed by
+the department for the due fulfillment of the contract.
+Failure to attend the EDP Manager office on the date fixed,
+in the written intimation, to enter into the required
+agreement shall entail forfeiture of the Earnest Money
+deposited.
+
+3.7.3 CORRUPT OR FRAUDULENT PRACTICES
+3.7.3.1 The Government requires that the bidders / suppliers
+/ contractors under Government financed contracts, observe
+the highest standard of   ethics during the
+procurement/Services and execution of such contracts. In
+pursuance of this policy, the T. T. Devasthanams.
+
+(a) Define for the purposes of the provision, the terms
+set forth below as follows:
+
+--- Page 19 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+(i)  Corrupt practices  means the offering, giving,
+receiving or soliciting of anything of value to
+influence the action of a T. T. Devasthanams official.
+(ii)  Fraudulent practice  means a
+misrepresentation of facts in order to influence this
+subject work or the execution of a contract to the
+detriment of the T. T. Devasthanams and includes
+collusive practice among Tenderers (prior to or after
+Tender submission) designed to establish in Tender
+prices at artificial non-competitive levels and to
+deprive the T. T. Devasthanams of the benefits of free
+and open competition.
+(iii) Will reject a proposal for award if it determines
+that the Tenderer recommended for award has
+engaged in corrupt or fraudulent practices in
+competing for the contract in question.
+(iv) Will blacklist / or debar a firm, either
+indefinitely or for a stated period of time, if at any
+time determines that the firm has engaged in
+corrupt or fraudulent practices in competing for, or
+in executing a T. T. Devasthanams Contract.
+4.0 GENERAL TERMS AND CONDITIONS OF CONTRACT
+4.1 GENERAL
+4.1.1 Tenderer is required to sign the declaration on tender forms,
+indicating date and affixing the rubber stamp with the
+designation or status enjoyed by the signatory in the firm, and
+the same signatory shall be required to execute agreement
+under his signature only. The signatory should produce
+documentary evidence of empowering him to do so, if called
+upon at any time during the contract period. In case of
+change of the person of the signatory it is bound on the
+Tenderer to inform the changes to the TTD.
+4.1.2 If the Earnest Money Deposit is not submitted, the tender
+shall not be considered for acceptance and will be out rightly
+rejected. The EMD submitted against other tenders cannot be
+adjusted or considered for this tender. no interest is payable
+on EMD.
+4.1.3 SUB-CONTRACTING: The contract awarded should be
+executed by the successful bidder only and sub-contract is not
+permitted.
+4.1.4 If the tenderer, in the opinion of TTD, fails or neglects to be
+complied with any of the terms and conditions of the contract
+or with any order issued there under then, in such a case, the
+TTD shall without prejudice to any other right or remedies
+under this contract as a right and be entitled to cancel the
+contract by giving a notice in writing to the supplier without
+being liable to pay any compensation for such cancellation.
+4.1.5 Tenderers submitting tenders are deemed to have
+
+--- Page 19 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+(i)  Corrupt practices  means the offering, giving,
+receiving or soliciting of anything of value to
+influence the action of a T. T. Devasthanams official.
+(11)  Fraudulent practice  means a
+misrepresentation of facts in order to influence this
+Subject work or the execution of a contract to the
+detriment of the T. T-Devasthanams and includes
+collusive practice among Tenderers (prior to or after
+Tender submission) designed to establish in Tender
+prices at artificial non-competitive levels and to
+deprive the T. T. Devasthanams of the benefits of free
+and open competition.
+
+Gii) Will reject a proposal for award if it determines
+that the Tenderer recommended for award has
+engaged in corrupt or fraudulent practices in
+competing for the contract in question.
+
+(iv) Will blacklist / or debar a firm, either
+indefinitely or for a stated period of time, if at any
+time determines that the firm has engaged in
+corrupt or fraudulent practices in competing for, or
+in executing a T. T. Devasthanams Contract.
+
+4.0 GENERAL TERMS AND CONDITIONS OF CONTRACT
+4.1 GENERAL
+
+4.1.1 Tenderer is required to sign the declaration on tender forms,
+indicating date and affixing the rubber stamp with the
+designation or status enjoyed by the signatory in the firm, and
+the same signatory shall be required to execute agreement
+under his signature only. The signatory should produce
+documentary evidence of empowering him to do so, if called
+upon at any time during the contract period. In case of
+change of the person of the signatory it is bound on the
+Tenderer to inform the changes to the TTD.
+
+4.1.2 If the Earnest Money Deposit is not submitted, the tender
+Shall not be considered for acceptance and will be out rightly
+rejected. The EMD submitted against other tenders cannot be
+adjusted or considered for this tender. no interest is payable
+on EMD.
+
+4.1.3 SUB-CONTRACTING: The contract awarded should be
+executed by the successful bidder only and sub-contract is not
+permitted.
+
+4.1.4 If the tenderer, in the opinion of TTD, fails or neglects to be
+complied with any of the terms and conditions of the contract
+or with any order issued there under then, in such a case, the
+TTD shall without prejudice to any other right or remedies
+under this contract as a right and be entitled to cancel the
+contract by giving a notice in writing to the supplier without
+being liable to pay any compensation for such cancellation.
+
+4.1.5 Tenderers submitting tenders are deemed to have
+
+--- Page 20 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+considered and accepted all the terms and conditions. No
+enquiries, verbal or written, shall be entertained in respect of
+acceptance or rejection of the tender.
+4.1.6 The TTD, reserves the right to terminate / amend/modify the
+contract without assigning any reason or advance notice to the
+tenderer /Supplier. Similarly, the terms of the tender may be
+amended/modified by TTD, if necessary, to ensure
+competitiveness and quality of procurement.
+4.1.7 The TTD will not hold any risk and responsibility for nonvisibility of the scanned and uploaded documents.
+4.1.8 The Documents that are uploaded online on e-market place
+will only be considered for Technical Bid Evaluation.
+4.1.9 The bidders shall pay EMD for Rs. 50,000/- (Rupees
+Fifty Thousands only) (drawn on/or after the date of
+tender notice). EMD shall be mandatorily paid in the
+shape of BG (Valid for 6 Months) / on line payment made
+in e-procurement platform, in favour of Executive
+Officer, TTD, Tirupati. (Any other mode of payment will
+be summarily rejected). Payment proof shall be
+enclosed.
+4.2 TENDER PRICES:
+4.2.1 The tenderer should quote most competitive rate as there
+will be no negotiations. The quoted rate is final and once
+accepted. No enhancement of price will be allowed. Tenderer
+shall not withdraw from the contract.
+4.2.2 TTD is not authorized to issue Form  C  or  D .
+4.2.3 No tender may be withdrawn in the interval between the
+deadline for submission of tenders and the expiration of the
+period of tender validity specified by the tenderer in the
+tender form. Withdrawal of a tender during this interval may
+result in the Tenderer s forfeiture of its EMD.
+4.2.4 Tirumala Tirupati Devasthanams, Tirupati does not bind itself
+to accept the lowest offer or tender for any specific item or all
+items and reserves to itself the right to accept or reject any
+tender or all tenders without assigning any reason thereof.
+4.2.5 Tirumala Tirupati Devasthanams, Tirupati reserves the right
+to cancel the tender for any or all equipment at any stage
+without assigning any reason thereof.
+4.2.6 The rates entered in contract schedules shall be for finished
+supply of goods in all respects inclusive of all taxes/charges
+whichever applicable.
+4.3 INSURANCE & LIABILITIES:
+4.3.1 All risks of loss of or damage to physical property and of
+personnel injury and death, which arise during and in
+consequence of the performance of the Contract are the
+responsibility of the Bidder.
+
+--- Page 20 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+considered and accepted all the terms and conditions. No
+enquiries, verbal or written, shall be entertained in respect of
+acceptance or rejection of the tender.
+
+4.1.6 The TTD, reserves the right to terminate / amend/modify the
+contract without assigning any reason or advance notice to the
+tenderer /Supplier. Similarly, the terms of the tender may be
+amended/modified by TTD, if necessary, to ensure
+competitiveness and quality of procurement.
+
+4.1.7 The TTD will not hold any risk and responsibility for nonvisibility of the scanned and uploaded documents.
+
+4.1.8 The Documents that are uploaded online on e-market place
+will only be considered for Technical Bid Evaluation.
+
+4.1.9 The bidders shall pay EMD for Rs. 50,000/- (Rupees
+Fifty Thousands only) (drawn on/or after the date of
+tender notice). EMD shall be mandatorily paid in the
+Shape of BG (Valid for 6 Months) / on line payment made
+in e-procurement platform, in favour of Executive
+Officer, TTD, Tirupati. (Any other mode of payment will
+be summarily rejected). Payment proof shall be
+enclosed.
+
+4.2 TENDER PRICES:
+
+4.2.1 The tenderer should quote most competitive rate as there
+will be no negotiations. The quoted rate is final and once
+accepted. No enhancement of price will be allowed. Tenderer
+Shall not withdraw from the contract.
+
+4.2.2 TTD is not authorized to issue Form  C  or  D .
+
+4.2.3 No tender may be withdrawn in the interval between the
+deadline for submission of tenders and the expiration of the
+period of tender validity specified by the tenderer in the
+tender form. Withdrawal of a tender during this interval may
+result in the Tenderer s forfeiture of its EMD.
+
+4.2.4 Tirumala Tirupati Devasthanams, Tirupati does not bind itself
+to accept the lowest offer or tender for any specific item or all
+items and reserves to itself the right to accept or reject any
+tender or all tenders without assigning any reason thereof.
+
+4.2.5 Tirumala Tirupati Devasthanams, Tirupati reserves the right
+to cancel the tender for any or all equipment at any stage
+without assigning any reason thereof.
+
+4.2.6 The rates entered in contract schedules shall be for finished
+supply of goods in all respects inclusive of all taxes/charges
+whichever applicable.
+
+4.3 INSURANCE & LIABILITIES:
+
+4.3.1 All risks of loss of or damage to physical property and of
+personnel injury and death, which arise during and in
+consequence of the performance of the Contract are the
+responsibility of the Bidder.
+
+--- Page 21 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+4.3.2 The tenderer has to cover insurance policy, sea borne
+insurance as per strike cargo clause (all risks) and peril
+including strike, riots, civil commotions, war risks from works
+of the Tenderer to the final destination Tirumala Tirupati
+Devasthanams, Tirupati, Andhra Pradesh, India including
+Installation, commissioning evidencing that the claims are
+payable in India. It will be the Tenderer responsibility to cover
+all risks against the direct damage and / or injury to the
+property and / or to the employees of T. T. D or to the agent of
+T. T. D, occurring during the Warranty Period.
+4.3.3 The bidder shall agree to and accept full and exclusive
+liability for the compliance with all obligations imposed and
+further agrees to defend, indemnify and hold owner harmless
+for any liability or penalty which may be imposed by the
+Central, State or local authority also from all claims, suits or
+proceedings that may be brought against the owner arising
+under growing out of or by reason of the work provided for by
+this contract whether brought by employees of the contract or
+by third parties or any central government, state government
+or local authority for the following Act(s) and liabilities.
+1. Employees State Insurance Act.
+2. Workmen Compensation & Employers Liability
+Insurance.
+3. Any other insurance required under law or
+regulations.
+4. Accident or injury to workmen.
+5. Damages to Client s property or to any person or
+any third party.
+4.3.4 The bidder shall indemnify and keep the owner harmless of
+all claims, damages or compensation payable at law in respect
+or in consequence of any accident or damages arising under or
+by reason of this agreement or execution of contract.
+4.3.5 It is suggested that the goods supplied under the contract
+shall be fully insured in a freely convertible currency against
+loss or damage incidental to manufacture or acquisition,
+transportation, storage, and delivery up to user site.
+4.3.6 The insurance should be for replacement value from
+Warehouse to warehouse (final destination)  on  All Risks
+valid upto 3 months till completion of delivery, installation and
+commissioning.
+4.4 The bidder shall indemnify and hold harness TTD against
+any/and all claims, demands and/or judgments of any nature
+brought against TTD arising out of the contract. The obligation
+under this paragraph shall survive even after the termination of
+this contract.
+4.5 ACTION WHERE NO SPECIFICATION:-
+In the case of any class of specifications or class of work of which
+there is no mention in the specifications or in the terms and
+
+--- Page 21 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+
+4.3.2 The tenderer has to cover insurance policy, sea borne
+insurance as per strike cargo clause (all risks) and peril
+including strike, riots, civil commotions, war risks from works
+of the Tenderer to the final destination Tirumala Tirupati
+Devasthanams, Tirupati, Andhra Pradesh, India including
+Installation, commissioning evidencing that the claims are
+payable in India. It will be the Tenderer responsibility to cover
+all risks against the direct damage and / or injury to the
+property and / or to the employees of T\T. D or to the agent of
+T. T. D, occurring during the Warranty Period.
+
+4.3.3 The bidder shall agree to and accept full and exclusive
+liability for the compliance with all obligations imposed and
+further agrees to defend, indemnify and hold owner harmless
+for any liability or penalty which may be imposed by the
+Central, State or local authority also from all claims, suits or
+proceedings that may be brought against the owner arising
+under growing out of or by reason of the work provided for by
+this contract whether brought by employees of the contract or
+by third parties or any central government, state government
+or local authority for the following Act(s) and liabilities.
+
+1. Employees State Insurance Act.
+
+2. Workmen Compensation & Employers Liability
+Insurance.
+
+3. Any other insurance required under law or
+regulations.
+
+4. Accident or injury to workmen.
+
+9. Damages to Client s property or to any person or
+any third party.
+
+4.3.4 The bidder shall indemnify and keep the owner harmless of
+all claims, damages or compensation payable at law in respect
+or in consequence of any accident or damages arising under or
+by reason of this agreement or execution of contract.
+
+4.3.5 It is suggested that the goods supplied under the contract
+Shall be fully insured in a freely convertible currency against
+loss or damage incidental to manufacture or acquisition,
+transportation, storage, and delivery up to user site.
+
+4.3.6 The insurance should be for replacement value from
+Warehouse to warehouse (final destination)  on  All Risks
+valid upto 3 months till completion of delivery, installation and
+commissioning.
+
+4.4 The bidder shall indemnify and hold harness TTD against
+any/and all claims, demands and/or judgments of any nature
+brought against TTD arising out of the contract. The obligation
+under this paragraph shall survive even after the termination of
+this contract.
+
+4.5 ACTION WHERE NO SPECIFICATION:-
+
+In the case of any class of specifications or class of work of which
+there is no mention in the specifications or in the terms and
+
+--- Page 22 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+conditions, such specifications shall be carried out in accordance
+with the instructions and requirement of TTD.
+4.6 In the event of any breach of agreement at any time by the
+bidder, the Contract will be terminated by the concerned officer
+TTD, Tirupati without any compensation payable to the bidder.
+The contract may also be put to an end at any time by the officer
+concerned, TTD, Tirupati on giving (7) Seven days notice to the
+bidder. Further any dispute arising will be subject to the
+jurisdiction of Tirupati only.
+4.7 Further, it is to specifically be accepted by the Tenderer when
+the Tenderer files the offer before T. T. Devasthanams that the
+acceptance or rejection of the offer by T. T. Devasthanams or
+methodology adopted by T. T. Devasthanams in short-listing the
+Agencies/Firms for the supply shall not become a cause of Action
+or Ground for the Tenderer to initiate any legal action before any
+Court or Courts of Law for obtaining any order, Injection,
+direction etc., from the Hon ble Court or Courts to stall the
+proceedings in T. T. Devasthanams.
+4.8 It is specifically accepted by the Tenderer/bidder that no
+employee of the Tenderer/ bidder shall under no circumstances be
+treated or deemed to be an  Employee  of TTD and TTD shall not
+have or be asked to or expected to accept or accepted any
+responsibility or liabilities as an  Employer  to any of the
+employees of the Tenderer/Bidder for the reason of making any
+payment continuously or extending any facility under this
+contract.
+4.9 ARBITRATION
+a. The TTD and the bidder shall make every effort to resolve
+amicably by direct in formal negotiation and disagreement or
+dispute arising between them under or in connection with the
+contract.
+b. In case of a dispute / difference arising between the TTD and
+the bidder relating to any matter arising out of or connected
+with this contract , such dispute or difference shall be referred
+to the venue of arbitration at place from where the contract is
+signed i. e. jurisdiction of Tirupathi courts only.
+NOTICE:- Any notice by one party to the other pursuant to the
+contract shall be sent in writing or by telegram or
+telex / fax and confirmed in writing to the address
+specified for the purpose in the contract. A notice shall
+be effective when delivered or on the notice s effective
+date, whichever is late.
+5.0 GENERAL (COMMERCIAL) CONDITIONS OF
+CONTRACT
+5.1 DEDUCTIONS
+
+--- Page 22 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+conditions, such specifications shall be carried out in accordance
+with the instructions and requirement of TTD.
+
+4.6 In the event of any breach of agreement at any time by the
+bidder, the Contract will be terminated by the concerned officer
+TTD, Tirupati without any compensation payable to the bidder.
+The contract may also be put to an end at any time by the officer
+concerned, TTD, Tirupati on giving (7) Seven days notice to the
+bidder. Further any dispute arising will be subject to the
+jurisdiction of Tirupati only.
+
+4.7 Further, it is to specifically be accepted by the Tenderer when
+the Tenderer files the offer before T. T. Devasthanams that the
+acceptance or rejection of the offer by T. T. Devasthanams or
+methodology adopted by T\T. Devasthanams in short-listing the
+Agencies/Firms for the supply shall not become a cause of Action
+or Ground for the Tenderer to initiate any legal action before any
+Court or Courts of Law for obtaining any order, Injection,
+direction etc., from the Hon ble Court or Courts to stall the
+proceedings in T. T. Devasthanams.
+
+4.8 It is specifically accepted by the Tenderer/bidder that no
+employee of the Tenderer/ bidder shall under no circumstances be
+treated or deemed to be an  Employee  of TTD and TTD shall not
+have or be asked to or expected to accept or accepted any
+responsibility or liabilities as an  Employer  to any of the
+employees of the Tenderer/Bidder for the reason of making any
+payment continuously or extending any facility under this
+contract.
+
+4.9 ARBITRATION
+
+a. The TTD and the bidder shall make every effort to resolve
+
+amicably by direct in formal negotiation and disagreement or
+
+dispute arising between them under or in connection with the
+contract.
+
+b. In case of a dispute / difference arising between the TTD and
+
+the bidder relating to any matter arising out of or connected
+
+with this contract , such dispute or difference shall be referred
+to the venue of arbitration at place from where the contract is
+
+Signed i. e. jurisdiction of Tirupathi courts only.
+
+NOTICE:- Any notice by one party to the other pursuant to the
+contract shall be sent in writing or by telegram or
+telex / fax and confirmed in writing to the address
+specified for the purpose in the contract. A notice shall
+be effective when delivered or on the notice s effective
+date, whichever is late.
+
+9.0 GENERAL (COMMERCIAL) CONDITIONS OF
+CONTRACT
+9.1 DEDUCTIONS
+
+a
+
+--- Page 23 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+Payments shall be subject to deductions of any amount
+for which the bidder is liable under the agreement
+against this contract.
+In case of over payments or wrong payment if any made
+to the bidder due to wrong interpretation of the
+provisions of the contract, or Contract conditions etc.,
+such un authorized payment will be deducted in the
+subsequent bills or final bill for the work or from the bills
+under any other contracts with the T. T. Devasthanams /
+Government or at any time thereafter from the deposits
+available with the T. T. Devasthanams.
+Any recovery or recoveries advised by the Government
+Department either state or central, due to non-fulfillment
+of any contract entered into with them by the bidder
+shall be recovered from any bill or deposits of the bidder.
+5.2 TERMINATION FOR DEFAULT :
+5.2.1 The TTD may, without prejudice to any other remedy for
+breach of contract, by written notice of default, sent to the
+supplier, terminate his contract in whole or in part if :-
+a) The bidder / vendor fails to perform any other
+obligation(s) under contract
+b) The bidder / vendor does not remedy his failure within
+a guarantee period after receipt of the default notice from
+TTD.
+5.2.3 TTD reserves the right to charge penalty as decided by the
+Executive Officer or withhold payment for any unsatisfactory
+quality in work by the agency without prejudice to its other
+rights. In this regard, the decision of the Executive Officer is
+final. The agency is further liable to reimburse/compensate the
+TTD or third party for any loss, damage etc., caused or arisen
+out of the negligence, or breach of contract.
+5.2.4 If the Tenderer, in the opinion of TTD, fails or neglects to be
+complied with any of the terms and conditions of the contract
+or with any orders issued, then in such a case, the TTD shall
+without prejudice to any other right or remedies under this
+contract has a right and be entitled to cancel the contract by
+giving a notice in writing to the bidder without being liable to
+pay any compensation for such cancellation.
+5.3 BREACH OF AGREEMENT CONDITIONS
+5.3.1 In the event of any breach of agreement at any time by the
+bidder, the Contract will be terminated by the concerned
+officer TTD., Tirupati without any compensation to the bidder.
+The contract may also be put to an end at any time by the
+officer concerned, TTD, Tirupati on giving (7) seven days
+
+--- Page 23 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+
+Payments shall be subject to deductions of any amount
+for which the bidder is liable under the agreement
+against this contract.
+
+=  In case of over payments or wrong payment if any made
+to the bidder due to wrong interpretation of the
+provisions of the contract, or Contract conditions etc.,
+such un authorized payment will be deducted in the
+Subsequent bills or final bill for the work or from the bills
+under any other contracts with the T. T. Devasthanams /
+Government or at any time thereafter from the deposits
+available with the T. T. Devasthanams.
+
+a  Any recovery or recoveries advised by the Government
+Department either state or central, due to non-fulfillment
+of any contract entered into with them by the bidder
+Shall be recovered from any bill or deposits of the bidder.
+
+9.2 TERMINATION FOR DEFAULT :
+
+9.2.1 The TTD may, without prejudice to any other remedy for
+breach of contract, by written notice of default, sent to the
+Supplier, terminate his contract in whole or in part if :-
+
+a) The bidder / vendor fails to perform any other
+obligation(s) under contract
+
+b) The bidder / vendor does not remedy his failure within
+a guarantee period after receipt of the default notice from
+TTD.
+
+9.2.3 TTD reserves the right to charge penalty as decided by the
+Executive Officer or withhold payment for any unsatisfactory
+quality in work by the agency without prejudice to its other
+rights. In this regard, the decision of the Executive Officer is
+final. The agency is further liable to reimburse/compensate the
+TTD or third party for any loss, damage etc., caused or arisen
+out of the negligence, or breach of contract.
+
+9.2.4 If the Tenderer, in the opinion of TTD, fails or neglects to be
+complied with any of the terms and conditions of the contract
+or with any orders issued, then in such a case, the TTD shall
+without prejudice to any other right or remedies under this
+contract has a right and be entitled to cancel the contract by
+giving a notice in writing to the bidder without being liable to
+pay any compensation for such cancellation.
+
+9.3 BREACH OF AGREEMENT CONDITIONS
+
+9.3.1 In the event of any breach of agreement at any time by the
+bidder, the Contract will be terminated by the concerned
+officer TTD., Tirupati without any compensation to the bidder.
+The contract may also be put to an end at any time by the
+officer concerned, TTD, Tirupati on giving (7) seven days
+
+--- Page 24 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+notice to the bidder. Further any dispute arising will be
+subjected to the jurisdiction of Tirupati only.
+5.3.2 For breach of any of the Tender conditions, the Security
+deposits are liable to be forfeited duly blacklisting the firm.
+Further, non-performance of any of the contract provision to
+the satisfaction of TTD will disqualify the supplier to
+participate in the tender for the next three years.
+5.3.3 The contract or any part, shares or interest of the contract is
+not to be transferred or assigned by the bidder directly or
+indirectly to any person whomsoever.
+5.4 SPECIAL CONDITIONS FOR INCOME TAX AND GST
+During the currency of the contract deduction of Income tax at
+2.00% will be applicable & GST is payable by the vendor himself
+as in force and the rates of various items shall remain unaffected
+by any change in the rate of GST that may be announced from
+time to time by the Government. The rate at which such tax is
+payable will be deducted from the running bills of the
+manufacturer /Vendor as per the instructions issued by the
+Government from time to time.
+6.0 SCOPE OF WORK:
+6.01 Delivery and Implementation
+6.02 Provide a cloud-based, AI-powered chatbot
+solution hosted on a secure platform for integration across
+TTD s digital channels, including the website and mobile
+apps.
+6.03 Ensure smooth integration with TTD s existing
+systems, such as booking services, donations, Temple
+information, event details etc.
+6.04 The Chatbot must continuously learn and improve
+its responses through supervised machine learning and
+user feedback.
+6.05 The platform should be compatible with visually
+impaired users and support accessibility features.
+6.06 Customer Service Capabilities
+6.06.01The chatbot must handle a wide range of
+queries related to TTD services, including temple
+darshan timings, seva booking, donation options,
+accommodation, transport, and more.
+6.06.02It should notify users about service updates,
+important temple events, and any changes in
+scheduling via push notifications.
+6.06.03The chatbot should be able to provide FAQs,
+how-to guides, and other helpful resources to assist
+users in navigating the TTD services.
+
+--- Page 24 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+notice to the bidder. Further any dispute arising will be
+subjected to the jurisdiction of Tirupati only.
+
+9.3.2 For breach of any of the Tender conditions, the Security
+deposits are liable to be forfeited duly blacklisting the firm.
+Further, non-performance of any of the contract provision to
+the satisfaction of TTD will disqualify the supplier to
+participate in the tender for the next three years.
+
+9.3.3 The contract or any part, shares or interest of the contract is
+not to be transferred or assigned by the bidder directly or
+indirectly to any person whomsoever.
+
+9.4 SPECIAL CONDITIONS FOR INCOME TAX AND GST
+During the currency of the contract deduction of Income tax at
+2.00% will be applicable & GST is payable by the vendor himself
+as in force and the rates of various items shall remain unaffected
+by any change in the rate of GST that may be announced from
+time to time by the Government. The rate at which such tax is
+payable will be deducted from the running bills of the
+manufacturer /Vendor as per the instructions issued by the
+Government from time to time.
+
+6.0 SCOPE OF WORK:
+
+6.01 Delivery and Implementation
+6.02 Provide a cloud-based, AlI-powered chatbot
+solution hosted on a secure platform for integration across
+TTD s digital channels, including the website and mobile
+apps.
+6.03 Ensure smooth integration with TTD s existing
+systems, such as booking services, donations, Temple
+information, event details etc.
+6.04 The Chatbot must continuously learn and improve
+its responses through supervised machine learning and
+user feedback.
+6.05 The platform should be compatible with visually
+impaired users and support accessibility features.
+6.06 Customer Service Capabilities
+6.06.01The chatbot must handle a wide range of
+queries related to TTD services, including temple
+darshan timings, seva booking, donation options,
+accommodation, transport, and more.
+6.06.02It should notify users about service updates,
+important temple events, and any changes in
+scheduling via push notifications.
+6.06.03The chatbot should be able to provide FAQs,
+how-to guides, and other helpful resources to assist
+users in navigating the ITD services.
+
+--- Page 25 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+6.07 Virtual Personality
+6.07.01 The chatbot must be programmed with a
+friendly, respectful, and empathetic personality that
+aligns with the values and traditions of TTD.
+6.07.02 The bidder is responsible for the chatbot s
+UX/UI design, including wireframes, flow design, and
+conversation templates that reflect TTD s brand.
+6.08 Two-Way Speech Integration
+6.08.01The chatbot should support speech-to-text
+(S2T) and text-to-speech (T2S) technologies, enabling
+voice-based interactions in addition to text
+input/output.
+6.09 NLP Capabilities
+6.09.01 Implement advanced NLP features, such as
+sentiment analysis, tone detection, automatic
+conversation validation, goal-based flows, and context
+tracking to enhance the interaction.
+6.10 Conversational Patterns
+6.10.01 The Chatbot should facilitate natural, freeflowing conversations, allowing users to ask complex,
+multi-faceted questions without being restricted to a
+predefined template.
+6.10.02 It should provide users with step-by-step
+guidance for booking sevas, making donations, or
+seeking other temple-related services.
+6.10.03 The chatbot should also use predictive
+analysis to personalize responses based on the user s
+previous interactions.
+6.11 Seamless Transfer to Live Agent
+6.11.01 If the chatbot cannot resolve a user query, it
+must be able to transfer the conversation to a
+human customer service representative with
+complete context, including the chat history.
+6.11.02 Transfer to live agents should occur when:
+6.11.03 The chatbot fails to understand the user s
+intent after multiple attempts.
+6.11.04 The user requests assistance from a live
+agent.
+6.11.05 The user expresses frustration or uses
+inappropriate language.
+6.12 Platform Agnostic
+6.12.01The chatbot must be deployable on TTD s
+website and mobile apps with responsive design
+across all major browsers and mobile platforms
+
+--- Page 25 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+6.07 Virtual Personality
+6.07.01 The chatbot must be programmed with a
+friendly, respectful, and empathetic personality that
+aligns with the values and traditions of TTD.
+6.07.02 The bidder is responsible for the chatbot s
+UX/UI design, including wireframes, flow design, and
+conversation templates that reflect TTD s brand.
+6.08 Two-Way Speech Integration
+6.08.01The chatbot should support speech-to-text
+(S2T) and text-to-speech (IT2S) technologies, enabling
+voice-based interactions in addition to _ text
+input/output.
+6.09 NLP Capabilities
+6.09.01 Implement advanced NLP features, such as
+sentiment analysis, tone detection, automatic
+conversation validation, goal-based flows, and context
+tracking to enhance the interaction.
+6.10 Conversational Patterns
+6.10.01 The Chatbot should facilitate natural, freeflowing conversations, allowing users to ask complex,
+multi-faceted questions without being restricted to a
+predefined template.
+6.10.02 It should provide users with step-by-step
+guidance for booking sevas, making donations, or
+seeking other temple-related services.
+6.10.03 The chatbot should also use predictive
+analysis to personalize responses based on the user s
+previous interactions.
+6.11 Seamless Transfer to Live Agent
+6.11.01 If the chatbot cannot resolve a user query, it
+must be able to transfer the conversation to a
+human customer. service representative with
+complete context, including the chat history.
+6.11.02 Transfer to live agents should occur when:
+6.11.03 The chatbot fails to understand the user s
+intent after multiple attempts.
+6.11.04 The user requests assistance from a live
+agent.
+6.11.05 The user expresses frustration or uses
+inappropriate language.
+6.12 Platform Agnostic
+6.12.01The chatbot must be deployable on TTD s
+website and mobile apps with responsive design
+across all major browsers and mobile platforms
+
+--- Page 26 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+(Android, iOS).
+6.13 User Authentication
+6.13.01The chatbot should have the ability to
+authenticate users based on registered mobile
+numbers or email addresses through OTP for
+secure and personalized services.
+6.14 Media Compatibility
+6.14.01The chatbot should be capable of
+displaying and processing video, audio, images,
+rich text, forms, and cards in commonly used
+formats.
+6.15 Concurrent User Support
+6.15.01The chatbot should be capable of handling
+a maximum possible concurrent user, ensuring
+scalability during peak traffic times.
+6.16 Ongoing Training and Knowledgebase Updates
+6.16.01Regular updates to the chatbot s
+knowledge base based on new TTD offerings,
+changes in services, or customer feedback.
+6.16.02The platform should allow TTD staff to
+easily update FAQs and other information relevant
+to the chatbot.
+6.17 Storage of Chat and User History
+6.17.02The chatbot should securely capture user
+information such as name, contact details, and
+relevant preferences for future interactions.
+6.17.03It should generate real-time usage
+statistics and provide comprehensive reporting on
+chatbot performance, user engagement, and
+service requests.
+6.18 Maintenance and Support
+6.18.01Should provide continuous maintenance,
+monitoring, and troubleshooting of the chatbot.
+6.18.02The chatbot should be updated regularly
+with new features, improved functionality, and
+security patches.
+6.19 Audit and Compliance Management
+6.19.01Should ensure the chatbot complies with
+all security, data privacy, and regulatory
+standards set by TTD and the Government of
+India.
+6.19.02Continuous risk assessments shall be
+conducted to proactively manage any
+
+--- Page 26 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+(Android, iOS).
+
+6.13 User Authentication
+6.13.01The chatbot should have the ability to
+authenticate users based on registered mobile
+numbers or email addresses through OTP for
+secure and personalized services.
+
+6.14 Media Compatibility
+6.14.01The chatbot should be capable of
+displaying and processing video, audio, images,
+rich text, forms, and cards in commonly used
+formats.
+
+6.15 Concurrent User Support
+6.15.01The chatbot should be capable of handling
+a maximum possible concurrent user, ensuring
+scalability during peak traffic times.
+
+6.16 Ongoing Training and Knowledgebase Updates
+6.16.01Regular updates to the - chatbot s
+knowledge base based on new TTD offerings,
+changes in services, or customer feedback.
+6.16.02The platform should allow TTD staff to
+easily update FAQs and other information relevant
+to the chatbot.
+
+6.17 Storage of Chat and User History
+6.17.02The chatbot should securely capture user
+information such as name, contact details, and
+relevant preferences for future interactions.
+6.17.03It should generate  real-time usage
+Statistics and provide comprehensive reporting on
+chatbot performance, user engagement, and
+service requests.
+
+6.18 Maintenance and Support
+6.18.01Should provide continuous maintenance,
+monitoring, and troubleshooting of the chatbot.
+6.18.02The chatbot should be updated regularly
+with new features, improved functionality, and
+security patches.
+
+6.19 Audit and Compliance Management
+6.19.01Should ensure the chatbot complies with
+all security, data privacy, and _ regulatory
+Standards set by TTD and the Government of
+India.
+6.19.02Continuous risk assessments shall be
+conducted to proactively manage any
+
+--- Page 27 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+vulnerabilities or threats.
+6.20 Data Security and Confidentiality
+6.20.01The chatbot must incorporate strong
+security measures, including data encryption,
+secure user authentication, and role-based
+access control to ensure that sensitive
+information remains confidential.
+6.20.02Must adhere to TTD s data security
+policies and will not disclose any user data to
+third parties without explicit consent, as per the
+non-disclosure agreement.
+6.21 Data Backup Plan
+6.21.01The platform must support scheduled
+data backups in line with TTD s policies to ensure
+data integrity and availability.
+6.22 Chatbot Performance Analytics
+6.22.01Should provide detailed dashboards for
+monitoring chatbot performance, including:
+6.22.01.01 User Analytics: Active users,
+engagement rates, new vs. returning users.
+6.22.01.02 Conversation Analytics:
+Number of interactions, chatbot success rates,
+failed interactions.
+6.22.01.03 Chatbot Performance:
+Response time, fallback rates,
+uptime/downtime.
+6.22.01.04 Feedback Analytics: User
+satisfaction, ratings, and feedback analysis for
+continuous improvement.
+6.23 Service and Support Model
+6.23.01 Support Structure: The bidder will
+provide 24/7 support to ensure the chatbot runs
+smoothly, addressing any technical or functional
+issues promptly.
+6.23.02 Reporting: Monthly and real-time
+reports on the chatbot s performance, user
+satisfaction, and operational metrics.
+6.23.03 Enhancements: Proactively implement
+new features and improvements based on
+customer feedback and emerging trends.
+7. PAYMENT :
+7.1 Payments will be made at the end of each phase against the
+
+--- Page 27 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+vulnerabilities or threats.
+6.20 Data Security and Confidentiality
+6.20.01The chatbot must incorporate strong
+security measures, including data encryption,
+secure user authentication, and _ role-based
+access control to ensure  that _ sensitive
+information remains confidential.
+6.20.02Must adhere to TITD s data_ security
+policies and will not disclose any user data to
+third parties without explicit consent, as per the
+non-disclosure agreement.
+6.21 Data Backup Plan
+6.21.01The platform must support scheduled
+data backups in line with TTD s policies to ensure
+data integrity and availability.
+6.22 Chatbot Performance Analytics
+6.22.01Should provide detailed dashboards for
+monitoring chatbot performance, including:
+6.22.01.01 User Analytics: Active users,
+engagement rates, new vs. returning users.
+6.22.01.02 Conversation Analytics:
+Number of interactions, chatbot success rates,
+failed interactions.
+6.22.01.03 Chatbot Performance:
+Response time, fallback rates,
+uptime/downtime.
+6.22.01.04 Feedback Analytics: User
+Satisfaction, ratings, and feedback analysis for
+continuous improvement.
+6.23 Service and Support Model
+6.23.01 Support Structure: The bidder will
+provide 24/7 support to ensure the chatbot runs
+smoothly, addressing any technical or functional
+issues promptly.
+6.23.02 Reporting: Monthly and_ real-time
+reports on the chatbot s performance, user
+satisfaction, and operational metrics.
+6.23.03 Enhancements: Proactively implement
+new features and improvements based on
+customer feedback and emerging trends.
+7. PAYMENT :
+7.1 Payments will be made at the end of each phase against the
+
+--- Page 28 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+Bills raised to the Competent Authorities only after the
+completion of each deliverable mile stone subject to
+satisfactory performance. Each deliverable mile stone shall be
+submitted in proper documentation to enable TTD. TTD shall
+review and revert within time frame of 10 days, regarding
+acceptance of the respective mile stone.
+7.2 Payment shall be made within 30 days from the date of
+submission of bills duly supported by the system log with the
+performance report from the concerned IT Department staff of
+TTD.
+a. Deliverable and Payment Schedule for Item No.1 of BOQ :
+Phase Deliverable Time Percentage
+line payment
+allocation on
+development
+cost
+Phase-Planning & Designing: submission of T+2 10%
+I requirement document, use-case document, weeks
+platform selection, integration document
+Design & prototyping: Conversation Flow T+4 15%
+diagrams, UI/UX design, working model weeks
+demonstration of the Chatbot
+Phase-Development & Integration: Code T+10 15%
+II documentation, API documentation, Test weeks
+plan & results, User Acceptance Test
+Deployment: Hosting service provider T+12 40%
+approvals, Deployment to Live weeks
+environment, Performance and feedback
+reports
+Phase-Post Go-Live support: 24x7 Real-time 12 20%
+III monitoring, regular updates & bug fixes, months
+feature enhancements based on user post
+feedback reports / performance data, GoSatisfactory performance & support for one Live
+year post Go-Live date. date
+T = Project Kick off Date.
+b. Payment Schedule for Item No.2 & 3 of BOQ : Annual charges
+quoted for one year split into four quarters and payments will be
+made end of each quarter against the Bills raised to the
+Competent Authorities only after the completion of each quarter
+subject to satisfactory performance,
+
+--- Page 28 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+Bills raised to the Competent Authorities only after the
+completion of each deliverable mile stone   subject to
+satisfactory performance. Each deliverable mile stone shall be
+Submitted in proper documentation to enable TTD. TTD shall
+review and revert within time frame of 10 days, regarding
+acceptance of the respective mile stone.
+
+7.2 Payment shall be made within 30 days from the date of
+submission of bills duly supported by the system log with the
+performance report from the concerned IT Department staff of
+TTD.
+
+a. Deliverable and Payment Schedule for Item No.1 of BOQ:
+
+Phase Deliverable Time | Percentage
+line payment
+allocation on
+development
+cost
+Phase-|Planning & Designing: submission of} T+2 10%
+| requirement document, use-case document,| weeks
+platform selection, integration document
+Design & prototyping: Conversation Flow) T+4 15%
+diagrams, UI/UX design, working model] weeks
+demonstration of the Chatbot
+Phase-|Development Si Integration: Code} T+10 15%
+ree ede |
+plan & results, User Acceptance Test
+Deployment: Hosting service  provider) T+12 40%
+approvals, Deployment to Live] weeks
+environment, Performance and feedback
+reports
+Phase-|Post Go-Live support: 24x7 Real-time| 12 20%
+Il monitoring, regular updates & bug fixes, fmonths
+feature enhancements based on_ user! post
+feedback reports / performance data,| GoSatisfactory performance & support for one} Live
+year post Go-Live date. date
+T = Project Kick off Date.
+
+b. Payment Schedule for Item No.2 & 3 of BOQ: Annual charges
+quoted for one year split into four quarters and payments will be
+made end of each quarter against the Bills raised to the
+Competent Authorities only after the completion of each quarter
+
+subject to satisfactory performance,
+
+--- Page 29 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+8.0 PURCHASER S RIGHT.
+8.1 In case of failure by the firm to deliver the solution within the
+period specified, the concerned officer, or any other officer
+authorized by him shall have the powers to reject such bid and
+to utilise service from any other firm and excess of cost so
+incurred by the concerned officer, TTD, over the contract price
+together with all charges and expenses attached to the
+purchase shall be recoverable by the concerned officer, TTD.,
+from the contractor s EMD s/Security deposits available with
+TTD.
+8.2 TTD reserves right to impose penalty for noncompliance of
+delivery within the specified period in the supply order.
+9.0 ADDITIONS OF NEW GOODS
+9.1 TTD will have the right to increase or decrease the scope of
+work with minor deviations without affecting basic scope of
+work explained.
+10. EXEMPTION
+10.1 The bidder shall not be liable for failure to perform any of its
+obligations under or arising out this contract, if such failure
+results from any force measures and / of or any measures
+taken by the Government what so ever which renders it
+impossible or impracticable for bidder like damage resulting
+from accidents, fire, lighting, neglected or misuse, failure or
+unclean electrical power, air conditioning or humidity control
+or due to environment conditions like thunders.
+11 MISCELLANEOUS CONDITIONS:
+11.1 It is the responsibility of the contractor to strictly abide by
+directions / advice / guidelines and best practices issued by CERT
+In & Other Government agencies from time to time on Cyber
+Security & Information Security.
+12 Penalty
+In case of delays from the agreed deliverables / mile stone
+during the development & implementation stage and any
+downtime with Chatbot or Hosting platform observed post GoLive of the application, the following penalty are applicable:
+S. No. Service levelDefinition Target Penalty
+objective
+1 Delay in eachAny lateDelay inUpto 7 days: 0.5% of
+mile stonedelivery ofany phase /respective release of
+defined indefined mile stoneimplementation payment.
+
+--- Page 29 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+8.0 PURCHASER S RIGHT.
+
+8.1 In case of failure by the firm to deliver the solution within the
+period specified, the concerned officer, or any other officer
+authorized by him shall have the powers to reject such bid and
+to utilise service from any other firm and excess of cost so
+incurred by the concerned officer, TTD, over the contract price
+together with all charges and expenses attached to the
+purchase shall be recoverable by the concerned officer, TTD.,
+from the contractor s EMD s/Security deposits available with
+TTD.
+
+8.2  TTD reserves right to impose penalty for noncompliance of
+delivery within the specified period in the supply order.
+
+9.0 ADDITIONS OF NEW GOODS
+
+9.1 TTD will have the right to increase or decrease the scope of
+work with minor deviations without affecting basic scope of
+work explained.
+
+10. EXEMPTION
+
+10.1 The bidder shall not be liable for failure to perform any of its
+obligations under or arising out this contract, if such failure
+results from any force measures and / of or any measures
+taken by the Government what so ever which renders it
+impossible or impracticable for bidder like damage resulting
+from accidents, fire, lighting, neglected or misuse, failure or
+unclean electrical power, air conditioning or humidity control
+or due to environment conditions like thunders.
+
+11 MISCELLANEOUS CONDITIONS:
+
+11.1 It is the responsibility of the contractor to strictly abide by
+directions / advice / guidelines and best practices issued by CERT -
+In & Other Government agencies from time to time on Cyber
+security & Information Security.
+
+12 Penalty
+In case of delays from the agreed deliverables / mile stone
+during the development & implementation stage and any
+downtime with Chatbot or Hosting platform observed post GoLive of the application, the following penalty are applicable:
+S. No./Service leveljDefinition |Target Penalty
+objective
+1 Delay in each\Any late|Delay inJUpto 7 days: 0.5% o
+mile stonejdelivery oflany phase /jrespective release of
+defined injdefined mile stonelimplementation payment.
+
+--- Page 30 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+clause 7.2 phases in>= 7 days. >7 and < = 15 days: 1%
+item 1 of of respective release of
+BOQ implementation payment.
+> 15 and < = 30 days: 2%
+of respective release of
+implementation payment.
+> 30 days: 5% of
+respective release of
+implementation payment.
+In case the delay is more
+than 2 months, TTD
+reserves right to
+terminate the contract.
+2 Availability of Downtime Downtime > 1 hour and < = 3
+Chat botof chatbotof Chatbothours: 0.5% of Quarterly
+application application for >= onePayment of item 2 of
+post Go-Livepost hour in aBOQ.
+on Hosteddeployment day
+> 3 hours and < = 6
+CSP
+hours: 1 % of Quarterly
+Payment of item 2 of
+BOQ.
+> 6 hours and < = 12
+hours: 2% of Quarterly
+Payment of item 2 of
+BOQ.
+> 12 hours and < = 24
+hours: 3% of Quarterly
+Payment of item 2 of
+BOQ.
+In case the service is not
+available continuously
+more than 24 hours: 5%
+of Quarterly Payment of
+item 2 of BOQ.
+3 Availability of Downtime Downtime > 1 hour and < = 1
+Hosting of Hostingof Hostinghours: 0.5% of Quarterly
+platform withplatform platform Payment of item 3 of
+CSP post >= oneBOQ.
+deployment hour in a
+> 1 hours and < = 3
+day
+hours: 1 % of Quarterly
+Payment of item 3 of
+BOQ.
+
+--- Page 30 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+clause 7.2 phases inl>= 7 days. | >7 and < = 15 days: 1%
+item 1 oO of respective release o
+BOQ implementation payment.
+> 15 and < = 30 days: 2%
+of respective release o
+implementation payment.
+> 30 days: 5% oO
+respective release ' of
+implementation payment.
+In case the delay is more
+than 2 months, TTD
+reserves right 1K6)
+terminate the contract.
+
+2 Availability of/Downtime |Downtime |> 1 hour and < =3
+Chat botjof chatbotiof Chatbotjhours: 0.5% of Quarterly
+application application \for >= one|Payment of item 2 of
+post Go-Live|post hour in ajBOQ.
+on Hosted|deployment |day
+CSP > 3 hours and < =6
+
+hours: 1 % of Quarterly
+Payment of item 2 of
+BOQ.
+
+> 6 hours and < = 12
+hours: 2% of Quarterly
+Payment of item 2 of
+BOQ.
+
+> 12 hours and < = 24
+hours: 3% of Quarterly
+Payment of item 2 of
+BOQ.
+
+In case the service is not
+available continuously
+more than 24 hours: 5%
+of Quarterly Payment of
+item 2 of BOQ.
+
+3 Availability of[Downtime |Downtime |> 1 hour and < = 1
+Hosting of Hostingljof Hostingjhours: 0.5% of Quarterly
+platform with|platform platform Payment of item 3 of
+CSP post >= one|BOQ.
+
+deployment/hour in a
+day > 1 hours and<=3
+hours: 1 % of Quarterly
+Payment of item 3 of
+BOQ.
+
+--- Page 31 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+> 3 hours and < = 6
+hours: 2% of Quarterly
+Payment of item 3 of
+BOQ.
+> 6 hours and < = 24
+hours: 3% of Quarterly
+Payment of item 3 of
+BOQ.
+In case the service is not
+available continuously
+more than 24 hours: 5%
+of Quarterly Payment of
+item 3 of BOQ.
+13 PRICE BID FINALIZATION:
+13.01 Evaluation is based on tender wise.
+14.0 ANNEXURE
+14.01 ANNEXURE  I: CHECKLIST TO ACOMPANY THE
+TENDER
+(QUALIFICATION INFORMATION)
+Sl.
+Description Remarks
+No
+1. The bidder as a legal entity, must be incorporated Yes/No
+and registered in India under the Indian Companies
+Act 1956 and should have been in operations in
+India for minimum of Five (5) years.
+2. The Bidder should have experience in designing, Yes/No
+developing, implementing, and maintaining an AIbased, NLP-powered chatbot solution in India. In
+this regard, the bidder must have successfully
+executed single / multiple Chatbot
+implementations worth of not less than Rupees
+fifty lakhs, for a Government / PSU / reputed
+private organisation in India, for which satisfactory
+completion certificate from the Competent
+
+--- Page 31 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+> 3 hours and <=6
+hours: 2% of Quarterly
+Payment of item 3 of
+BOQ.
+> 6 hours and < = 24
+hours: 3% of Quarterly
+Payment of item 3 of
+BOQ.
+
+In case the service is not
+available continuously
+more than 24 hours: 5%
+of Quarterly Payment of
+item 3 of BOQ.
+13 PRICE BID FINALIZATION:
+13.01 Evaluation is based on tender wise.
+14.0 ANNEXURE
+14.01 ANNEXURE -I: CHECKLIST TO ACOMPANY THE
+TENDER
+(QUALIFICATION INFORMATION)
+1./The bidder as a legal entity, must be incorporated |Yes/No
+and registered in India under the Indian Companies
+Act 1956 and should have been in operations in
+India for minimum of Five (5) years.
+2.|The Bidder should have experience in designing, |Yes/No
+developing, implementing, and maintaining an AIbased, NLP-powered chatbot solution in India. In
+this regard, the bidder must have _ successfully
+executed single / multiple Chatbot
+implementations worth of not less than Rupees
+fifty lakhs, for a Government / PSU / reputed
+private organisation in India, for which satisfactory
+completion certificate from the Competent
+
+--- Page 32 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+Authority has to be submitted.
+3. The bidder should have turnover of at least Rs. 100.00Yes/No
+Lakh in any one year of the last three financial years i. e.,
+2022 23, 2023 24, and 2024 25. Copies of the proof
+should be enclosed.
+4 The Bidder shall be ISO Certified for quality with ISO Yes/No
+27001:2013 & ISO 20000-1:2018.
+5 The Bidder shall provide authorisation by offered Cloud Yes/No
+Service Provider (CSP) to participate in the tender for
+services.
+The offered Cloud Service Provider should be compliant
+with CSP qualifying criteria mentioned in Annexure-IV
+and shall enclose the following documents pertaining to
+the Cloud Service Provider. Yes/No
+I. Certificate of Incorporation and GST Registration Yes/No
+Certificate of the Cloud Service Provider.
+II. CSP must have experience of provisioning cloud for
+10 years for Private/PSU/Central or State Govt. Proof
+Yes/No
+of work orders and satisfactory performance
+certificate from clients shall be enclosed.
+Yes/No
+III. CSP Empanelment Certificate by Ministry of
+Electronics and Information Technology (MeitY).
+IV. Data Centre Tier III Certificate, certified under
+Yes/No
+TIA942 or Uptime Institution certification.
+V. CSP should maintain relevant security standards viz.,
+ISO/IEC 27001, ISO/IEC 27017, ISO/IEC 27018 and
+proof of relevant certificates shall be enclosed Yes/No
+VI. The CSP should not be black listed by
+Private/PSU/Central or State Govt. Letter from
+authorized signatory on the letter head of CSP
+regarding non-black listing shall be enclosed.
+6 The Bidder must have valid Registration of GST and Yes/No
+PAN. Copies of the same should be enclosed.
+7 The bidder should submit/give declaration stating that Yes/No
+they are not debarred/blacklisted by any State
+Government, Central Government, Central & State Govt.
+Undertakings/enterprises/Organizations and by any
+other Quasi Government bodies/Organizations in India
+for non-satisfactory performance, corrupt & Fraudulent
+or any other unethical business practices.
+If the bidder is debarred/ blacklisted as mentioned Yes/No
+above, such bidder becomes ineligible to participate in
+the bidding process. In-case of any concealing of
+information relating to blacklisting or pending of cases
+
+--- Page 32 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+Authority has to be submitted.
+
+3./The bidder should have turnover of at least Rs. 100.00/Yes/No
+Lakh in any one year of the last three financial years i. e.,
+2022-23, 2023-24, and 2024-25. Copies of the proo
+Should be enclosed.
+
+27001:2013 & ISO 20000-1:2018.
+
+5 |The Bidder shall provide authorisation by offered Cloud [Yes/No
+Service Provider (CSP) to participate in the tender for
+Services.
+
+The offered Cloud Service Provider should be compliant
+
+with CSP qualifying criteria mentioned in Annexure-IV
+
+and shall enclose the following documents pertaining to
+
+the Cloud Service Provider. Yes/No
+|. Certificate of Incorporation and GST Registration Yes/No
+Certificate of the Cloud Service Provider.
+
+ll. CSP must have experience of provisioning cloud for
+10 years for Private/PSU/Central or State Govt. Proof
+of work orders and satisfactory performance Yes/No
+certificate from clients shall be enclosed.
+
+lll. CSP Empanelment Certificate by Ministry of Yes/No
+Flectronics and Information Technology (MeitY).
+
+IV. Data Centre Tier III Certificate, certified under TING
+TIA942 or Uptime Institution certification.
+
+V. CSP should maintain relevant security standards viz.,
+ISO/IEC 27001, ISO/IEC 27017, ISO/IEC 27018 and
+proof of relevant certificates shall be enclosed Yes/No
+
+VI. The CSP should not be black listed by
+Private/PSU/Central or State Govt. Letter from
+authorized signatory on the letter head of CSP
+regarding non-black listing shall be enclosed.
+
+The Bidder must have valid Registration of GST and /Yes/No
+
+Pee cee ae pe
+
+7 |The bidder should submit/give declaration stating that [Yes/No
+
+they are not debarred/blacklisted by any State
+
+ee
+
+Undertakings/enterprises/Organizations and by any
+
+other Quasi Government bodies/Organizations in India
+
+for non-satisfactory performance, corrupt & Fraudulent
+
+or any other unethical business practices.
+
+If the bidder is debarred/ blacklisted as mentioned |/Yes/No
+above, such bidder becomes ineligible to participate in
+
+the bidding process. In-case of any concealing of
+information relating to blacklisting or pending of cases
+
+--- Page 33 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+as mentioned above or submission of fake
+information/fake documents, TTD reserves the right to
+cancel the work order/contract allotted, apart from
+forfeiting TTD reserves the right further to take penal
+action on the bidder.
+8 The Tenderer should produce Liquid assets and / or Yes/No
+credit facilities of not less than Rs. 35.00 Lakh (Credit
+facility / letter of credits / Solvency certificates from
+Nationalized Banks or any scheduled commercial bank
+etc). The solvency certificate should Not older than one
+year from the date of bid submission and should have
+the validity sufficiently beyond the date of tender.
+9 EMD for an amount of Rs. 50,000/- (Rupees Fifty Yes/No
+Thousands Only) (drawn on/or after the date of tender
+notice). EMD shall be mandatorily paid in the shape of
+BG (Valid for 6 Months) / on line payment made in eprocurement platform, in favour of Executive Officer,
+TTD, Tirupati. (Any other mode of payment will be
+summarily rejected). Copy of the same should be
+enclosed.
+Note : Relevant documents in support of above should be
+furnished.
+7.2 Annexure-II:
+PROFORMA BANK GUARANTEE FOR ADDITIONAL SECURITY
+DEPOSIT
+_______________________________________________(name and
+address of Department) _______________________________________________
+WHEREAS _______________________________ (name and address of
+Contractor ) (hereinafter called  the Contractor ) has undertaken, in
+pursuance of Contract No. ________ dated: ____________ to execute
+_________________________ [name of Contract and brief description of
+works] (hereinafter called  the Contractor );
+AND WHEREAS it has been stipulated by you in the said
+Contract that the Contractor shall furnish you with a Bank Guarantee
+by a Schedule bank for the sum specified therein as security bank
+guarantee for compliance with his obligations in accordance with the
+Contract;
+AND WHEREAS we have agreed to give the Contractor
+such a Bank Guarantee;
+NOW THEREFORE we hereby affirm that we are the
+Guarantor and responsible to you, on behalf of the Contractor, up to a
+total of Rs._____________________ [amount of guarantee]
+_________________________________ [in words], such sum being payable
+and we undertake to pay you, upon your first written demand and
+without cavil or argument, any sum or sums within the limits of
+________________________ [amount of guarantee] as aforesaid without
+
+--- Page 33 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+as mentioned above or _ submission of fake
+information/fake documents, TTD reserves the right to
+cancel the work order/contract allotted, apart from
+forfeiting TTD reserves the right further to take penal
+action on the bidder.
+
+The Tenderer should produce Liquid assets and / or |Yes/No
+credit facilities of not less than Rs. 35.00 Lakh (Credit
+facility / letter of credits / Solvency certificates from
+Nationalized Banks or any scheduled commercial bank
+etc). The solvency certificate should Not older than one
+year from the date of bid submission and should have
+the validity sufficiently beyond the date of tender.
+EMD for an amount of Rs. 50,000/- (Rupees Fifty Yes/No
+Thousands Only) (drawn on/or after the date of tender
+notice). EMD shall be mandatorily paid in the shape of
+BG (Valid for 6 Months) / on line payment made in eprocurement platform, in favour of Executive Officer,
+TTD, Tirupati. (Any other mode of payment will be
+Summarily rejected). Copy of the same should be
+enclosed.
+Note : Relevant documents in support of above should be
+furnished.
+7.2 Annexure-II:
+PROFORMA BANK GUARANTEE FOR ADDITIONAL SECURITY
+DEPOSIT
+(name and
+address of Department)
+WHEREAS (name and address of
+Contractor ) (hereinafter called  the Contractor ) has undertaken, in
+pursuance of Contract No. dated: to execute
+[name of Contract and brief description of
+works] (hereinafter called  the Contractor );
+AND WHEREAS it has been stipulated by you in the said
+Contract that the Contractor shall furnish you with a Bank Guarantee
+by a Schedule bank for the sum specified therein as security bank
+guarantee for compliance with his obligations in accordance with the
+Contract;
+AND WHEREAS we have agreed to give the Contractor
+such a Bank Guarantee;
+NOW THEREFORE we hereby affirm that we are the
+Guarantor and responsible to you, on behalf of the Contractor, up to a
+total of Rs. [amount of guarantee]
+[in words], such sum being payable
+and we undertake to pay you, upon your first written demand and
+without cavil or argument, any sum or sums within the limits of
+[amount of guarantee] as aforesaid without
+
+--- Page 34 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+your needing to prove or to show grounds or reasons for your demand
+for the sum specified therein.
+We hereby waive the necessity of your demanding the said
+debt from the Contractor before presenting us with the demand.
+We further agree that no change or addition to or other
+modification of the terms of the Contract or of the Works to be
+performed thereunder or of any of the contract documents which may
+be made between you and the Contractor shall in any way release us
+from any liability under this guarantee, and we hereby waive notice of
+any such change, addition or modification.
+This guarantee shall be valid up to and until 28
+days from the date completion.
+Signature & seal of the Guarantor_____________________
+Name of Bank_____________________________________
+Address__________________________________________
+Date_____________________________________________
+7.3 Annexure: III:
+a. PROFORMA BANK GUARANTEE FOR EARNEST
+MONEY DEPOSIT
+(For the EMD paid at the time of Tender submission)
+WHEREAS (Name of
+the Contractor) (here in after called  the Tenderer ) has
+submitted his tender response to NIT
+No dated
+for the
+work
+(Name of work)
+(here in after called  the tender ). KNOWN ALL MEN by these
+present that we (Name and Address of Bank)
+(hereinafter called  the Bank  are bound unto /
+(Executive Officer, TTDs, Tirupati.) in
+the sum of
+*
+for which payment will and
+truly to be made to the said Department, the Bank binds
+itself, his successors and assigns by these presents.
+SEALED with the Common Seal of the Bank this
+day of 2020
+THE CONDITIONS of this obligation are:-
+1. If after Tender opening the tenderer withdraws or modifies his Bid
+during the period of bid validity specified in the Form of Tender.
+
+--- Page 34 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+your needing to prove or to show grounds or reasons for your demand
+for the sum specified therein.
+
+We hereby waive the necessity of your demanding the said
+debt from the Contractor before presenting us with the demand.
+
+We further agree that no change or addition to or other
+modification of the terms of the Contract or of the Works to be
+performed thereunder or of any of the contract documents which may
+be made between you and the Contractor shall in any way release us
+from any liability under this guarantee, and we hereby waive notice of
+any such change, addition or modification.
+
+This guarantee shall be valid up to and until 28
+days from the date completion.
+Signature & seal of the Guarantor
+Name of Bank
+
+Address
+
+Date ee
+7.3 Annexure: III:
+
+a. PROFORMA BANK GUARANTEE FOR EARNEST
+MONEY DEPOSIT
+(For the EMD paid at the time of Tender submission)
+WHEREAS (Name of
+the Contractor) (here in after called  the Tenderer ) has
+submitted his tender response to NIT
+No dated
+for the
+work
+(Name of work)
+(here in after called  the tender ). KNOWN ALL MEN by these
+present that we (Name and Address of Bank)
+(hereinafter called  the Bank  are bound unto___/
+(Executive Officer, TTDs, Tirupati.) in
+the sum of
+*
+for which payment will and
+truly to be made to the said Department, the Bank binds
+itself, his successors and assigns by these presents.
+SEALED with the Common Seal of the Bank this
+day of. 2020
+THE CONDITIONS of this obligation are:-
+1. If after Tender opening the tenderer withdraws or modifies his Bid
+during the period of bid validity specified in the Form of Tender.
+
+--- Page 35 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+2. If the Tenderer having been notified of the acceptance of his bid by
+the Department during the period of validity.
+a. fails or refuses to execute the Form of Agreement in
+accordance with the Instructions to Tenderers, if required; or
+b. fails or refuses to furnish the balance EMD and additional
+performance Security in accordance with the instructions of
+Tenderers.
+We undertake to pay to the Department up to the above
+amount upon receipt of his first written demand, without
+the Department having to substantiate his demand,
+provided that in his demand the Department will note the
+amount claimed by him is due to him owning to the
+occurrence of one or both of the two conditions,
+specifying the occurred condition or conditions.
+This Guarantee will remain in force up to and including the
+date**
+after the dead line for submission of Tenders as such
+deadline is stated in the Instructions to Tenders or as it
+may be extended by the Department, notice of which
+extension(s) to the Bank is hereby waived. Any demand in
+respect of this Guarantee should reach the Bank not later
+than the above date.
+DATE SIGNATURE OF
+THEBANK
+WITNESS SEAL
+(Signature, Name and Address)
+7. The Tenderer should insert the amount of the EMD in words and
+figures denominated in Indian Rupee. This figure should be the
+same as shown in the NIT.
+** 6 months for the deadline date for submission of
+Tender. Date should be inserted by the Department before the
+Tender documents are issue
+b. Proforma BANK GUARANTEE FOR TOTAL  E. M. D
+(2.50%)
+(For the EMD paid at the time of concluding agreement by
+the successful tenderer)
+______________________________________________(name & address of
+Department) ______________________________________________
+WHEREAS_____________________________________________________
+________
+_______________________________________________________________________
+_____ ________________________(name and address of Contractor)
+(hereinafter called  the Contractor ) has undertaken, in pursuance of
+
+--- Page 35 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+2. If the Tenderer having been notified of the acceptance of his bid by
+the Department during the period of validity.
+a. fails or refuses to execute the Form of Agreement in
+accordance with the Instructions to Tenderers, if required; or
+b. fails or refuses to furnish the balance EMD and additional
+performance Security in accordance with the instructions of
+Tenderers.
+We undertake to pay to the Department up to the above
+amount upon receipt of his first written demand, without
+the Department having to substantiate his demand,
+provided that in his demand the Department will note the
+amount claimed by him is due to him owning to the
+occurrence of one or both of the two conditions,
+specifying the occurred condition or conditions.
+This Guarantee will remain in force up to and including the
+date** oo... cece eee ees
+after the dead line for submission of Tenders as such
+deadline is stated in the Instructions to Tenders or as it
+may be extended by the Department, notice of which
+extension(s) to the Bank is hereby waived. Any demand in
+respect of this Guarantee should reach the Bank not later
+than the above date.
+DATE SIGNATURE OF
+THEBANK
+WITNESS SEAL
+(Signature, Name and Address)
+7. The Tenderer should insert the amount of the EMD in words and
+figures denominated in Indian Rupee. This figure should be the
+Same as Shown in the NIT.
+kK 6 months for the deadline date for submission of
+Tender. Date should be inserted by the Department before the
+Tender documents are issue
+b. Proforma BANK GUARANTEE FOR TOTAL  E. M. D
+(2.50%)
+(For the EMD paid at the time of concluding agreement by
+the successful tenderer)
+(name & ~~ address_ of
+Department)
+WHEREAS
+(name and address of Contractor)
+(hereinafter called  the Contractor ) has undertaken, in pursuance of
+
+--- Page 36 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+Contract No. ________ dated: ____________ to execute the work of
+_________________ [name of work];
+AND WHEREAS it has been stipulated by you in the said
+Contract that the Contractor shall furnish you with a Bank Guarantee
+by a Schedule bank for the sum specified therein as balance EMD /
+EMD for compliance with his obligations in accordance with the
+Contract;
+AND WHEREAS we have agreed to give the Contractor such a
+Bank Guarantee;
+NOW THEREFORE we hereby affirm that we are the Guarantor
+and responsible to you, on behalf of the Contractor, up to a total of
+_____________________ [amount of guarantee]
+_________________________________ [in words], such sum being payable
+and we undertake to pay you, upon your first written demand and
+without cavil or argument, any sum or sums within the limits of
+________________________ [amount of guarantee] as aforesaid without
+your needing to prove or to show grounds or reasons for your demand
+for the sum specified therein.
+We hereby waive the necessity of your demanding the said debt
+from the Contractor before presenting us with the demand.
+We further agree that no change or addition to or other
+modification of the terms of the Contract or of the Works to be
+performed there under or of any of the contract documents which may
+be made between you and the Contractor shall in any way release us
+from any liability under this guarantee, and we hereby waive notice of
+any such change, addition or modification.
+This guarantee shall be valid up to  .. i. e., until
+6moths from the last date of Contract.
+Signature & seal of the Guarantor_____________________
+Name of Bank_____________________________________
+Address__________________________________________
+Date____________________________________________
+7.4 Annexure-IV
+QUALIFICATION CRITERIA FOR CLOUD SERVICE PROVIDER (CSP)
+
+--- Page 36 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+Contract No. dated: to execute the work of
+[name of work];
+
+AND WHEREAS it has been stipulated by you in the said
+Contract that the Contractor shall furnish you with a Bank Guarantee
+by a Schedule bank for the sum specified therein as balance EMD /
+EMD for compliance with his obligations in accordance with the
+Contract;
+
+AND WHEREAS we have agreed to give the Contractor such a
+Bank Guarantee;
+NOW THEREFORE we hereby affirm that we are the Guarantor
+and responsible to you, on behalf of the Contractor, up to a total of
+[amount of guarantee]
+[in words], such sum being payable
+and we undertake to pay you, upon your first written demand and
+without cavil or argument, any sum or sums within the limits of
+[amount of guarantee] as aforesaid without
+your needing to prove or to show grounds or reasons for your demand
+for the sum specified therein.
+We hereby waive the necessity of your demanding the said debt
+from the Contractor before presenting us with the demand.
+
+We further agree that no change or addition to or other
+modification of the terms of the Contract or of the Works to be
+performed there under or of any of the contract documents which may
+be made between you and the Contractor shall in any way release us
+from any liability under this guarantee, and we hereby waive notice of
+any such change, addition or modification.
+
+This guarantee shall be valid up to ............................. Le., until
+6moths from the last date of Contract.
+Signature & seal of the Guarantor
+Name of Bank
+Address
+Date
+7.4 Annexure-IV
+QUALIFICATION CRITERIA FOR CLOUD SERVICE PROVIDER (CSP)
+
+--- Page 37 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+The CSP, as a single legal entity, must be incorporated and
+registered in India under the Indian Companies Act 1956 and
+should have been in operation in India. Copy of Certificate of
+Incorporation and GST Registration Certificate shall be enclosed.
+The CSP must have experience of provisioning Cloud for 10 years
+for at least 3 clients form Private/PSU/Central Govt. /State Govt. or
+any other Organization or agencies in India. Proof of work orders
+and satisfactory performance certificate from clients shall be
+enclosed.
+The CSP must have been empanelled by Ministry of Electronics
+and Information Technology (MeitY). Empanelment certificate shall
+be enclosed.
+The CSP shall conform to at least Tier III standard, certified under
+TIA 942 or Uptime Institute certifications by a 3rd party/self
+declaration, link to public website. Data Centre Tier III certificate,
+certified under TIA942 or Uptime Institute certifications by a 3rd
+party/self declaration, link to public website.
+The CSP or the Data Centre facility provider where the CSP has its
+Cloud should not be black listed by Private/PSU/Central Govt.
+/State Govt. or any other Organization or agencies in India. Letter
+from authorized signatory on the letter head of CSP regarding nonblacklisting shall be enclosed.
+
+--- Page 37 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+
+e The CSP, as a single legal entity, must be incorporated and
+registered in India under the Indian Companies Act 1956 and
+Should have been in operation in India. Copy of Certificate of
+Incorporation and GST Registration Certificate shall be enclosed.
+
+e The CSP must have experience of provisioning Cloud for 10 years
+for at least 3 clients form Private/PSU/Central Govt. /State Govt. or
+any other Organization or agencies in India. Proof of work orders
+and satisfactory performance certificate from clients shall be
+enclosed.
+
+e The CSP must have been empanelled by Ministry of Electronics
+and Information Technology (MeitY). Empanelment certificate shall
+be enclosed.
+
+e The CSP shall conform to at least Tier III standard, certified under
+TIA 942 or Uptime Institute certifications by a 3rd party/self
+declaration, link to public website. Data Centre Tier III certificate,
+certified under TIA942 or Uptime Institute certifications by a 3rd
+party/self declaration, link to public website.
+
+e The CSP or the Data Centre facility provider where the CSP has its
+Cloud should not be black listed by Private/PSU/Central Govt.
+/State Govt. or any other Organization or agencies in India. Letter
+from authorized signatory on the letter head of CSP regarding nonblacklisting shall be enclosed.
+
+--- Page 38 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+TIRUMALA TIRUPATI DEVASTHANAMS, TIRUPATI
+EDP Manager (I. T. DEPARTMENT)
+8.0 SCHEDULE   A  (PRICE BID)
+Name of work :  Procurement of AI Chatbot in Tirumala
+Tirupati Devasthanams
+NIT No. : 11/EDPM/TTD/TPT/2025-26
+Name of the Bidder / Firm :
+G. S. T. No. :
+Sl. Item Description Unit Rate per Applicable Total
+No. code Unit Taxes Amount
+(exclusive (inclusive
+Quantity of all of all
+taxes) taxes)
+Rupees)
+1 AICDEV Procurement One
+of AI Chatbot time
+in Tirumala cost
+Tirupati
+Devasthanams
+- Design,
+Develop and
+Implement AI1
+based, NLPpowered
+chatbot
+solution for
+TTD including
+one year
+support after
+Go-Live.
+2 AICYMCYearly Per
+
+--- Page 38 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+TIRUMALA TIRUPATI DEVASTHANAMS, TIRUPATI
+EDP Manager (I1. T. DEPARTMENT)
+8.0 SCHEDULE   A  (PRICE BID)
+Name of work:  Procurement of AI Chatbot in Tirumala
+Tirupati Devasthanams
+NIT No. : 11/EDPM/TTD/TPT/2025-26
+Name of the Bidder / Firm :
+G. S. T. No. :
+Sl.| Item | Description Unit | Rate per |Applicable| 1
+No.| code Unit Taxes Ar
+(exclusive (in
+Quantity of all C
+taxes) ti
+Ru
+1 |AICDEV/Procurement One
+of AI Chatbot time
+in Tirumala cost
+Tirupati
+Devasthanams
+- Design,
+Develop and
+Implement AI- 1
+based, NLPpowered
+chatbot
+solution for
+TTD including
+one year
+Support = after
+Go-Live.
+2 |AICYMClYearly Per
+
+--- Page 39 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+Support annum
+Charges for
+changes in
+response and 2
+other
+Maintenance
+work after
+one year post
+Go-Live.
+3 AICHOSYearly hosting Per
+charges of annum
+3
+Chatbot on
+Cloud
+Note:
+1. The cost of items in price bid may be quoted along with all taxes
+applicable.
+2. For the sake of uniform comparison tenderer should not add any
+condition and such of those tenders, which stipulate any condition,
+will summarily be rejected.
+3. The quantities mentioned in Price bid are Tentative.
+4. The bidder shall go through the Scope of Work scrupulously and
+quote the tender.
+E. M. D. amount of Rs. 50,000/- Online payment/B. G. No .
+. Dt.  ..
+Signature of the tenderer with full address
+(To be signed by an authorized
+signatory
+with full address of the tenderer)
+Phone No. :
+Fax No. :
+DECLARATION
+Name of the Tenderer :
+Address of the Tenderer :
+(To be filled in by the Tenderer)
+I/ We hereby agree to abide all the terms and conditions
+of the contract. I/ We do hereby agree that I / We shall keep my / Our
+offer open for a period of Ninety days from the date of opening of the
+
+--- Page 39 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+Support annum
+Charges for
+changes in
+response and 2
+other
+Maintenance
+work after
+one year post
+Go-Live.
+
+3 |AICHOS|Yearly hosting Per
+
+charges of 3 annum
+Chatbot on
+Cloud
+
+Note:
+
+1. The cost of items in price bid may be quoted along with all taxes
+applicable.
+
+2. For the sake of uniform comparison tenderer should not add any
+condition and such of those tenders, which stipulate any condition,
+will summarily be rejected.
+
+3. The quantities mentioned in Price bid are Tentative.
+
+4. The bidder shall go through the Scope of Work scrupulously and
+quote the tender.
+
+E. M. D. amount of Rs. 90,000/- Online payment/B. G. No ;
+Signature of the tenderer with full address
+(To be signed by an authorized
+Signatory
+with full address of the tenderer)
+Phone No. :
+Fax No. :
+: DECLARATION
+Name of the Tenderer
+Address of the Tenderer
+(To be filled in by the Tenderer)
+I/ We hereby agree to abide all the terms and conditions
+of the contract. I/ We do hereby agree that I / We shall keep my / Our
+offer open for a period of Ninety days from the date of opening of the
+
+--- Page 40 ---
+TTD-11024(31)/1/2025-IT-TTD I/4172332/2025
+tender for the extended period as desired by TTD in addition to the
+period of Ninety days mentioned above in the event of my / our offer
+being accepted. I / We shall abide by and give my / our acceptance to
+the above terms and conditions mentioned in this tender document
+which are this supply contract governing and shall execute an
+agreement in the prescribed form, in the event of my / our offer being
+accepted by TTD.
+Yours
+faithfully,
+Signature of the
+tenderer with full address
+(To be
+signed by an authorized signatory with full address of the tenderer)
+
+--- Page 40 (Stamp/OCR) ---
+TTD-11024(31)/1/2025-IT-TTD 1/4172332/2025
+tender for the extended period as desired by TTD in addition to the
+period of Ninety days mentioned above in the event of my / our offer
+being accepted. I / We shall abide by and give my / our acceptance to
+the above terms and conditions mentioned in this tender document
+which are this supply contract governing and shall execute an
+agreement in the prescribed form, in the event of my / our offer being
+accepted by TTD.
+
+Yours
+
+faithfully,
+
+Signature of the
+
+tenderer with full address
+
+(To be
+
+Signed by an authorized signatory with full address of the tenderer)

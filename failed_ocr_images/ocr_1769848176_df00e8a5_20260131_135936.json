@@ -1,0 +1,37 @@
+{
+  "processing_id": "ocr_1769848176_df00e8a5",
+  "quality_result": {
+    "passed": false,
+    "checks": {
+      "file_size": {
+        "value": 0.0038595199584960938,
+        "status": "passed"
+      },
+      "resolution": {
+        "status": "failed",
+        "score": 61.89274989274989,
+        "value": 92.8,
+        "message": "Estimated DPI: 92.8"
+      },
+      "blur": {
+        "status": "passed",
+        "score": 100,
+        "value": 6808.12,
+        "message": "Blur score: 6808.12"
+      },
+      "noise": {
+        "status": "passed",
+        "score": 100,
+        "value": 0.0,
+        "message": "Noise level: 0.00"
+      },
+      "contrast": {
+        "status": "passed",
+        "score": 79.82289154212894,
+        "value": 51.93,
+        "message": "Contrast: 51.93"
+      },
+      "orientation": {
+        "status": "warning",
+        "score": 0,
+        "angle": 

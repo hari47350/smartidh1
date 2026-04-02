@@ -1,0 +1,3 @@
+This is a sample document to test ChromaDB indexing.
+It contains multiple lines of text so that we can split into chunks,
+generate embeddings, and store them in our vector database for testing.

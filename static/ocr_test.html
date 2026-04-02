@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OCR Pipeline Test</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .upload-section {
+            background: #f8f9fa;
+            border: 3px dashed #667eea;
+            border-radius: 15px;
+            padding: 40px;
+            text-align: center;
+            margin-bottom: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .upload-section:hover {
+            border-color: #764ba2;
+            background: #f0f1f5;
+        }
+
+        .upload-section.dragover {
+            background: #e8eaf6;
+            border-color: #5e72e4;
+        }
+
+        .file-input-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+
+        .file-input {
+            display: none;
+        }
+
+        .upload-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: transform 0.2s;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .upload-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+        }
+
+        .preview-section {
+            display: none;
+            margin-top: 30px;
+        }
+
+        .preview-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .preview-card {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .preview-card h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .image-preview {
+            width: 100%;
+            max-height: 500px;
+            object-fit: contain;
+            border-radius: 10px;
+            background: white;
+            padding: 10px;
+        }
+
+        .controls {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: all 0.2s;
+        }
+
+        .btn-rotate {
+            background: #4CAF50;
+            color: white;
+        }
+
+        .btn-rotate:hover {
+            background: #45a049;
+        }
+
+        .btn-extract {
+            background: #667eea;
+            color: white;
+            font-weight: bold;
+            flex: 1;
+        }
+
+        .btn-extract:hover {
+            background: #5568d3;
+        }
+
+        .btn-extract:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .detail-item {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        .detail-label {
+            font-size: 0.85em;
+            color: #666;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .detail-value {
+            font-size: 1.1em;
+            font-weight: 600;
+            color: #333;
+            word-break: break-all;
+        }
+
+        .detail-value.success {
+            color: #4CAF50;
+        }
+
+        .detail-value.warning {
+            color: #ff9800;
+        }
+
+        .detail-value.error {
+            color: #f44336;
+        }
+
+        .comparison-section {
+            margin-top: 30px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 20px;
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .comparison-column h4 {
+            color: #667eea;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        .extracted-text {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            max-height: 300px;
+            overflow-y: auto;
+            white-space: pre-wrap;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            line-height: 1.6;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+        }
+
+        .badge-success {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .badge-warning {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .badge-error {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        .badge-info {
+            background: #d1ecf1;
+            color: #0c5460;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔍 OCR Pipeline Test</h1>
+            <p>Upload, Rotate, and Extract Text with Advanced OCR</p>
+        </div>
+
+        <div class="content">
+            <!-- Upload Section -->
+            <div class="upload-section" id="uploadSection">
+                <h2 style="margin-bottom: 20px; color: #667eea;">📤 Upload Document</h2>
+                <p style="margin-bottom: 20px; color: #666;">Drag & drop an image or click to browse</p>
+                <div class="file-input-wrapper">
+                    <input type="file" id="fileInput" class="file-input" accept="image/*">
+                    <button class="upload-btn" onclick="document.getElementById('fileInput').click()">
+                        Choose File
+                    </button>
+                </div>
+            </div>
+
+            <!-- Loading -->
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <p>Processing image...</p>
+            </div>
+
+            <!-- Preview Section -->
+            <div class="preview-section" id="previewSection">
+                <div class="preview-grid">
+                    <!-- Image Preview -->
+                    <div class="preview-card">
+                        <h3>📷 Image Preview</h3>
+                        <img id="imagePreview" class="image-preview" alt="Preview">
+                        <div class="controls">
+                            <button class="btn btn-extract" id="extractBtn" onclick="extractAllAngles()">🚀 Extract at All Angles (0°, 90°, 180°, 270°)</button>
+                        </div>
+                        <p style="margin-top: 10px; color: #666; font-size: 0.9em;">
+                            ⚠️ Testing Mode: Will process image at 4 different angles
+                        </p>
+                    </div>
+
+                    <!-- File Details -->
+                    <div class="preview-card">
+                        <h3>📋 File Details</h3>
+                        <div class="details-grid" id="fileDetails">
+                            <!-- Will be populated dynamically -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Results Section - All Angles -->
+                <div class="comparison-section" id="resultsSection" style="display: none;">
+                    <h3 style="color: #667eea; margin-bottom: 20px;">📊 Extraction Results at All Angles</h3>
+                    <div id="allAnglesResults">
+                        <!-- Will be populated with results for each angle -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentFile = null;
+        let allResults = [];
+
+        // File input change
+        document.getElementById('fileInput').addEventListener('change', handleFileSelect);
+
+        // Drag and drop
+        const uploadSection = document.getElementById('uploadSection');
+        uploadSection.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadSection.classList.add('dragover');
+        });
+
+        uploadSection.addEventListener('dragleave', () => {
+            uploadSection.classList.remove('dragover');
+        });
+
+        uploadSection.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadSection.classList.remove('dragover');
+            const files = e.dataTransfer.files;
+            if (files.length > 0) {
+                handleFile(files[0]);
+            }
+        });
+
+        function handleFileSelect(e) {
+            const file = e.target.files[0];
+            if (file) {
+                handleFile(file);
+            }
+        }
+
+        function handleFile(file) {
+            currentFile = file;
+            allResults = [];
+
+            // Show preview
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                document.getElementById('imagePreview').src = e.target.result;
+                document.getElementById('previewSection').style.display = 'block';
+                document.getElementById('resultsSection').style.display = 'none';
+
+                // Show file details
+                showFileDetails(file);
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function showFileDetails(file) {
+            const details = document.getElementById('fileDetails');
+            details.innerHTML = `
+                <div class="detail-item">
+                    <div class="detail-label">Filename</div>
+                    <div class="detail-value">${file.name}</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Size</div>
+                    <div class="detail-value">${formatBytes(file.size)}</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Type</div>
+                    <div class="detail-value">${file.type}</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Status</div>
+                    <div class="detail-value">Ready for extraction</div>
+                </div>
+            `;
+        }
+
+        async function extractAllAngles() {
+            if (!currentFile) return;
+
+            const extractBtn = document.getElementById('extractBtn');
+            extractBtn.disabled = true;
+            extractBtn.textContent = '⏳ Processing at all angles...';
+
+            document.getElementById('loading').style.display = 'block';
+            allResults = [];
+
+            const angles = [0, 90, 180, 270];
+
+            try {
+                for (let i = 0; i < angles.length; i++) {
+                    const angle = angles[i];
+                    
+                    // Update loading message
+                    document.querySelector('#loading p').textContent = 
+                        `Processing angle ${angle}° (${i + 1}/4)...`;
+
+                    const result = await extractAtAngle(angle);
+                    allResults.push({ angle, result });
+                }
+
+                // Show all results
+                showAllResults();
+
+            } catch (error) {
+                alert('Error processing image: ' + error.message);
+                console.error('Error:', error);
+            } finally {
+                document.getElementById('loading').style.display = 'none';
+                extractBtn.disabled = false;
+                extractBtn.textContent = '🚀 Extract at All Angles (0°, 90°, 180°, 270°)';
+            }
+        }
+
+        async function extractAtAngle(angle) {
+            const formData = new FormData();
+            
+            // Rotate the actual file
+            if (angle !== 0) {
+                const rotatedBlob = await rotateImageFile(currentFile, angle);
+                formData.append('file', rotatedBlob, currentFile.name);
+            } else {
+                formData.append('file', currentFile);
+            }
+
+            // Upload and process
+            const response = await fetch('http://127.0.0.1:8000/documents/test-upload', {
+                method: 'POST',
+                body: formData
+            });
+
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+
+            return await response.json();
+        }
+
+        function showAllResults() {
+            document.getElementById('resultsSection').style.display = 'block';
+            const container = document.getElementById('allAnglesResults');
+            
+            container.innerHTML = allResults.map(({ angle, result }) => {
+                return `
+                    <div style="margin-bottom: 40px; border: 2px solid #667eea; border-radius: 15px; padding: 20px; background: white;">
+                        <h3 style="color: #667eea; margin-bottom: 20px;">
+                            🔄 Rotation: ${angle}° 
+                            ${result.ocr_confidence > 70 ? '✅' : result.ocr_confidence > 40 ? '⚠️' : '❌'}
+                        </h3>
+                        
+                        <div style="display: grid; grid-template-columns: 300px 1fr; gap: 20px;">
+                            <!-- Rotated Image Preview -->
+                            <div>
+                                <h4 style="margin-bottom: 10px; color: #666;">Image at ${angle}°</h4>
+                                <img src="${document.getElementById('imagePreview').src}" 
+                                     style="width: 100%; border-radius: 10px; transform: rotate(${angle}deg); background: #f8f9fa; padding: 10px;">
+                            </div>
+                            
+                            <!-- Extraction Details -->
+                            <div>
+                                <h4 style="margin-bottom: 15px; color: #666;">Extraction Details</h4>
+                                <div class="details-grid">
+                                    ${createAngleDetailsHTML(result, angle)}
+                                </div>
+                                
+                                <!-- Extracted Text -->
+                                <div style="margin-top: 20px;">
+                                    <h4 style="margin-bottom: 10px; color: #666;">Extracted Text</h4>
+                                    <div class="extracted-text" style="max-height: 200px;">
+                                        ${result.extracted_text || 'No text extracted'}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function createAngleDetailsHTML(data, angle) {
+            return `
+                <div class="detail-item">
+                    <div class="detail-label">Angle</div>
+                    <div class="detail-value">${angle}°</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Phase Used</div>
+                    <div class="detail-value">${data.phase_used || 'N/A'}</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">OCR Confidence</div>
+                    <div class="detail-value ${getConfidenceClass(data.ocr_confidence)}">${data.ocr_confidence?.toFixed(1) || 0}%</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Quality Score</div>
+                    <div class="detail-value">${data.quality_score?.toFixed(1) || 0}</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Aspect Ratio</div>
+                    <div class="detail-value">${data.aspect_ratio?.toFixed(3) || 'N/A'}</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Aspect Valid</div>
+                    <div class="detail-value">${getBadge(data.aspect_ratio_valid)}</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">EXIF Detected</div>
+                    <div class="detail-value">${getBadge(data.exif_orientation_detected)}</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">EXIF Rotation</div>
+                    <div class="detail-value">${getBadge(data.exif_rotation_applied)}</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Layout Valid</div>
+                    <div class="detail-value">${getBadge(data.layout_geometry_valid)}</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Corners Detected</div>
+                    <div class="detail-value">${getBadge(data.layout_corners_detected)}</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Photo Detected</div>
+                    <div class="detail-value">${getBadge(data.layout_photo_detected)}</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Zone OCR</div>
+                    <div class="detail-value">${getBadge(data.zone_ocr_success)}</div>
+                </div>
+                ${data.extracted_name ? `
+                <div class="detail-item">
+                    <div class="detail-label">Extracted Name</div>
+                    <div class="detail-value success">${data.extracted_name}</div>
+                </div>
+                ` : ''}
+                ${data.extracted_pan ? `
+                <div class="detail-item">
+                    <div class="detail-label">Extracted PAN</div>
+                    <div class="detail-value success">${data.extracted_pan}</div>
+                </div>
+                ` : ''}
+                ${data.extracted_dob ? `
+                <div class="detail-item">
+                    <div class="detail-label">Extracted DOB</div>
+                    <div class="detail-value success">${data.extracted_dob}</div>
+                </div>
+                ` : ''}
+            `;
+        }
+
+        async function rotateImageFile(file, degrees) {
+            return new Promise((resolve) => {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    const img = new Image();
+                    img.onload = () => {
+                        const canvas = document.createElement('canvas');
+                        const ctx = canvas.getContext('2d');
+
+                        // Set canvas size based on rotation
+                        if (degrees === 90 || degrees === 270) {
+                            canvas.width = img.height;
+                            canvas.height = img.width;
+                        } else {
+                            canvas.width = img.width;
+                            canvas.height = img.height;
+                        }
+
+                        // Rotate
+                        ctx.translate(canvas.width / 2, canvas.height / 2);
+                        ctx.rotate(degrees * Math.PI / 180);
+                        ctx.drawImage(img, -img.width / 2, -img.height / 2);
+
+                        canvas.toBlob(resolve, file.type);
+                    };
+                    img.src = e.target.result;
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+
+        function getBadge(value) {
+            if (value === true) {
+                return '<span class="badge badge-success">✓ Yes</span>';
+            } else if (value === false) {
+                return '<span class="badge badge-warning">✗ No</span>';
+            }
+            return '<span class="badge badge-info">N/A</span>';
+        }
+
+        function getConfidenceClass(confidence) {
+            if (confidence >= 70) return 'success';
+            if (confidence >= 40) return 'warning';
+            return 'error';
+        }
+
+        function formatBytes(bytes) {
+            if (bytes === 0) return '0 Bytes';
+            const k = 1024;
+            const sizes = ['Bytes', 'KB', 'MB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return Math.round(bytes / Math.pow(k, i) * 100) / 100 + ' ' + sizes[i];
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/admin/smartidh3/mlruns/273613402580912455/6592ecd9423845848f744dc1a3131aa2/artifacts
+end_time: 1764775802394
+entry_point_name: ''
+experiment_id: '273613402580912455'
+lifecycle_stage: active
+run_id: 6592ecd9423845848f744dc1a3131aa2
+run_name: enchanting-frog-335
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764775799304
+status: 3
+tags: []
+user_id: admin

@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/admin/smartidh3/mlruns/273613402580912455/0b472e5051014c6d95aab53e59f41113/artifacts
+end_time: 1764169419527
+entry_point_name: ''
+experiment_id: '273613402580912455'
+lifecycle_stage: active
+run_id: 0b472e5051014c6d95aab53e59f41113
+run_name: masked-shrew-360
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764169416464
+status: 3
+tags: []
+user_id: admin

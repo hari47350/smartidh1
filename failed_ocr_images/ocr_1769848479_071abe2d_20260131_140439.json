@@ -1,0 +1,54 @@
+{
+  "processing_id": "ocr_1769848479_071abe2d",
+  "quality_result": {
+    "passed": false,
+    "checks": {
+      "file_size": {
+        "value": 0.001720428466796875,
+        "status": "passed"
+      },
+      "resolution": {
+        "status": "failed",
+        "score": 61.89274989274989,
+        "value": 92.8,
+        "message": "Estimated DPI: 92.8"
+      },
+      "blur": {
+        "status": "passed",
+        "score": 100,
+        "value": 1693.9,
+        "message": "Blur score: 1693.90"
+      },
+      "noise": {
+        "status": "passed",
+        "score": 100,
+        "value": 0.0,
+        "message": "Noise level: 0.00"
+      },
+      "contrast": {
+        "status": "warning",
+        "score": 34.22146982903455,
+        "value": 27.38,
+        "message": "Contrast: 27.38"
+      },
+      "orientation": {
+        "status": "passed",
+        "score": 100,
+        "angle": 0,
+        "message": "No clear orientation detected"
+      },
+      "aspect_ratio": {
+        "status": "warning",
+        "score": 0,
+        "value": 2.0,
+        "message": "Aspect ratio: 2.00"
+      }
+    },
+    "recommendations": [
+      "Rescan at higher resolution (minimum 150 DPI)"
+    ],
+    "quality_score": 66.0190366202974
+  },
+  "original_path": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmpd02b8u5c.png",
+  "timestamp": 1769848479.7003622
+}

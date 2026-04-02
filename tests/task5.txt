@@ -1,0 +1,916 @@
+
+--- Page 1 (OCR fallback) ---
+AHMEDABAD DIVISION-S AND T/WESTERN RLY
+TENDER DOCUMENT
+Tender No: DRM-SnT-ADI-Tele040f25-26 Closing Date/Time: 01/07/2025 15:00
+DRM/S and T acting for and on behalf of The President of India invites E-Tenders against Tender No DRM-SnT-ADI-
+TeleQ40f25-26 Closing Date/Time 01/07/2025 15:00 Hrs. Bidders will be able to submit their original/revised bids upto
+closing date and time only. Manual offers are not allowed against this tender, and any such manual offer received shall
+be ignored.
+1. NIT HEADER
+Name of Work Improvement & Upgradation of Telecom facilities and Networking in Anmedabad -
+Gandhidham, Sabarmati - Palanpur and other section of Anmedabad division.
+Bidding type Normal Tender
+Tender Type Open  ——____ [Bidding System Single Packet System
+Tender Closing Date 01/07/2025 15:00 Date Time Of Uploading 30/05/2025 16:53
+Time Tender
+Pre-Bid Conference Pre-Bid Conference Date Not Applicable
+Required Time
+Advertised Value 82740575.31 Tendering Section
+Bidding Style Single Rate for Tender Bidding Unit Above/Below/Par
+Earnest Money (Rs.) 563700.00 Validity of Offer ( Days) 6O
+Tender Doc. Cost (Rs.) [0.00 === ~—~—~—_—__—s [Period of Completion 18 Months
+Contract Type Works - General Contract Category
+Bidding Start Date 17/06/2025
+Are JV allowed to bid Number of JV Member
+Allowed
+Are Consortium allowed Number of Consortium
+to bid Member Allowed
+Ranking Order For Bids |Lowest to Highest Expenditure Type Capital (Works)
+2. SCHEDULE
+Item | Item Qty | Qty Unit Basic Value | Escl.(%) Bidding
+Code Unit
+Schedule () A-SUPPLY 51312250.53} sd
+30.00] Numbers}  30538.00] _ 916140.00| __ AT Par, 916140.00} si
+01 Description:- Supply of network interface module (NIM) as per RDSO specification IRS/TC 68/2012
+Amat. 1 or latest.
+30.00] Numbers}  45252.00} 1357560.00] ATPar|  1357560.00} sd
+02 Description:- Supply of 2 MB Tributary module (TRB) as per RDSO specification IRS/TC 68/2012
+Amat. 1 or latest.
+30.00] Numbers| — 26762.00] — 802860.00| AT Par 802860.00/  —
+03 Description:- Supply of power supply of PDMUX compatible to Webfill as per RDSO specification
+IRS/TC 68/2012 Amdt. 1 or latest.
+10.00] Numbers|  21948.00] — 219480.00| _AT Par| 219480.00] si
+04 Description:- Supply of subscriber interface card (FXS) [4 ckts per card] suitable for existing primary
+MUX as per RDSO specification IRS: TC 68/2012 with amendment 1 or latest.
+10.00] Numbers] — 28810.00] __288100.00] AT Par, 288100.00; si
+05 Description:- Supply of 2W/4W E&M (4 Circuit) Moodule compatible to Webfil as per RDSO
+specification IRS/TC 68/2012 Amdt. 1 or latest.
+06s 10.00] Numbers| — 21122.00} — 211220.00| _AT Par| 211220.00} si
+Description:- Supply of Power Supply (PSU) card to suit as per Spec No. IRS:TC-68/12 with
+amendment 1 or latest.
+10.00] Numbers| — 23246.00} — 232460.00| __AT Par| 232460.00] sid
+07 Description:- Supply of E & M I/F card (4 ckts per card ) as per RDSO SPECN NO.IRS-TC- 68/2012 with
+amendment 1 or latest.
+108 == {| ~——:150.00} ~~ Numbers} 3259.00] 488850.00| AT Par 488850.00] —s_
+Description:- Supply of Thermo shrinkable joint kit as per RDSO Spec. No. IRS/TC 77/2012 Rev-3
+Amd.3 or latest straight through joints suitable to 6 quad cable of Spec. No. IRS TC -30/2005, Ver-1,
+Amd-5 or latest and conforming to as per Technical Specifications
+09 =| ~~: 150.00] _ Numbers| 3944.00}  591600.00] _ AT Par| 591600.00] si
+Page 1 of 13 Run Date/Time: 03/06/2025 16:53:39
+
+--- Page 2 ---
+AHMEDABAD DIVISION-S AND T/WESTERN RLY
+TENDER DOCUMENT
+Tender No: DRM-SnT-ADI-Tele04of25-26 Closing Date/Time: 01/07/2025 15:00
+09
+Description:- Supply of Thermo shrinkable joint kit as per RDSO Spec. No. 77/2012 Rev-3 Amd.-3 or
+latest suitable for 2T joints RTSF (75/15 mm) suitable to 6 quad cable of spec. no. IRS TC -30/2005,
+Ver-1, Amd-5 or latest.
+10 15000.00 Metre 36.00 540000.00 AT Par 540000.00
+10
+Description:- Supply of STP CAT-6 Cable as per specification.
+11 27000.00 Metre 30.00 810000.00 AT Par 810000.00
+11 Description:- Supply of Single mode Optical fiber cable 6 cores armored as per technical
+specifications.
+12 1250.00 Numbers 2178.12 2722650.00 AT Par 2722650.00
+Description:- Supply Polyolefin cable channel of size width 240/340 mm, height 155/230
+internal/external, length 1meter produced of polyolefin with fire protection class K-1 in accordance
+12
+with DIN 53438 Part-II for laying signaling/telecom cables, channel attachable to each other with male
+female swallow tail connectors and having a suitable detachable cover, as per RDSO STS/E/cable
+laying Precise Vol-IV and as per technical specifications.
+13 35.00 Numbers 45739.00 1600865.00 AT Par 1600865.00
+13 Description:- Supply of Fiber Distribution management System (FDMS)suitable for termination of 2 x
+24 fibers as per technical specification.
+14 500.00 Metre 41.19 20595.00 AT Par 20595.00
+14 Description:- Supply of PVC insulated flexible 3 core x 2.5 sq mm multi strand power cable as per
+Technical Specifications.
+15 2000.00 Metre 37.09 74180.00 AT Par 74180.00
+15 Description:- Supply of 10 pair 0.5 mm annealed copper conductor PVC insulated switch board
+Telephone cable as per specification.
+16 2000.00 Metre 72.22 144440.00 AT Par 144440.00
+16 Description:- Supply of 20 pair 0.5 mm annealed copper conductor PVC insulated switch board
+Telephone cable as per specification.
+17 2000.00 Metre 180.56 361120.00 AT Par 361120.00
+17 Description:- Supply of 50 pair 0.5 mm annealed copper conductor PVC insulated switch board
+Telephone cable as per specification.
+18 30.00 Numbers 1389.00 41670.00 AT Par 41670.00
+18 Description:- Supply of metal DP box 20 pair with locking arrangement fitted with krnon module as
+per specification.
+19 12.00 Numbers 2260.00 27120.00 AT Par 27120.00
+19 Description:- Supply of metal DP box 50 pair with locking arrangement fitted with krnon module as
+per specification.
+20 5.00 Numbers 3927.00 19635.00 AT Par 19635.00
+20 Description:- Supply of metal DP box 100 pair with locking arrangement fitted with krnon module as
+per specification.
+21 24.00 Lumpsum 11765.00 282360.00 AT Par 282360.00
+21 Description:- Supply of Connectors/Pig Tail/Patch cords/ MC/ LIU/ Patch Panels/Switch; with
+necessary accessories for termination/ splicing of OFC cable as per specification.
+22 10.00 Kilometre 62884.00 628840.00 AT Par 628840.00
+Description:- Supply of HDPE duct 40/33 mm as per RDSO/ SPN/TC/ 45 /2013 /Rev. 2.0 with latest
+22 amendments 2 with different colour code as per site requirement. The duct is to be supplied as per
+HQ Technical guidelines for installation and utilization of OFC cable (efile no. 592147) dtd.
+01.01.2025.
+23 500.00 Numbers 5439.00 2719500.00 AT Par 2719500.00
+23 Description:- Supply of 2 x 24 fiber optic fiber splice straight joint enclosure (SJC) complete with all
+accessories as per RDSO/SPN/TC/ 68/2014, Rev.3 or latest amendment.
+Running
+24 2000.00 36.00 72000.00 AT Par 72000.00
+Metre
+24
+Description:- Supply of 25 mm dia. HDPE pipe (TEC spec. No. G/CDS-08/02, Nov'04 or latest) as per
+specification.
+Running
+25 3000.00 47.00 141000.00 AT Par 141000.00
+25 Metre
+Description:- Supply of 40 mm PVC casing capping as per specification.
+26 400.00 Metre 100.00 40000.00 AT Par 40000.00
+26
+Description:- Supply of Rectangle Pvc Channel as per technical specification.
+27 20.00 Numbers 17566.00 351320.00 AT Par 351320.00
+27 Description:- Supply of maintenance free earth electrode as per RDSO/SPN/ 197/2016 Ver 1.0 or
+latest.
+Page 2 of 13 Run Date/Time: 03/06/2025 16:53:39
+
+--- Page 3 (OCR fallback) ---
+AHMEDABAD DIVISION-S AND T/WESTERN RLY
+TENDER DOCUMENT
+Tender No: DRM-SnT-ADI-Tele040f25-26 Closing Date/Time: 01/07/2025 15:00
+15.00| Numbers| — 36438.00] — 546570.00 546570.00] sd
+28 Description:- Supply of "Ring Earthing System for Telecom Installations as per specification No.
+RDSO/SPN/ 197/2016 Ver 1.0 or latest.
+10.00] Numbers| — 17213.00} —_172130.00 172130.00)
+29 Description:- Supply of Class -B type & Class - C type surge arrester lightening arrester for single
+phase as per RDSO Specs. RDSO/SPN /TC /98/2011 amendment 1 or latest.
+10.00] Numbers| — 17092.00] —170920.00 170920.00)
+Description:- Supply of surge & lightening protection arrangement in the optical fibre huts up to the
+30 level of the circuits derived from MUX at the stations (Surge & Lightening protection complete for 30
+circuits arrived from P Mux and earthing arrangement as per Drg. No.TW/Earthing/2 and TW /Earthing
+/3 including supply of all the materials required for the work, as per technical specification.
+16941.00[ _33882.00| AT Par] 3388200]
+31 Description:- Supply of Power pack 230 volt AC in put to 48 volt DC out put 1 Amp capacity
+complete with battery back up 48 volt 7-AH as per specification.
+$3910.00] 167820.00| AT Par] __167820.00
+Description:- Supply of cross talk meter conforming to as per Technical Specifications.
+20.00] Numbers} 112737.00] 2254740.00]  ATPar| 2254740.00]} si
+33 Description:- Supply of SMPS Power Plant with FR/FC Module, 48 V, 50 amps for telecom use as per
+No. RDSO/SPN /TL/23/99 (Ver. 4) Amd-1 or latest.
+21610.17] _86440.68] AT Par] 8644068]
+34 Description:- Supply of Precision hot air and soldering iron soldering station, with temperature adjust
+control on the iron handle as per technical specification.
+179622.00| _538866.00| AT Par] 538866.00]
+Description:- Supply of SMPS Power Plant with FR/FC Module, 48 V, 100 amps for telecom use as per
+35 No. RDSO/SPN /TL/23/99 (Ver. 4) Amd-l or latest in N+1 configuration i.e. using 3 modules of 25 amps
+with automatic switching between the modules, for one set of 200 AH VRLA battery. It shall be
+equipped with surge and lightening protection of class 'B' and 'C' the configuration shall be decided as
+per site requirement.
+36 18.00| Numbers|  68563.70] 1234146.60] AT Par| 1234146.60} ss
+Description:- Supply of 5KVA online UPS having 1 hour back up as per technical specifications.
+10.00] Numbers] 6732.21] 6732.10] ATPar| 6732210]
+37 Description:- Supply of centralized power supply system 24 Volts DC power pack with 7AH MF
+battery for Electronic LC gate Telephone system as per RDSO Spec: No. RDSO /SPN/TC/51/2021 (Rev.
+3.0) Amdt -1
+10.00[ Numbers] 8186.00] _81860.00]_ATPar| _81860.00|_
+38 Description:- supply of IP phone connect - IP6LP with Gigabit connectivity HD voice & 4.3" 480%*272
+graphical LCD with backlight, 4-bit gray level, support 3-way conference, support PoE. Up to 6SIP
+accounts
+_ 5.00] Numbers] ___717.74[ 1076610] ATPar| 1076610]
+Description:- Supply of Analog push button telephone with CLI as per specification.
+10.00] Numbers|  46342.44] —463424.40| _AT Par| 463424.40];
+40 Description:- Supply of Master Telephone with voice logging facility for Electronic LC Gate Telephone
+system as per specification No: RDSO/SPN/TC-51/2021 Revision 3.0 with amendment No. 1 or latest.
+60.00] | Numbers| 5027.08]  301624.80 301624.80] si
+41 Description:- Supply of Electronic LC Gate slave Telephone system with voice recorder as per RDSO
+Specification no. RDSO/SPN/TC/51/2021 Revision 1.0 or latest.
+10.00] | Numbers 2348.20 23482.00| AT Par| 23482.00
+42 a |
+Description:- SUPPLY OF OPTICAL LASER TORCH AS PER SPECIFICATION.
+88476.40| _353905.60| AT Par] 35300560]
+Description:- Supply of 4 port -48 DC Router 4x2 mbps G-703 port, 3 port integrated gigabyte
+43 Ethernet ports /2 LAN port or more , RAM minimum 512 (installeD) & Flash Memory 256 MB (installed),
+power supply card (-48V dc operated) etc, as per RDSO specification No, RDSO/SPN /TC/84/2008
+)Rev.O) or as per latest specification.
+30.00] Numbers} — 22703.00] —_ 681090.00 681090.00} si
+44 Description:- Supply of 8-Port with 2 port SFP Networking Switch with POE , as per Technical
+Specifications.
+15.00| Numbers| — 22349.20] — 335238.00 335238.00] sd
+45 Description:- Supply of Wi-Fi Extender Dual-Band AX1800 Wifi 6 System Router + 2 Satellite
+extender as per technical specification.
+2608.00] _133040.00[ AT Par] _133040.00]
+Page 3 of 13 Run Date/Time: 03/06/2025 16:53:39
+
+--- Page 4 (OCR fallback) ---
+AHMEDABAD DIVISION-S AND T/WESTERN RLY
+TENDER DOCUMENT
+Tender No: DRM-SnT-ADI-Tele040f25-26 Closing Date/Time: 01/07/2025 15:00
+/
+base x Layer 2 switch ( 4nos 1000 LX (Fiber up link) complete with SFP trans receiver module including
+) as per specification.
+a7 [___15.00| Numbers] 3771400] _565710.00[ AT Par] 56571000]
+base x Layer 2 switch ( 4nos 1000 LX (Fiber up link) complete with 4 port SFP trans receiver module
+including ) as per specification.
+as | __20.00| Numbers] _56232.00] 1124640.00| AT Par] 1124640.00]
+module (48VDC), NMC module etc. Compatible with SCADA communication, as per technical
+Specification.
+ao | __4.00[ Numbers] __21830.00[ _87320.00| AT Par] 8732000]
+technical specification.
+so 2 Lo numbers errs oo] 2770.00] ar Par| 2 rs.co]
+cx 00d neers sa co] 21722000] Ar Pee] 2122000]
+se L200 number|__3500 00] 2470.00] “ar Par] ?evenco]
+sa fT _2 number 26520 00] —16520.00] ar Par tesz0.co]
+sa L200 number 3510 00] o.oo] ar Par] Tosco]
+is L200 numbers 95760 00] 6760.00] ar Par| —seven.co]
+56 [ 2.00] Numbers] 66670.00| _133340.00| AT Par] 133340.00]___—_
+specification.
+57 | _6.00| Numbers] 2590.00] 155760.00| AT Par] _155760.00]
+technical specification.
+so L200] nebe_—72.0o] “tse oo] ree] “tsps oo]
+0 Lo number] 38270 00] 40.00] “a Par|_—__sezz0.00]
+60 | __1.00[ Numbers] 18408.00] 1840800] AT Par] 1840800]
+| eseripeon Supply of 17 CHANNEL ANLOG MOEN as per technica specGion
+px near ts 0] 2400.00] ar Pa|___zavenco]
+se (2 L__ 4001 noes] —25960.00] tose. co] A ee] tose 00]
+a La number 3127000] r2s000.0o] ar Parison. co]_
+a Lo aember| 5127000] 125000.00| ar Par| 12506000]
+fe eo) ame sad acon] are] coo]
+pe [moa] Mel oa] cond ar] cond
+Metre
+we Ee Ee ee
+sy [7 | 20000] cre] 5220] 10620000] array] 2062000]
+6s [ 1.00] Numbers] 12390.00[ __12390.00[_ATPar| __12390.00]_
+68 peseaipeiont: Supa af NTER CONVECTION & CONNECTOR LOT fs pr techGaT specentans
+69 | __1.00| Numbers] 14750.00[ 4750.00] AT Par] —14750.00]
+69
+Page 4 of 13 Run Date/Time: 03/06/2025 16:53:39
+
+--- Page 5 ---
+AHMEDABAD DIVISION-S AND T/WESTERN RLY
+TENDER DOCUMENT
+Tender No: DRM-SnT-ADI-Tele04of25-26 Closing Date/Time: 01/07/2025 15:00
+69
+Description:- Supply of EQUIPMENT RACK 9 U FOR GYM AREA as per technical specification.
+70 1.00 Numbers 27730.00 27730.00 AT Par 27730.00
+70
+Description:- Supply of EQUIPMENT RACK 18U FOR OUTDOOR AREA as per technical specification.
+71 2.00 Numbers 569415.54 1138831.08 AT Par 1138831.08
+71 Description:- Supply of five line single face train Arrival Departure Display Boards with all necessary
+accessories as per RDSO specification No. RDSO./SPN/ TC/108/2019 Ver.1.0 or latest.
+72 2.00 Numbers 451518.17 903036.34 AT Par 903036.34
+Description:- Supply of Three line single face train arrival departure display boards with all
+72
+necessary accessories as per RDSO Specifications No. RDSO./SPN/ TC/108/2019 Ver.1.0 or latest or
+latest amendment and conforming to as per Technical Specifications.
+73 10.00 Numbers 353269.00 3532690.00 AT Par 3532690.00
+73 Description:- Supply of Single line double face train Arrival Departure Display Boards with all
+necessary accessories as per RDSO specification No. RDSO./SPN/ TC/108/2019 Ver.1.0 or latest.
+74 6.00 Numbers 272615.00 1635690.00 AT Par 1635690.00
+74 Description:- Supply of LED based At a Glance Display Board (AGDB) Double Face as per
+Specification No. RDSO /SPN/ TC/108/ 2019, Ver.1.0 or latest.
+75 12.00 Numbers 195536.00 2346432.00 AT Par 2346432.00
+Description:- Supply of test room equipment with 19" rack mounting arrangement operating on (-)
+75
+48 Volt DC which shall be directly interfaced to QUAD MUX on 4 wire circuit as per
+RDSO/SPN/TC/66/2007 Ver. 1.0 or latest amd.3.
+76 12.00 Numbers 183782.00 2205384.00 AT Par 2205384.00
+Description:- Supply of control room equipment for controller's use operated on 48 volt DC with
+76 three digit 7-segment LED display and way station calling facility up to 80 stations by pressing push
+buttons along with 20 local telephones calling capacity, as per RDSO specification No:
+RDSO/SPN/TC/66/2007 Ver. 1.0 or latest amd.-3 and conforming to as per technical specifications .
+77 20.00 Numbers 91670.00 1833400.00 AT Par 1833400.00
+77 Description:- Supply of way station equipment with necessary mounting arrangement on composite
+rack or on wall, as per RDSO specification No. RDSO/SPN/TC/66/2007 Ver. 1.0 or latest amd.1,2 & 3.
+78 4.00 Numbers 348072.00 1392288.00 AT Par 1392288.00
+Description:- Supply of Standard 19" Rack Mountable -48V DC Working Add-Drop STM-4 SDH
+Equipment conforming to TEC GR No: GR/SDH-010/003. JAN 2011 (with latest amendment ) complete
+with, redundant power supply, 2 Nos STM 4 of Aggregate L.4.2 Optical Interface Modules/Cards one
+each for East and West side TX/RX and 2 nos of STM-1 S1.1 optical interface modules complete with 5
+mts. long Optical Patch Cords . 21 E1s with DDFs and Cable assembly for termination to DDF and
+78 minimum 8 nos of 10/100 Base-T Ethernet Ports Fast Ethernet on SDH (EoS) 10/100 Base-T Interface
+Module/ Card supporting with LCAS and GFP , order wire subrack DDF installation Material, manuals
+and other accessories. Complete Engineering Order Wire(EOW)arrangement. Necessary Software /
+Firmware for local /remote monitoring / configuration of the equipment through EMS and Software /
+Firmware Interface to work all Network Elements as Gateway Network Element (GNE).2 Nos of MCBs
+of appropriate ratings and necessary Connecting cords and cables for power supply modules as per
+Specification.
+79 6.00 Numbers 193619.00 1161714.00 AT Par 1161714.00
+Description:- Supply of 2MB programmable primary digital drop insert multiplexer as per RDSO
+specs. IRS-TC 68/2012 Amd 1 or latest with conference facility and other stipulations of tender
+documents fully wired for 30 channels completed with all necessary cards, power supply card,remote
+79
+control , supervision facility and all other accessories, installation materials, manuals etc. it should
+have facilities to accommodate data interface card in multi drop mode and should be able to support
+card needed for video conferencing and ISDN. It shall also support NMS operations from local/remote
+locations as per specification.
+80 2.00 Numbers 193619.00 387238.00 AT Par 387238.00
+Description:- Supply of 2MB programmable primary digital drop insert multiplexer as per RDSO
+specs. IRS-TC 68/2012 Amd 1 or latest with conference facility and other stipulations of tender
+documents fully wired for 30 channels completed with all necessary cards, power supply card,remote
+80
+control , supervision facility and all other accessories, installation materials, manuals etc. it should
+have facilities to accommodate data interface card in multi drop mode and should be able to support
+card needed for video conferencing and ISDN. It shall also support NMS operations from local/remote
+locations as per specification.
+81 6.00 Numbers 24792.00 148752.00 AT Par 148752.00
+81 Description:- Supply of 3 way amplifier used for above system for giving more than 4 connections.
+as per RDSO specification No. RDSO/SPN/TC/66/2007 Ver. 1.0 or latest.
+82 50.00 Numbers 205.00 10250.00 AT Par 10250.00
+82
+Description:- Supply of input/output socket for switch as per specification.
+83 2200.00 Numbers 11.00 24200.00 AT Par 24200.00
+83
+Page 5 of 13 Run Date/Time: 03/06/2025 16:53:39
+
+--- Page 6 (OCR fallback) ---
+AHMEDABAD DIVISION-S AND T/WESTERN RLY
+TENDER DOCUMENT
+Tender No: DRM-SnT-ADI-Tele040f25-26 Closing Date/Time: 01/07/2025 15:00
+Description:- Supply of RJ-45 connectors as per Technical Specifications.
+
+7 150.00] Numbers] 134.35[ 2015250] ATPar| 2015250]
+Description:- Supply of Single mode LC-LC/LC-SC/SC-SC optical patch cord as per specification
+12976579] 908360.53 90836053]
+
+85 Description:- Supply of Portable Work Station for data input and configuration with necessary
+software/program/Accessories, Simulation and functional testing, diagnostics and trouble shooting as
+per technical specification.
+
+86 | 5.00] Numbers] 25404.00] _127020.00[ ATPar| 12702000]
+Description:- Supply of All in one Laser jet printer as per technical specification.
+
+37 10.00] Numbers|  66461.85}  664618.50| _AT Par| 664618.50] ss
+Description:- Supply of Smart Television Tv 55 Inch 4K Ultra HD as per technical specification.
+
+88 | __6.00|_Lumpsum] 25695.00] _154170.00[ _ATPar| _154170.00]
+
+88 Description:- Supply of material consisting of DCDB, DC distribution arrangement, connectors, wires,
+etc. as per technical specification.
+eo | _—_5.00| Numbers] 34688.00| _173440.00| AT Par] _173440.00]
+Description:- Supply of 19" 24 U rack with all accessories as per technical specifications.
+
+90 10.00] Numbers] — 43913.00] —_ 439130.00] —_ AT Par, 439130.00) ss
+Description:- Supply of 19" covered 42U rack, Val rack/ Vero president /Rattle/APC make with Glass
+front door complete with all fittings for housing SDH equipment, primary Muxes, DDF, MDF using
+Crone module, cooling fan and other equipments like runway ladders etc. completely wired and
+equipped with integrated protection modules for all channels as per technical specifications and other
+stipulations of tender document. It should be possible to lock all the equipment with only order wire
+telephone remaining outside the rack as per technical specification attached.
+
+10.00] _Numbers| 6861.00 68610.00] AT Par 68610.00
+Description:- 6U Network Rack for Switch and UPS system as per technical specifications.
+
+99 15.00] | Numbers 9723.00]  145845.00] _ AT Par| 145845.00]}
+Description:- Supply of wall mounting 19" 15U rack as per technical specification.
+60.00| Numbers] 1554.26] 93255.60| AT Par] 9325560]
+
+93 Description:- Supply of metal chair with armrest for office round pipe 1"16 gauge with cane seat &
+back as per Consignee.
+
+10.00] Numbers] — 16052.54} — 160525.40] —_ AT Par, 160525.40,
+
+94 Description:- Office table with laminated top with three drawers on left hand side and one locker on
+the right hand side. Olive brown with duplicate keys or as per consignee.
+
+10.00] Numbers| 17036.67} —170366.70| _AT Par| 170366.70)
+
+95 Description:- Supply of Steel Plain Almirah with 4 adjustable slaves Size: 1980mm height, 915 mm
+width and 485 mm depth or as per Consignee.
+
+96 | _10.00[ Numbers] 8188.30[ _81883.00| AT Par] 1883.00]
+Description:- Supply of Office Revolving Chair as per consignee.
+
+- 20002829] 800113.16] ATPar| 60011316]
+Description:- Supply of Optical splicing machine asper technical specification.
+
+Description:- Supply of OTDR suitable for 1310/1550 nm fiber with resolution of 60 cm , dynamic
+range of 31/29 db with all accessories, 5000/fd floppy Disk Drive, AC Adopter/ Charger ,Rechargeable
+battery , Manual , hard & soft carrying case etc. as per TEC specification No. GR/TX/OTD-01/04 APR-
+2010 with latest amendments in force at the time of tender opening with all accessories.
+
+po [2.00] Numbers] 1564746] 31694.92 3694.92]
+Description:- Supply of Frequency Analyzer 100KHz to 960MHz MF/VHF UHF Input, Signal Generator
+with 2.8 inch Touch Screen as per technical specification.
+
+- 240963.00] _481926.00| ATPar] 48192600]
+Description:- Supply of cable fault locator in the under ground cable as per technical specification.
+12.00] Numbers} — 24932.53| _ 299190.36| AT Par 299190.36
+
+101 Description:- Supply of power meter( wave length 1310mm 1500mm user selectable, measuring
+range +3 dbm to -60 dbm) as per specification.
+13.00| Numbers] 2584.00] _33592.00[ AT Par] 3359200]
+
+102 Description:- Supply of digital multimeter as per specification and conforming to as per Technical
+Specifications .
+
+17.00] Numbers}  13104.00]  222768.00| _ AT Par 222768.00]
+
+103 Description:- Supply of digital insulation tester for measurement of cable insulation as per technical
+specification.
+
+104 1.00 Numbers 489094.60 489094.60 AT Par 489094.60
+Page 6 of 13 Run Date/Time: 03/06/2025 16:53:39
+
+--- Page 7 ---
+AHMEDABAD DIVISION-S AND T/WESTERN RLY
+TENDER DOCUMENT
+Tender No: DRM-SnT-ADI-Tele04of25-26 Closing Date/Time: 01/07/2025 15:00
+104
+Description:- Supply o f Cable route Tracer t o b e localize and depth measurement as per
+specification.
+105 2.00 Numbers 38101.00 76202.00 AT Par 76202.00
+105 Description:- Supply of transmission measurement set (TMS) with Tone generator & DB meter as
+per technical specification.
+106 4.00 Numbers 9584.00 38336.00 AT Par 38336.00
+106 Description:- Supply of digital Earth tester for measurement of Earth resistance (clamp meter) as
+per technical specification.
+S.No. Item Item Qty Qty Unit Unit Rate Basic Value Escl.(%) Amount Bidding
+Code Unit
+Schedule () B-SUPPLY AND INSTALLATION 31428324.78
+01 150.00 Numbers 1295.00 194250.00 AT Par 194250.00
+Description:- Installation of Thermo-shrinkable joining kits for making (a) straight through joints
+without transformers for 6 quad Jelly filled cable (b) Derivation joint without transformer for 6 quad
+jelly filled cable, and (c) Straight Through joint without transformer for 10 Pr/20Pr. PIJF cables and
+construction of Brick chamber for protection of joints with contractor's all materials as per railway Drg.
+01
+where VF transformers are not required. All the materials required for the work are to be arranged by
+the contractor himself at his own cost except Thermo shrinkable jointing kit which is already covered
+in supply portion of the tender. After jointing the cable through test such as insulation test, Continuity
+cable losses etc. to be carried out jointly with the Railway Engineer. If any defect or any damage
+observed during jointing, the contractor should be redo the joint free of cost.
+02 150.00 Numbers 2042.00 306300.00 AT Par 306300.00
+Description:- Installation of 2T Derivation joint for jointing of 6 Quad jelly filled cable-using Thermo-
+shrinkable jointing and construction of brick chamber for protection of joints with all contractors'
+materials as per railway drawing . This includes the taping of nominated quad at a specified location
+02 and directives of the Railway Engineer using 2T transformer joint assembly already covered under
+Schedule 'A' of supply. The other end of the transformer should be connected to 10 pair PIJF jelly filled
+U/G telephone cable, which is already laid in the trench for this jointing purpose. This jelly filled cable
+to be taken out of the joint using branch off clip. While jointing, the necessary precautions to be taken
+against the moisture etc. The cable ends to be taken out and cleaned before jointing.
+03 2.00 Kilometre 59510.00 119020.00 AT Par 119020.00
+03 Description:- Supply and installation of drop insert termination along with all accessories up to end
+user as per technical specification.
+04 72.00 Numbers 3787.00 272664.00 AT Par 272664.00
+04 Description:- Supply and installation FAT box fully loaded atleast 12 fiber as per technical
+specification.
+Running
+05 22000.00 21.00 462000.00 AT Par 462000.00
+Metre
+Description:- Laying of OFC/Power cable through HDPE pipe/casing capping/fall ceiling with
+laying/fixing of HDPE pipe/casing capping for Networking System and for connecting/interfacing
+05
+various components (cutting of masonry wall at the entry of room, repairing of masonry wall , cement
+plastering at per site requirement are to be supplied by contractor) and system integration. All
+materials for jointing and termination of power cable cable as per site requirement are to be supplied
+by contractor.
+06 100.00 Numbers 412.66 41266.00 AT Par 41266.00
+06 Description:- Supply and installation of RCC cable route marker engraved and painted on both side
+along the route every 50mm and route diversion as per Drg. No 4014/00/CC4 or latest/ Stone marker.
+07 1250.00 Metre 9.37 11712.50 AT Par 11712.50
+Description:- Laying of S&T Cables of various cores/ pairs/ quads in trenches/ GI pipes/ RCC pipes/
+DWC pipes/ Trucking/Polyolefin cable channel. This also includes laying of cables in track crossings &
+road crossings. Item includes provision of labels of colored plastic adhesive tapes or any other
+07
+identifiable material on each cable to give the cable number at each G.P.(Cables will be daggered
+before and after its laying by contractor under supervision of Railway Representative and he will
+submit the meggering report of each testing). Length of the cable laid includes the length of the cable
+coiled for termination purposes.
+08 2000.00 CORE 88.79 177580.00 AT Par 177580.00
+Description:- Splicing of laid under above items OFC cable and making the splice joint in dust free
+08
+environment with contractor's own equipments and labour. The splice loss shall be as per the
+policy/technical circulars issued by the railways from time to time.
+09 35.00 Numbers 3157.00 110495.00 AT Par 110495.00
+09
+Page 7 of 13 Run Date/Time: 03/06/2025 16:53:39
+
+--- Page 8 ---
+AHMEDABAD DIVISION-S AND T/WESTERN RLY
+TENDER DOCUMENT
+Tender No: DRM-SnT-ADI-Tele04of25-26 Closing Date/Time: 01/07/2025 15:00
+09
+Description:- Installation of fiber distribution management system (Supply covered Above) with all
+installation materials, restoration wall etc. to original condition , splicing and termination of 2 X 24
+fiber cable (With all contractor's materials), routing/dressing fibers as per directions of Engineer in-
+charge.
+10 5500.00 Metre 1187.85 6533175.00 AT Par 6533175.00
+Description:- Horizontal direction drilling/boring without damage of surface road using Auger
+Machine. The bore shall be 150 mm Dia & shall be done at the depth of minimum 1200 mm from the
+10 ground level. The ground level shall be considered ignoring the bank height of the bank of the road.
+The length of the bore shall be minimum 4 Mtr long. The HDD with or without HDPE pipe as per
+direction of Engineer In charge. Note: HDPE pipe supply is taken as separate item. This item also
+includes cable laying (HDD boring).
+11 3300.00 cum 839.00 2768700.00 AT Par 2768700.00
+Description:- Excavation of cable trench as per cable route plan, 1 Mtr. deep and of 0.3 Mtr. to 0.6
+Mtr wide advised by Engineer-in-charge alongside the track in normal (all type) soil/strata, conforming
+to distances as per cable route plan and refilling. This work includes clearing of route from bushes
+etc., covering of cable laid in trench by loose soil for a layer of 50mm thickness approximately before
+11
+covering by bricks. The work shall be done as per the extant practice on Western Railway and
+instructions of Railway Engineer at site. In case 1m depth of trench is not achievable due to site
+conditions, specific approval of JA grade officer will be required for each site where trench depth of
+1m is not possible. Without the approval of JA Grade officer, no payment for trenching will be made
+for trench depth less than 1m.
+12 30.00 Numbers 387.00 11610.00 AT Par 11610.00
+12 Description:- Fixing and termination of metal DP box 20 pair with locking arrangement fitted with
+krnon module as per Consignee in charge.
+13 12.00 Numbers 590.00 7080.00 AT Par 7080.00
+13 Description:- Fixing and termination of metal DP box 50 pair with locking arrangement fitted with
+krnon module as per Consignee in charge.
+14 5.00 Numbers 1007.00 5035.00 AT Par 5035.00
+14 Description:- Fixing and termination of metal DP box 100 pair with locking arrangement fitted with
+krnon module as per consignee in charge.
+15 24.00 Lumpsum 3054.00 73296.00 AT Par 73296.00
+15 Description:- Installation of Connectors/Pig Tail/Patch cords/ MC/ LIU/ Patch Panels/Switch; with
+necessary accessories for termination/ splicing of OFC cable as per Consignee in charge.
+16 4000.00 Metre 36.00 144000.00 AT Par 144000.00
+16
+Description:- Supply and fixing of casing capping size 38x16 mm as per technical specification.
+17 15.00 Numbers 1489.00 22335.00 AT Par 22335.00
+17 Description:- Earthing of armor of under-ground Quad & extending it to the telecom earth as per
+consignee in charge.
+18 20.00 Numbers 4346.00 86920.00 AT Par 86920.00
+18 Description:- Installation, testing & commissioning of maintenance free earth electrode as per
+RDSO/SPN/ 197/2016 Ver 1.0 or latest.
+19 15.00 Numbers 15642.00 234630.00 AT Par 234630.00
+19 Description:- Installation of "Ring Earthing System for Telecom Installations as per specification No.
+RDSO/SPN/ 197/2016 Ver 1.0 or latest.
+20 10.00 Numbers 4361.00 43610.00 AT Par 43610.00
+20 Description:- Installation of Class -B type & Class - C type surge arrester lightening arrester for single
+phase as per RDSO Specs. RDSO/SPN /TC /98/2011 Amd. 1 or latest.
+21 10.00 Numbers 4337.00 43370.00 AT Par 43370.00
+Description:- Installation of surge & lightening protection arrangement in the optical fibre huts up to
+21 the level of the circuits derived from MUX at the stations (Surge & Lightening protection complete for
+30 circuits arrived from P Mux and earthing arrangement as per Drg. No.TW/Earthing/2 and TW
+/Earthing /3 including supply of all the materials required for the work as per Consignee in charge.
+22 2.00 Numbers 4277.00 8554.00 AT Par 8554.00
+22 Description:- Installation Power pack 230 volt AC in put to 48 volt DC out put 1 Amp capacity
+complete with battery back up 48 volt 7-AH as per Consignee in charge.
+23 23.00 Numbers 3016.00 69368.00 AT Par 69368.00
+Description:- Installation, wiring, testing and commissioning of SMPS battery charger & maintenance
+free VRLA cells at each location/station as per Consignee in charge. Note:- The rate quoted shall be
+including the cost of DC bus bar of 48V DC /Power wire suitable stand etc., connection of power supply
+23 to the equipments. All the wiring shall be done with the suitable gauge of power wires through
+suitable casing / capping as per the instructions of railway engineer's. All the materials required for
+this item shall be supplied by the contractor.(SPMS charger is covered in schedule & VRLA battery will
+be supplied by Railway).
+Page 8 of 13 Run Date/Time: 03/06/2025 16:53:39
+
+--- Page 9 (OCR fallback) ---
+AHMEDABAD DIVISION-S AND T/WESTERN RLY
+TENDER DOCUMENT
+Tender No: DRM-SnT-ADI-Tele040f25-26 Closing Date/Time: 01/07/2025 15:00
+
+2000.00] Man-Days| 649.71] 1299420.00]_ ATPar|  1299420.00}
+
+Description:- As and when required by the Engineer in charge arranging /providing of labors for
+24 various safety related works such as protection of track etc. with contractor's T&P, equipment, hand
+
+signal flags, Spanners, hammers, etc. as per specification special conditions and detailed scope of
+
+work as furnished in the tender and directed by the engineer incharge.
+
+20.00] Numbers} 150775.20] 3015504.00] ATPar| 3015504.00} sid
+25 Description:- Supply, Installation and commissioning of 8 PON port OLT with 4 port SFP + (10G), 4
+
+port SFP (Giga Fiber)& 4 Port Giga TX/SFP Combo, ITU-T G.984/G .998, L2 switching functionality,4096
+
+VLAN, QoS, SNMP,IGMP as per technical specification.
+
+50.00] | Numbers| 6874.00] 343700.00| _ AT Par, 343700.00]} ss
+26 Description:- Supply, Installation and commissioning of 2.5 Gig PON Port SFP Module for OLT as per
+
+technical specification.
+
+68.00| Numbers 4628.00] 314704.00] AT Par, 314704.00]
+27 Description:- Supply, installation, testing and commissioning of wall mount Out door 1:4 Optical
+
+splitter for PON with fusion Splicing termination as per technical specification/site requirement.
+
+60.00] _Numbers| 7600.12]  456007.20| AT Par, 456007.20; ss
+28 Description:- Supply ,installation, testing and commissioning of wall mount Out door 1:8 Optical
+
+splitter for PON with fusion Splicing termination as per technical specification/site requirement.
+
+26.00] Numbers}  97297.00] 2529722.00] ATPar| 2529722.00} sd
+29 Description:- Supply, Installation and commissioning of 4 PON port OLT as per technical
+
+specification/site requirement.
+
+140.00] | Numbers| 8107.00] 1134980.00] ATPar| 1134980.00)
+30 Description:- Supply, installation, testing and commissioning of ONT unit with LPON port & 4 RJ45
+
+Giga Ethernet,802. each, 1 xPOTS (RJ 11)Ports, 300mbpsWi-Fi , VLAN,IGMP, VoIP, QoS, auto-
+
+discovery/Link detection,Dual Band as per technical specification.
+
+289100.00] _1156400.00] AT Par] _1156400.00]
+31 Description:- Supply, Installation & Commissioning of industrial grade 16 Port Router with
+
+accessories, as per technical specification.
+
+11.00] Numbers] — 13590.00] —_:149490.00] AT Par, 149490.00;
+32 Description:- Supply ,installation, testing and commissioning of of 4 port FXS gateway with existing
+
+auto exchange as per technical specification.
+
+12.00] Numbers| — 20417.00} — 245004.00| __AT Par| 245004.00] si
+33 Description:- Supply ,installation, testing and commissioning of of 8 port FXS gateway with existing
+
+auto exchange as per technical specification.
+
+15.00| Numbers|  67854.00] 1017810.00] ATPar| 1017810.00} ssid
+34 Description:- Supply ,installation, testing and commissioning of of 32 port FXS gateway with existing
+
+auto exchange as per technical specification.
+
+10.00] Numbers] — 93849.00] _ 938490.00] _AT Par, 938490.00] si
+35 Description:- Supply ,installation, testing and commissioning of of 48 port FXS gateway with existing
+
+auto exchange as per technical specification.
+7” 30.00| Numbers] 607.00] _18210.00]_ATPar| _18210.00]
+
+Description:- Installation, testing &commissioning of 8 Port POE L2 switch as per consignee.
+
+607.00] 3035.00] AT Par] 3035.00,
+37 Description:- Installation, testing & commissioning o f 16 port managed Layer-2 switch as per
+
+consignee.
+
+15.00 Numbers] 3798.00] _56970.00|_ATPar| 5697000]
+38 Description:- Installation testing & commissioning of 24 Port manageable switch 10/100/1000 base T
+
+with four or more 1000 base x Layer 2 switch ( 2nos 1000 LX (Fiber up link) complete with SFP trans
+
+receiver module including ) as per technical specification.
+
+27402.34] _54804.68] AT Par] 5460465]
+39 Description:- Installation of five line single face train Arrival Departure Display Boards with all
+
+necessary accessories as per RDSO specification No. RDSO./SPN/ TC/108/2019 Ver.1.0 or latest or as
+
+per consignee in charge.
+
+11917.70[ __23835.40[ AT Par] _23835.40]
+40 Description:- Installation & Commissioning of three line single face train arrival departure display
+
+board with crow guard as per instructions of site in charge.
+
+10.00] Numbers|  14123.00} — 141230.00| __AT Par| 141230.00)
+41 Description:- Installation and commissioning of Single line double face train arrival/ Departure
+
+display board as per instruction of site engineer.
+
+18.00| Numbers|  50836.00} —915048.00| _AT Par 915048.00; sd
+
+Page 9 of 13 Run Date/Time: 03/06/2025 16:53:39
+
+--- Page 10 ---
+AHMEDABAD DIVISION-S AND T/WESTERN RLY
+TENDER DOCUMENT
+Tender No: DRM-SnT-ADI-Tele04of25-26 Closing Date/Time: 01/07/2025 15:00
+42 Description:- Supply, Installation and commissioning of GPS based double sized clock with required
+SMPS charger and battery as per RDSO specification: RDSO/SPN/TC/62 /2008 Rev. 4.1 or Latest
+(Stand alone mode) with hanging/ mounting arrangement and confirming to as per Technical
+Specifications.Click here for Deletion.
+43 6.00 Numbers 7789.00 46734.00 AT Par 46734.00
+43 Description:- Installation & commissioning of At a Glance display board as per instruction of site in
+charge. All fitting materials including iron frame are to be supplied by the contractor.
+44 1.00 Numbers 2609315.00 2609315.00 AT Par 2609315.00
+Description:- Supply, Installation, Testing and Commissioning of True colour MLDB (Outdoor Video
+44
+display (OVD) 6 Line for Train Arrival departure Display Board (TADDB) No. RDSO/SPN/TC/ 108/2019,
+Ver.-1.0. or Latest, Inspection: RDSO of OVD (6 line) with all accessories.
+45 12.00 Numbers 5099.00 61188.00 AT Par 61188.00
+45 Description:- Installation, wiring testing and commissioning of TRE for controller as per consignee in-
+charge.
+46 12.00 Numbers 4384.00 52608.00 AT Par 52608.00
+46 Description:- Installation, wiring testing and commissioning of CRE on 19" rack as per consignee in-
+charge.
+47 20.00 Numbers 3614.00 72280.00 AT Par 72280.00
+47 Description:- Installation, wiring testing and commissioning of MTWE on the rack as per consignee
+in-charge
+48 3.00 Numbers 7500.00 22500.00 AT Par 22500.00
+Description:- Installation, wiring ,testing and commissioning of STM-4 with all accessories, 19" rack
+with suitable stand/ platform made of MS angle/CC , power supply board FDF racks (Already installed) ,
+DDF with miniature 'U' link type for 63E1s , runway ladder , etc. This includes connecting all pig tails,
+48
+optical patch cords etc. to the SDH equipments. This also includes connecting the SDH and primary
+MUX equipment with all interface cards to the 48V Bus including supply of wires and connectors ,
+termination of all E1 on DDF , taking PVC cable over runway or a wall and termination of VF interface
+circuits to the krone type, as per consignee.
+49 8.00 Numbers 17678.00 141424.00 AT Par 141424.00
+Description:- Installation, Wiring of D / I Mux with E1 interface cards connection to 48V bus barr &
+termination of VF/Data interface circuit to the crone MDF in already installed 42U EURO Rack.This
+include4s termination of PVC cable at both ends, taking PVC Cable over runway or on the wall. This
+49 also includes supply of PVC cable of conductor size 0.63 mm. (ii) Testing and commissioning of STM-1/
+D / I Mux Equipment installed vide item no. 1 & 2 above using NMS as per as per approved test
+protocol. The work includes submission of all technical documents, manuals. All miscellaneous items
+required for the final testing and commissioning for the system will be supplied by the contractor, as
+per consignee.
+50 10.00 Numbers 1213.00 12130.00 AT Par 12130.00
+50
+Description:- Installation, testing &commissioning of 6U Network Rack as per consignee.
+51 15.00 Numbers 866.00 12990.00 AT Par 12990.00
+51
+Description:- Installation of 15U wall mounting rack as per consignee.
+52 20.00 Set 101866.00 2037320.00 AT Par 2037320.00
+52 Description:- Supply of Maintenance free VRLA type batteries 48 Volt /200 AH and its standard
+installation as per latest RDSO Specification
+53 3.00 Set 247993.00 743979.00 AT Par 743979.00
+53 Description:- Supply of Maintenance free VRLA type batteries 48 Volt /500AH capacity and its
+standard installation as per RDSO Specification.
+54 30.00 Numbers 1817.40 54522.00 AT Par 54522.00
+54
+Description:- Supply of Wi-Fi base unit (Wi-Fi Router) & its standard installation.
+3. ITEM BREAKUP
+No item break up added
+4. ELIGIBILITY CONDITIONS
+Special Financial Criteria
+S.No. Description ConfirmationRemarks Documents
+Required Allowed Uploading
+Page 10 of 13 Run Date/Time: 03/06/2025 16:53:39
+
+--- Page 11 (OCR fallback) ---
+AHMEDABAD DIVISION-S AND T/WESTERN RLY
+TENDER DOCUMENT
+Tender No: DRM-SnT-ADI-Tele040f25-26 Closing Date/Time: 01/07/2025 15:00
+The tenderer must have minimum average annual contractual turnover
+of V/N or 'V'whichever is less; where V = Advertised value of the tender
+in crores of Rupees N =Number of years prescribed for completion of
+work for which bids have been invited. Theaverage annual contractual
+turnover shall be calculated as an average of "totalcontractual
+payments" in the previous three financial years, as per the audited
+; . ; Allowed
+1 balancesheet. However, in case balance sheet of the previous year is yet No (Mandatory)
+to beprepared/audited, the audited balance sheet of the fourth previous y
+years shall beconsidered for calculating average annual contractual
+turnover. The tenders shall submitrequisite information as per Format -
+10(Ch-5 Format & Annexure), along with copies ofAudited Balance
+Sheets duly certified by the chartered Accountant/Certificate from
+Chartered Accountant duly supported by Audited Balance Sheet.
+Special Technical Criteria
+Description Confirmation|Remarks|Documents
+Required Allowed |Uploading
+The tenderer must have successfully completed or substantially
+completed any one of the following categories of work(s) during last 07
+(seven) years, ending last day of month previous to the one in which
+1 tender is invited: (i) Three similar works each costing not less than the No Allowed
+amount equal to 30% of advertised value of the tender, or (ii) Two similar (Mandatory)
+works each costing not less than the amount equal to 40% of advertised
+value of the tender, or (iii) One similar work each costing not less than
+the amount equal to 60% of advertised value of the tender.
+Similar work means "Any work of networking." No NO (Mandatory)
+Bidders shall confirm and certify on the behalf of the tenderer including its constituents as under:
+S.No.|Description
+I/we the tenderer (Ss) am/are signing this document after carefully reading the contents.
+5 I/We the tenderer(s) also accept all the conditions of the tender and have signed all the pages in confirmation
+thereof.
+I/we hereby declare that I/we have downloaded the tender documents from Indian Railway website
+www.ireps.gov.in . I/we have verified the content of the document from the website and there is no addition, no
+3 deletion or no alteration to the content of the tender document. In case of any discrepancy noticed at any stage
+i.e. evaluation of tenders, execution of work or final payment of the contract, the master copy available with the
+railway Administration shall be final and binding upon me/us.
+4 I/we declare and certify that I/we have not made any misleading or false representation in the forms,
+statements and attachments in proof of the qualification requirements.
+5 I/We also understand that my/our offer will be evaluated based on the documents/credentials submitted along
+with the offer and same shall be binding upon me/us.
+I/We declare that the information and documents submitted along with the tender by me/us are correct and I/we
+are fully responsible for the correctness of the information and documents, submitted by us.
+I/we certify that I/we the tenderer(s) is/are not blacklisted or debarred by Railways or any other Ministry /
+7 Department of Govt. of India from participation in tender on the date of submission of bids, either in individual
+capacity or as a HUF/ member of the partnership firm/LLP/JV/Society/Trust.
+I/we understand that if the contents of the certificate submitted by us are found to be forged/false at any time
+during process for evaluation of tenders, it shall lead to forfeiture of the Bid Security and may also lead to any
+other action provided in the contract including banning of business for a period of upto two year. Further, I/we
+and all my/our constituents understand that my/our offer shall be summarily rejected.
+I/we also understand that if the contents of the certificate submitted by us are found to be false/forged at any
+time after the award of the contract, it will lead to termination of the contract, along with forfeiture of Bid
+Security/Security Deposit and Performance guarantee and may also lead to any other action provided in the
+contract including banning of business for a period of upto two year.
+I/We have read the clause regarding restriction on procurement from a bidder of a country which shares a land
+10 border with India and certify that | am/We are not from such a country or, if from such a country, have been
+registered with the competent Authority. I/We hereby certify that I/we fulfil all the requirements in this regard
+and am/are eligible to be considered (evidence of valid registration by the competent authority is enclosed)
+Partnership firm/Joint Venture (JV) / Hindu Undivided Family (HUF) / Limited Liability Partnership
+(LLP) etc.
+S.No[Description OCOC~C~—CSSC‘C;C‘“‘<;<C;SCSSS
+Page 11 of 13 Run Date/Time: 03/06/2025 16:53:39
+
+--- Page 12 ---
+AHMEDABAD DIVISION-S AND T/WESTERN RLY
+TENDER DOCUMENT
+Tender No: DRM-SnT-ADI-Tele04of25-26 Closing Date/Time: 01/07/2025 15:00
+Partnership firm/Joint Venture (JV) / Hindu Undivided Family (HUF) / Limited Liability Partnership
+(LLP) etc. Please submit a certificate in the prescribed format (please download the format from the link given
+1 below). Non submission of the certificate, or submission of certificate either not properly filled in, or in a format
+other than the prescribed format shall lead to summary rejection of your offer.
+( Click here to download the Format of Self Certification)
+5. COMPLIANCE
+Check Lst
+S.No. Description Confirmation Remarks Documents
+Required Allowed Uploading
+1 As per "CHECK LIST" document attached. No No Not Allowed
+Commercial-Compliance
+S.No. Description Confirmation Remarks Documents
+Required Allowed Uploading
+Allowed
+1 Following documents duly filled & signed to be uploaded. No No
+(Mandatory)
+Allowed
+1.1 "Tender Form" As per 'TENDER FORM" (document attached). No No
+(Mandatory)
+Deviation Statement:- The tender shall submit a statement
+indicating any deviations against any clause of this tender
+including all the technical specification concerned to this work, Allowed
+1.2 No No
+duly signed and stamped on each page. If there are no deviation (Mandatory)
+whatsoever, a Nil deviation statement should be submitted. (As
+per "DEVIATION STATEMENT" document attached.)
+List of works completed: list of works completed in the last
+seven financial years giving description of work, organization for
+whom executed, approximate value of contract at the time of
+Allowed
+1.3 award, date of award and date of schedule completion of work.No No
+(Mandatory)
+Date of actual start, actual completion and final value of
+contract should also be given.(As per "LIST OF WORKS
+COMPLETE" document attached).
+List of works on hand:- List of works on hand indicating
+description of work, contract value, and approximate value of Allowed
+1.4 No No
+balance, work yet to be done and date of award (As per "LISTOF (Mandatory)
+WORKS IN HAND" document attached).
+Details of payment through NEFT/RTGS. (As per "BANKDETAILS" Allowed
+1.5 No No
+document attached). (Mandatory)
+List of Personnel, organization:- List of Personnel ,organization
+Allowed
+1.6 /technical staff available on hand and proposed to be engaged No No
+(Mandatory)
+for the subject work, with their designation and experience.
+Document for technical skill:- Documentary evidence necessary
+to establish that they possess the requisite skill, technical
+Allowed
+1.7 expertise, technical and skilled manpower and necessaryNo No
+(Mandatory)
+equipment's to execute complete work covered in the schedule
+with stipulated specification/details.
+Special instruction regarding payment of Bid Security: Excerpt of
+GCC April -2022 read as (i)Any firm recognized by Department of
+Industrial Policy andPromotion (DIPP) as 'Startups' shall be
+Allowed
+1.8 exempted from payment of BidSecurity. (ii)Labour Cooperative No No
+(Mandatory)
+Societies shall deposit only 50% of above BidSecurity. (Refer
+para 4.24 of Chapter 4 of Tender document) for clarificationsee
+GCC April-2022
+Please enter the percentage of local content in the material
+being offered. Please enter 0 for fully imported items, and 100
+Allowed
+2 for fully indigenous items. The definition and calculation of localNo Yes
+(Optional)
+content shall be in accordance with the Make in India policy as
+incorporated in the tender conditions.
+General Instructions
+S.No. Description Confirmation Remarks Documents
+Required Allowed Uploading
+1 As per "GENERAL INSTRUCTIONS" document attached. No No Not Allowed
+Page 12 of 13 Run Date/Time: 03/06/2025 16:53:39
+
+--- Page 13 ---
+AHMEDABAD DIVISION-S AND T/WESTERN RLY
+TENDER DOCUMENT
+Tender No: DRM-SnT-ADI-Tele04of25-26 Closing Date/Time: 01/07/2025 15:00
+Special Conditions
+S.No. Description Confirmation Remarks Documents
+Required Allowed Uploading
+1 As per 'SPECIAL CONDITIONS' document attached. No No Not Allowed
+Technical-Compliances
+S.No. Description Confirmation Remarks Documents
+Required Allowed Uploading
+Allowed
+1 As per 'TECHNICAL SPECIFICATIONS' document attached. No No
+(Mandatory)
+Undertakings
+S.No. Description Confirmation Remarks Documents
+Required Allowed Uploading
+I have gone through the particulars, condition, instructions and
+1 No No Not Allowed
+all are understood and accepted by me or us.
+6. Documents attached with tender
+S.No. Document Name Document Description
+30-5-
+1 25TenderDocumentT04of25- Tender Document
+26.pdf
+30-5-25AnnexureT04of25-
+2 Annexure
+26.pdf
+This tender complies with Public Procurement Policy (Make in India) Order 2017, dated 15/06/2017,
+issued by Department of Industrial Promotion and Policy, Ministry of Commerce, circulated vide Railway
+Board letter no. 2015/RS(G)/779/5 dated 03/08/2017 and 27/12/2017 and amendments/ revisions
+thereof.
+As a Tender Inviting Authority, the undersigned has ensured that the issue of this tender does not
+violate provisions of GFR regarding procurement through GeM.
+Signed By: ASTIK TRIPATHI
+Designation : DSTE/ADI
+Page 13 of 13 Run Date/Time: 03/06/2025 16:53:39

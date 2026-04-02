@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/admin/smartidh3/mlruns/273613402580912455/4e51fa1c1e5b4144a649b956840bf83f/artifacts
+end_time: 1764073228164
+entry_point_name: ''
+experiment_id: '273613402580912455'
+lifecycle_stage: active
+run_id: 4e51fa1c1e5b4144a649b956840bf83f
+run_name: sincere-snail-661
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764073225648
+status: 3
+tags: []
+user_id: admin

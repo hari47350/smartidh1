@@ -1,0 +1,191 @@
+# OCR Pipeline Configuration
+# This file controls the behavior of the phased OCR system
+
+# General Settings
+general:
+  enabled: true
+  feature_flag: false  # Set to true to enable new pipeline
+  log_level: INFO
+  
+# Quality Gate Settings (Phase 0)
+quality_gate:
+  enabled: true
+  min_dpi: 150
+  max_file_size_mb: 10
+  blur_threshold: 100.0
+  supported_formats: ['.jpg', '.jpeg', '.png', '.bmp', '.tiff', '.pdf']
+  
+# Phase Configuration
+phases:
+  enabled: [0, 1, 2, 3]  # Phases to enable (4 and 5 are optional)
+  
+  # Phase 1 - Universal OCR
+  phase_1:
+    timeout_seconds: 2.0
+    confidence_threshold: 70
+    psm_mode: 6  # Assume uniform block of text
+    
+  # Phase 2 - Document-Aware OCR
+  phase_2:
+    timeout_seconds: 5.0
+    confidence_threshold: 60
+    document_specific_psm: true
+    roi_detection: true
+    
+  # Phase 3 - Aggressive Preprocessing
+  phase_3:
+    timeout_seconds: 10.0
+    confidence_threshold: 50
+    methods:
+      - adaptive_threshold
+      - morphological_operations
+      - noise_removal
+      - contrast_enhancement
+      
+  # Phase 4 - Multi-OCR Ensemble
+  phase_4:
+    enabled: false  # Optional feature
+    timeout_seconds: 15.0
+    engines:
+      - tesseract
+      - paddleocr
+    merge_strategy: highest_confidence
+    
+  # Phase 5 - LLM Assist
+  phase_5:
+    enabled: false  # Optional feature
+    timeout_seconds: 30.0
+    model: "gpt-4-vision-preview"
+    max_tokens: 1000
+
+# Confidence Thresholds
+confidence:
+  field_level:
+    aadhaar_number: 80
+    passport_number: 75
+    date: 70
+    name: 60
+  document_level:
+    id_card: 70
+    passport: 75
+    warranty: 65
+    
+# Validation Rules
+validation:
+  aadhaar:
+    pattern: "\\b\\d{4}\\s\\d{4}\\s\\d{4}\\b"
+    length: 12
+    verify_checksum: true
+    
+  passport:
+    pattern: "[A-Z][0-9]{7}"
+    length: 8
+    
+  dates:
+    formats:
+      - "DD/MM/YYYY"
+      - "YYYY-MM-DD"
+      - "DD-MM-YYYY"
+    valid_range:
+      start: 1900
+      end: 2030
+
+# Performance Settings
+performance:
+  max_concurrent_documents: 10
+  queue_size: 100
+  cache_preprocessed_images: true
+  cache_ttl_seconds: 3600
+  
+# Orientation Detection
+orientation:
+  enabled: true
+  confidence_threshold: 60.0
+  dump_dir: "./image_dumps/"
+
+# Layout Contract for Government IDs
+layout_contract:
+  enabled: true
+  aspect_ratio_tolerance: 0.05
+  require_horizontal: true
+  mask_photo: true
+
+# Monitoring & Telemetry
+monitoring:
+  enabled: true
+  metrics_endpoint: "/metrics"
+  log_phase_transitions: true
+  track_processing_times: true
+  alert_on_error_rate: 0.05  # Alert if error rate exceeds 5%
+  
+# Document Type Specific Settings
+document_types:
+  id_card:
+    preferred_ocr_engine: tesseract
+    roi_fields:
+      - name
+      - aadhaar_number
+      - date_of_birth
+    preprocessing:
+      deskew: true
+      enhance_contrast: true
+      
+  passport:
+    preferred_ocr_engine: tesseract
+    roi_fields:
+      - passport_number
+      - holders_name
+      - date_of_birth
+      - date_of_expiry
+    preprocessing:
+      deskew: true
+      remove_background: false
+      
+  warranty:
+    preferred_ocr_engine: tesseract
+    roi_fields:
+      - product_name
+      - serial_number
+      - purchase_date
+      - warranty_period
+    preprocessing:
+      enhance_contrast: true
+      binarization: adaptive
+
+# Preprocessing Parameters
+preprocessing:
+  resize:
+    max_dimension: 2000
+    maintain_aspect_ratio: true
+    
+  denoising:
+    method: "fastNlMeans"
+    h: 10
+    template_size: 7
+    search_size: 21
+    
+  morphological:
+    kernel_size: 3
+    operations:
+      - opening
+      - closing
+      
+  binarization:
+    method: "adaptive"
+    block_size: 11
+    c_constant: 2
+
+# Error Handling
+error_handling:
+  max_retries: 3
+  retry_delay_seconds: 1
+  fallback_to_next_phase: true
+  save_failed_images: true
+  failed_image_path: "./failed_ocr_images/"
+
+# Development Settings
+development:
+  debug_mode: false
+  save_intermediate_results: false
+  intermediate_results_path: "./debug_images/"
+  mock_ocr_for_testing: false

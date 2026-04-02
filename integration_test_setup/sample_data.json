@@ -1,0 +1,4 @@
+[
+  {"id": "1", "name": "Test Document 1", "type": "text"},
+  {"id": "2", "name": "Test Document 2", "type": "binary", "file_path": "test_binary.pdf"}
+]

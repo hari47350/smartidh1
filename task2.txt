@@ -1,0 +1,4590 @@
+
+--- Page 1 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+d) Full Features and Integration testing as per Scope of Work,
+
+4.2 Service Level Agreement (SLA)
+The Consultant should submit the Service Level Agreement (SLA) in fine with the BID ) terms and conditions
+including but not limited to the following contents within 3 weeks of Letter of Award/ Intent
+i. Service availability with defined application availability _
+i, Data Load and Contingency Plan - :
+iii, Data Back-up
+iV. Problem Management and Problem Reporting
+v. Problem Escalation
+vi. = Work Requests Life ova 4
+vii. Reporting Metrics “
+Vili. Measurement & Reporting Tools 7
+
+ix, Review of Performance ff
+
+xX. Maximum time to repair / plasle
+Creclowh At.
+
+yy Seen ey
+
+D> App e DG t Bateus
+
+156° ee oP Page 109 of 235
+
+io
+
+4
+/ i) tow
+
+--- Page 2 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Annexure -1: Functional Requirement Specifications
+
+4. Human Resource
+
+Functional Requirement Specifications
+
+Enable definition of multiple departments at each location: . .
+
+Enable definition of multiple categories of employees to take care of accounts, HR, technical, and the management
+
+i
+
+levels.
+
+3 Enable definition of multiple grades to set as many pay scales as necessary
+
+a Enable definition of job clusters with descriptions
+
+Enable compilation of employee numbers by grade / function / role band at any given time
+
+7 ) Capability to define multiple organizational structures (positions) and multiple reporting relationships and integrate |
+
+Enable definition of multiple designations
+
+/
+; | with the respective employee data pork: ll a
+8 Capability to create a position in any organization
+9 Capability to define a post or position as permanent post, ‘ad- hoc post, temporary post, up to certain time post
+
+10 Capability to seek confirmation after every change made in the structure, changes to be made permanent only on
+
+authentication by the competent authority. The system to be able to maintain history of changes done to the
+
+position details
+
+Capability to change/ restore/roliback changes to a previous(given) date and report inconsistencies.
+reporting employees (defining reporting
+
+Capaniley® to generate tree structure giving details of all role holders and
+
+f The ‘System MUST: haved os to o assign managers 408 various. departments: and-view the managers. and-sub=
+
+Ges)
+
+ordindtes:reportingto-them a WO -
+wise/person-wise pertaining to HRMS
+
+Capability to define administrative nace for organizational units’ position
+i)
+
+)
+
+modules
+
+‘Editing Organizational nits’, Basic Data (Organizational ‘Unit) , Terminating/ Deleting Positions or-Assigning °
+
+Persons/Users , Tracks open positions inthe organization chart;Prevides position management.reports by.different
+
+organizational levels, Tracks. headcount of employees with positions, Fracks multiple: position-assignments for-an
+
+employee, Steres unlimited-history.of changes recorded. tc to allthe employes records, Records information for
+réplacement planning, indicating possible. new ‘positions-for employees. pe meypo- 7é L\
+
+ns to workflows and approvals
+
+Capability to tightly integrate administrative power definitio
+
+16 | Capability to automate manpower requirement/ planning based on competencies, skills, experience, qualification and
+
+| other criteria, Budget
+
+ary A recruitment module which would enable populating an employee record when he joins any office. aa
+cified period based on 1 data relating to
+
+> Capability to project cadre wise/grade-wise manpower requirements for a spe
+resignations/ dismissals/future retirement etc.
+
+pay scale, cadre schedule, ratio of direct vs. promotions, no. of posts, roaster
+
+(19 y Facility to define cadre, post, hierarchy,
+
+| “| etc. Allow users to view 2 ‘ganization chart as an employee &.g, view the hierarchy 2
+
+i al — US
+NA
+
+K RIDE: FIN: WBE
+
+\S
+
+--- Page 3 (OCR fallback) ---
+125
+
+)| Facility to draw recruitment schedule in accordance with the requirement plan
+
+/ 24 / | Facility to maintain check list for verification and acknowledgement of various aspects related to joining viz., medical
+
+reports, testimonials, caste certificates, other relevant certificates, etc.
+
+we electronic modes - facility for providing standard templates and for uploading new templates
+g
+26 )
+
+(27) Ability to obtain workflow-based clearance on vigilance/disciplinary cases from various authorities Under
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Facility to segregate recruitment data from live data. Applicant data to form part of live data only on final selection
+
+and reporting.
+
+————{
+
+Support vacancy and / or post based roster system for recruitment and promotion and facility for such
+
+configuration |
+
+j Facility for managing recruitment for special categories requiring relaxation in norms e.g. SC/ST/OBC/ Physically
+
+challenged /Ex-service men /Sports persons etc.
+
+| Generation of system driven regret letters and/or offer / appointment letters through both manual as well as
+
+Facility to define the specifications of the vacancy in terms of qualifications, work experience, location
+
+considerations, skills/competencies required, additional certifications / professional qualifications, etc.
+
+Consideration / User defined Workflow, message trigger should be available.
+
+Ability to upload promotion list and print Promotion Letters of candidates found suitable for promotion. |
+
+aT ete . eae . ° e
+Ability to redefine new job positions / new designations based on promotions.
+
+Ability to support prospective/wait listed promotions/select list.
+
+Ability to do salary fitment on promotion.
+
+A MIS report on pending promotion cases.
+
+=
+32
+33 Ability to identify the reason of exit e.g., retirement/termination/voluntary retirement / death / resignation etc.
+
+Ability to process the voluntary retirement application as per the rules defined for the scheme.
+
+| Capability to generate retirement notice to concerned departments and retirernent proposal at least 3 months in
+advance in case of superannuation for sanction. For other type of retirement/exit as soon as the papers are
+
+submitted/ on-line request is received.
+
+Capability to initiate the process for making payment of the retirement benefits and sanction pension as per
+
+applicable rules.
+
+Ability to analyses data related to exits/retirements.
+
+| After Retirement benefits (Leave Encashment, etc.). / CH
+
+mes Maintain employee information including:
+ae
+
+i. Employee number
+
+aa
+
+[ ii. Title
+
+iii, Employee name (First, Middle, Last name)
+
+iv. Address (Present and permanent)
+
+v. Phone number, mobile number, e-mail 1D, extension number
+
+F
+
+vi. Gender
+
+vii. Mobile number of the employee
+
+| vill. Marital status
+
+No: K-RIDE/FIN/SAP/03/2022
+
+BL con 1, \A
+DE: FIN: ERP-SABIS-4 HANA
+X Page 111 of 235
+
+--- Page 4 (OCR fallback) ---
+} 34~ | Should-be able to maintain 41D; educational training history details-of theemployee and other: demographic details
+
+4 \ | 46° | Transfers management p- 02 |
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+ix. Details of children
+
+x. Academic Qualifications
+
+xi, Professional qualifications
+
+xii. Designation
+
+xiii. Date of birth
+
+xiv. Date of Joining
+
+xv. Previous experience capturing
+
+xvi. Names of Board
+
+xvii. Sector of industry were worked
+
+xviii. Tenure (from to)
+
+xix. Job oriented professional skilis
+
+x. Trainings or courses attended
+
+a LELELLL
+
+xd. Date of joining
+
+xxii. Employee Status (Confirmed, Probationer, Contractual, Extension, Reemployment, Temporary, Deputed-in,
+
+Deputed-Out, Suspended etc.)
+
+xxiii, PF number
+
+|
+i
+jt
+
+7 | xxiv, ESI number
+
+xo. PAN number, Aadhaar Card Number
+
+xxvi. If handicapped, percentage
+xvii. Caste details such as SC / ST / OBC / OPEN
+v»owiii, Caster Validity Details
+
+xxix. Blood group
+yoo. health insurance
+
+xxxi. Other Information like:
+
+SO Creation and processing Employee related activities and transactions'like, Employee roles-and responsibility /
+activity setup, Training / probationary / confirmation, Health Check-up, Vaccination schedule, Transfers, Pre=
+separation and-Separation pay — OL
+
+like-next Of kin, bank details, history etc. mr oe
+
+Promotional transfers./ Normal transfer / reskilling /-redeployment, suspension, annual-increment and termination
+
+Emptoyéé List (option-to-print by Category, Section /-department, Role-/-grade,Type etc. p- O71
+
+Ak | Permission levels (restricted views or edit) by Grievance step, User position or other criteria. hot}
+
+45 | Prornotions/Dermotions management p- p24
+
+| 47° | Job reclassification pr. OF!
+
+| 8 Separations management peat
+
+j ;
+
+| 49° | Probations and Confirmations management Jaap OF |
+
+ie - y cr A Le i
+4@) ew
+
+No: K-RIDE/FIN/SAP/03/20
+
+2 WN |
+ve 159
+; he
+
+--- Page 5 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+c
+
+50” |.Employee personal details i.e., Names; Sex, Birthdate, National Identity card Number/passport Marital-Status, \
+Religion, Department, Designation, PAN- Number, Personnel Number’ Contact Information, Residential Address, \
+Ethnic Origin; Nationality, Disability Information and Other Personal Information (Note: this should-be’a very —
+
+ORK _| Employment details —
+
+date of First-appointment, postin the organization, date-and grade of-_promotion;
+
+engagement details, family-details-as per_eligibility-etc,
+Employment history — Records-of previous employment,and-history of-pesitions held and-years-of-such positions,
+transfers, history-family.dependents added/deleted, history taking various-advances; history availing LTC facilities,
+
+history: of company provided-accommodation facilities etc.
+
+[ Qualifi ications — This.will-be detailed ranging from the lowest level of qualification to thehighest this to include
+
+academic and professional qualifications. Fhe detailed to be-captured-include-Level-of Study;Name of Institution
+
+and the Dates hogs
+
+Cie ‘| Provide statically trends-on staff ages for purposes of-retirement and-long-service awards-—-Notification from the
+
+YD — a om
+
+system “Lyear.before retirement. Des 6; 4)
+ays | Separation Details: This-will-include: - Termination Type-Emplownent Rope, Employment-End-Date, Dates, Exit
+(om
+Interview.Details yA wo- O2\
+€| ae Reports-for-Employee Listing per-Organization, Directorate,Station;Department, Section-Grades; Qualification.
+Levels;Gender-and-Disability Distribution: Da ar— O02 | =“
+(G SR Detailed Reports-for-Employee Details.—-Per. Employee . Ne — oF +
+
+CG ‘5 »” | Employee data-=personal info,quatifications,-contract status-(permanent/eontract,trainings, staff movements;job
+
+grade, benefits allocation” Dem — 67)
+cc 60] Ability to confirm/reject new employee after completion of probation period-or extend probation period __». 9 _ a}
+CP ex At a minimum, thé followihg employee master details must bé captured: Staff-number.(auto-generated) Nationality
+Sex.ID-number Passpert-number Maritakstatus- Date of birth-Employees-names Contacts Spouse ‘detaits:-name, ID
+number, occupation-and contacts Dependents: age, sex, relation (daughter, son) Nexfotékin details: name,ID~
+number, occupation .and-contacts Employee-photo-Employee qualifications, experience_and skills Previous employer
+Previous trainings-before joining, Employment date, Position-Gategory/grade - The-ability to-capture different.
+
+employee grades/ranks Department Employment:status (contract, permanent, probation; temporary) Expected~
+
+date-of-retirement/separation User-defined comments. peak -— 2 |
+Gh 62. The systern must.allow~an employee-to-view personal data-such as names, address, contacts, schools.attended,
+i qualifications, etc. Changes to-be allowed by the HR department only DeeRe po- nh
+Er ~ | Allow the HR department to maintain all assets issuable to staff and monitor their issue and return on staff
+separation~ pe Se 2 0 - 6a
+Ci Thesystem-should allow. additional sensitive information to be maintained about the staff, but | not accessible tojust
+i | any-user. This-may be-Medical,Insutance or any ouitap sensitive.information pose - Ot |
+
+CER Abillty_te-manage the confirmation of employee via the system which should include: i) Conf puaiion initiation
+
+Cc
+
+based_on_tracking ji) Confirmation assessment-iii)-Confirmation approval iv) Probation extension pay~ C2 {
+
+Page 1 13 of 235
+
+1B
+OS
+
+--- Page 6 (OCR fallback) ---
+t) oe Ability to manage-organizational asséts for-employees: i) Requisition by employee/Senior/HOD (Employes Self-
+
+| 29° | Ability to-calculate manpower-cost,linked-to-basic-and-allowances- D2)
+
+a 2 ~ Publish-vacant-positions into'the Web hosted-Portal-using-structured-application-forms.after-HR-has-approved.The
+
+2& | The-System should Shortlistthe.applicants automatically.using a-eriterion-provided-by HR — d2|
+XZ | TheSystem showld-update-the applicant’s Sélf-service-portal with-various-statuses regarding the.progress-of their |
+[Pe Capture Interview performances-of-the Applicants —92\
+FY | Automatically transfer-application details to-Employee Master File (subject to-Head-of HR’s approval) when-the
+|| applicant-is-employed 4 “OUN
+30 Comprehensive Reports for Vacanciesand-the-Qualifications — o\
+‘Ba Comprehensive Reports for Applications.at-various levels-e.g, Captured, Shortlisted,and4Interviewed. of.
+y» | 82° | Sheulthave-afacility to record-selection-result- for each candidate-by the committee: members who are-assigned-for
+~ |__| the selected vacancy against-the-selection procedure assigned for that-vacancy. — 02
+33° | Allow-for-the creation-and-maintenarice of a Resume databank of potential internal-and-external.candidates-Cwhich :
+includes those short- Listed /interviewed and general-applicants; together with key attributes of each candidate_
+from-which a user-can-generate-a short-list-of qualified candidates):——~~ — O71)
+) Ba | Request-for go-ahead to-Hire Candidate through an-Approval. Workflow for. management- —~ 07
+: 35 | SuppeceAenatic update of candidate-to-Master-HR-Database(After Approvaly ~ O21
+“| 86° | Automatect workflow for approval-of-any requisition-for hire (RFF) -made by user-department—» - O21 |
+BI ; Ability-to.generate a fequisition for bire from theuser department -~ H2i |
+= 6%}
+
+Olas Support-diffecent-recrbitment meth
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+s service) -i) Approval by owner ii) Allocation iv) Withdrawal (normal and-dtt ting Clearance process) v)-Loss input for
+FAF/ payroll Pa to = 021
+
+| The system should allow for the assignment of access rights to the different categories of staff.
+
+Ability to-access organization's rules-and regulations through Employee self-service, view-announcement-made by
+
+Management-time-te-time-etc, Pa
+
+Should -have-a-facility_to record. cacluldicanil beaveforlensinatiocanaarsp
+
+7X | Support the employee hiring process right from-Raising-the Manpower Request for either-replacement-or-new-job.. |
+position,.hiring-approval, Scheduling-and-screening of candidates; Interview processing, sending offertetter-to.the
+selected candidates and-onboarding-ef the candidatés O2}
+
+Published Vacant-Should-be-viewed-by Potential-applicants_inthe-Web-Portal — C21
+
+= Be Interested-Applicants Must-Register in-the-System to-get-a-username-and.a password-before they.can.apply.-The-
+
+Names, Sex,-birth-date,-National-identity-card-Number/passport-Number-(Where Applicable), Marital-Status,
+Religion;-Contact4nformation,Ethnic Origin,-Nationality.and-Disability information _-O1|
+
+De | The-Systern Should-bar-applieants-whe-do net-meet-the minirnum-qualifications-from completing the application
+
+Registerec’applicants. should _have-a-self--service model-to-review the status.of their_application(s) - =)
+
+K RIDE: FIN: ERPSAP/S-4 HANIA
+e Page 114 of 235
+4 CO my »\
+ot 16 \o\
+
+--- Page 7 (OCR fallback) ---
+ant )
+}
+
+f
+KK
+
+ar
+
+is
+
+fe
+
+28. -
+
+fe _92 | Ability te-manage the entire-cycle-of requisition from initiation-until closure-and-provide-status-and-alerts __ ora
+: | 93° ' | Job.Requisitions.- The system must support different methods to create job requisitions, including: Copy requisition
+
+from existing-requisition. Create requisition by browsing a system job-library. —O2(
+on Sees
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+| Manageexternal reeruitment vendors, maintain-their information,-transactions,-etc.... —o2| ke
+Ability to manage-different-type of interviews-(on-line; face-to-face; etc:) and resister interviewer-scoring and
+recommendations BECO? |
+Ability-to-send aeeeptance-or-rejection-of candidates’ notifications.(email) war ey)
+
+per-role-Agencies/vendors-carrbe-piven-access-to roles.and-can-submit applications.en a.candidate’s. behalf. —d? \
+
+|_vetificatiom processes (allow. for-upload-of- documents)» — O07
+
+Job--Candidates & Applications: The system must be capable of supporting-internal-and external online job™
+applications Via agenciés, internal,-referral-and-direct channels Employees who refer a candidate-should-be able to
+check.the-referral.status. The system must support employment branding: Systenrshould facilitate Candidate—
+searches-by: 6 Location’o Role o Salary o Skill-o Availability °o Qualifications o Free text-Candidates should-be-able to
+“email?-opportunities to friends. CandidatésShould-be able to-“register” their details-and.set-up vacancy.alerts
+based.on-roles. Candidates-‘must be-able-to-submit their-resumes.online and.edit.them thereafter,.Candidate should
+
+be able totrack their-applications-online-Candidates-can apply for-multiple-roles.but-can-only-submit-one application,
+
+Applicant Tracking-Recruiters.must-be-able to screen.applications and shortlist.candidates. Recruiters should be
+notified-when a.new-application is submitted-onlinerRecruiters-should-be-able to searchcandidate profiles-and.
+cesumes-Recruiters.should-be-able to-schedule imterviews-with-the-requisite calendar-entries: being posted:in.
+Quilook:Hiring managers/Recruiters-should-be able to recordInterview notes, phone-screen-and other-comments~
+Recruiters-and hicing-managers should-be-ableto-compare candidates-The-systenrshould-be-abletotrack
+recruitment-source.-che-system-should-flag-duplicatior-on profiles -fronmdifferent-sources-Hiring
+Managers/Recruiters-shoutd-be able to-reeemmend-candidates for othet-open-requisitions-Hiring—
+Managers/Recriiit@rs should-be-able"t® Feedback ON Applications Thesystémn.should-integrate with background
+
+%
+
+Offers --Offers-ear be recorded-against applicants-Offerletter templates.can be-held_in-multiple languages Salary
+levels_by-role, level and-location-may.be-selected-Gontract templates-can-be held irrrmnultiple languages. Successful
+
+candidates.can be changed.to.employees.with.all-relevant employee details. —O2|
+Must-record-the- reasons-for- -selection_or_non-selection.of.an applicant. — O2(
+
+| Facility to. allow.appointments to proceed-where roceed-where-validation-is oueeesshir} ent autorreatieally-route. the request to-the
+av Seer aia — O91
+
+Referee and address... Names of the Candidate etationetiemenn the-referee-and the canclidate - Section-for
+comment on the.qualification, campetencies, capabilities and-skills of the candidate » Section for Comment-on- the
+
+central’or remote sites ==
+4 i
+
+behavior-of the candidate. Length.of time-referes has known.the candidate... —- O21 _|
+) 100: Must.allow-authorized users touipdatesand ma intain-petential enndidate database — 2.1
+AY Must.be able to-generate standardtetters (with-optien for the-user.to.modify)-and-whichemay-be-printed.at-either
+
+wo
+
+No: K-RIDE/FIN/SAP/03/2022 -
+
+Page 115 of 235
+
+| Ye
+CO se
+
+--- Page 8 (OCR fallback) ---
+©
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+192”| Provide facility to automatically update applicant-as-staff-on-appointment-and-ereate-staff-records with the
+
+| minimenrfields shared-in-candidate's- application. v —O2 \
+© 103 Employee Self-Assessment
+ai , P— orl
+| r 104" Supervisor-Review.and-Assessment ; ay,
+|. | 105-1 Overall-Rerform: . isal-Normalizati 9
+2 = wera! ance Appra | ization p= CN? |
+y | 406 Performance Appraisal Finalization-and-Glosure p — aD} |
+| 207 | Cascade.the organizational strategies to-employees’-goals pP—a7}
+¢ |-2O8 | Develop employees’.dashboards _f —A7'
+
+<
+
+De
+
+—<t
+
+HH
+
+Enabling the-manager-to:set goals.and-determine-the-priorities-and-resources required 7 _ 7 |
+Periodic appraisals, progress control and adjustments 4 m7 t
+
+Evaluate-Empleyee Performance: Employee Appraisal Software-to-ensure-objective and -accurate-evaluation-of
+
+Linking to-the-training-module
+
+ay
+
+employees’ performance-and-help-find-the strengths.and.weaknesses-of-the-employees. } —O7 |
+a _? — 0 |
+
+144 | The-system-should-have-the-ability to support.a_balanced scorecard type appraisal system__ b —O pt
+NS The-system-should have-the-ability-to define ancd-amend-KPl's-associated with the objectives-defined p — 672!
+M6 | The-baianced-scored card system-and-KPl’s must-be amendable-for different-categories of employees. p — m !
+
+Appraisal Rating Summary-report
+
+The _system-must €nable-catculations forthe KPis against-predefined-rulesto arrive at the performance
+
+measurement P -O7 |
+
+supervisors/managers-appraisals—. po)
+f 4X Development-Planning Employees.should be able-to-maintain-personal.development plans independent-ofthe-
+
+personat-attributes, education;-experience, skills-ete. p)- O02
+3
+19 °
+
+-| The-system should-have-the-performance-appraisalprocess-online-and-this-should-support self-appraisal-and
+
+The-system-should have-the-ability-to-capture performance requirements. per position: qualification requirements,
+
+The performance management system should_interface.with the Fraining-and-Development-module-of the HRMS.
+enable identification of development-requirements-during the.appraisal-process-and converting-them.to.teaining
+requests-in the Training-and-Development module™ p - BD) |
+
+performance review process, Employees-should-be-able.to create their-own-development-plans;however;-these plans
+should-be-subject_to supervisory-approval..Manager should be able to add/recommend-development activities for
+employees. Deyelopment-plans-should-be set for-roles and individuats:-There-should be-clear linkage between _
+individual development activities.and_specifie competencies. Development goals.should_be classified as immediate,
+
+short, medium and long term. Proposed-development-activities-should be. searchable-by-role;level-and competency.
+Online/other learning activities should be-held-in-structured-catalogues (i.e, "Bevelopment Goals";-"Employee
+Coaching-Goals",-etc.). Where.an activity necessitates the-booking of time-(i.e., a-classroom-based.activity-as
+
+opposed-to an on-demand-eLearning activity) the system should integrate-with-Outleok to_place booking,
+
+teminders;-etc. Employees-should be able to-track-progress-on-development or performance improvement plans
+
+No: K-RIDE/FIN/SAP/03/2022
+
+K RIDE: FIN:\ERP
+
+ue 163
+
+age 116 of 235
+\63
+
+--- Page 9 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+22-1 Ratings car-bé Configured-as.numerical or -qualitative-Ratings to be.allowed-against-individual-geals-and-values
+
+Yay
+
+(competencies), as_well-as-Overall-Goals, Overall Values, and Overall Performance-Rating-Overall._performance.rating
+is input/selected by managers-can-provide-anarrativein-support of the-rating- ; en doy)
+
+q ™ —— . r .
+123 | Performance. Form-Management-Must be able to transfer forms-between managers (e.g,,in.event-of-change-in~
+| im) reporting-tines-or absent manager requires alternative manager to complete review),-and-to-bypass’steps-in-the
+
+ww
+
+process(e.g.-absent employee), Ability-for-HR-or senior-managers-to proxy.as-other-managers-in their-areas-of
+responsibility (and-for-systemtoindicate changes weremade by proxy and.who that.proxy.was) —P- op |
+
+1247] Calibration System to.support-manager-peer-group.calibrationof- team-member-ratings System -must-report.on. pre-
+
+calibration-status-(ie-indicates-if-all-forms-in-a-calibration-session.are.at_the. correct stage to.enable-the-ealibration
+meeting to take place) Rating changes in calibration-to-be -writtenback-to the individual performance forms,must.
+remain-editable.after calibration (overall-performance-rating to be locked;-but-sub-ratings-and cormments-must
+Fremain-editableso.that-they.can.be aligned with-calibrated-rating) Calibration-session completion.to-be track-able
+and_reportable Form-progress-able-to be-centrally locked so that-managers-cannot share-performance documents...
+
+untiteompanywide-catibration.is signed. off. P— o2\
+
+Det Reporting Reviews.can-be-reported-by status: Appraisal-progress-can-be tracked-and-reported. Appraisals.and.
+
+responses-can-be-viewed/ printed-by-all-participants-in-the appraisal-process. Summary-reperts-can-be-printed-by
+managers/HR-detailing rating distribution across teams/the organization. Must-be-able-to-report on-both..
+
+r
+
+Performance-Review-progress-and-Goal-status-Ce-g;, number-of goals;-goal-eategory requirements-met)
+
+12
+
+t—
+| 126- | Fhe-workflow to operate-online-performance-review-by, supervisors for-employees reporting.as_per-the-hierarchic
+) | positions Dp 21 |
+
+7 | Employee Master Data Model and Management Date Modelling
+
+oe
+
+©
+
+eee
+
+i) Ability to provide standard content (Data Models) for Employee Master Data Model
+
+ii) Ability to allow user-defined data models and ability to extend existing models.
+
+iii) Ability to support import of models available as XML Meta models
+
+——
+
+iv) Ability to support all types of data types and user defined data types
+
+“ jv) Ability to support multiple organizational hierarchies. !
+
+_ | wi) Ability to support hierarchical models to store and maintain relationships. |
+
+vii) Ability to support modelling at conceptual, logical and physical level.
+
+viii) Ability to support import and export of metadata in standard formats (XML, XSLT, WSDL & BPEL).
+
+=
+J
+
+ix) Ability to capture data in English and Kannada.
+
+Lae
+Wd
+
+ene
+
+A \ information, Training & development, Appraisal & succession planning. Visibility via the ESS Should be présent for
+
+(40 ERP System should allow :
+
+i) Retain employee performance history
+
+ii) Interface with training record, Support skills and competence data’ bank which can be updated from HR as
+
+staff attend various training programmed for competence pfofiling. Seamless integration of Employee competency
+
+iii) Ability to define individual objectives; goal setting
+
+|
+
+iv) Ability to define next appraisal due ~N
+
+yh
+
+No: K-RIDE/FIN/SAP/03/208 ; lA
+Page 7 of 235
+
+--- Page 10 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+' v)\ Ability to support different formats of appraisals for different grades e.g., Reward to Staff and performance
+
+appraisal for Officers
+
+—|
+
+vi) Ability to define the period for which appraisal is being carried out - To be linked with Transfers/Joining to
+the location and with the leave availed (Not being Casual leave)
+vii) Ability to draw a Performance Matrix/Job Matrix and map Key Responsibility Areas for each employee |
+
+(individual goal setting) position in KRIDE based on the Matrix. Allows allocation of job specification for every
+
+pain in the organization structure
+
+\ xi) ) Ability to maintain past Annual Appraisal Reports on scanned format or through templates with feature to
+
+cecarl quantitative score in separate field for making calculations etc.
+
+ee
+128) | System should allow maintaining employee information such as
+i. Salary definition with Basic, HRA, DA & other allowances, etc.
+as |
+ii, Leave Encashment
+iii. Contributory Provident Fund
+iv. Medical Reimbursement
+v. Loans and Advances
+vi. Gratuity, Final settlements :
+vil. Income Tax Calculation
+viii. Benefits
+—
+
+ix. The system shall be rule based and generic in nature to permit changes in salary and tax structure
+
+x. Arrears calculations due to Revised DA or pay-fixation.
+
+xi. Reporting
+
+(aii. ) Allow integration with Financial Accounting system.
+
+xiii. Audit trails for all system activities.
+
+xiv. Support alert features about scheduled dates.
+
+ww. There should be a single employee master and it should be integrated with all the codes.
+
+s|_ xvi. Approval limits for expense reimbursement should be configured based upon the hierarchy limits.
+
+xvii. There should be a field in the master to reflect the code/ cost center to which an employee is associated.
+xviii. Maintain online| leave records.
+
+xix, ECS file generation for salary & other payments to the bank account.
+
+129 | Systern should allow to manage employee payroll such as
+
+{2 The system should allow for the creation of user defined components of Pay like:
+—
+|
+
+ii) Recurring and Ad-hoc Allowances
+
+j 7
+/ iii) Recurring and Ad-hoc Deductions
+
+- User Defined Allowances & Deductions
+
+ii) The system should allow for the computation of the following elernents:
+7 Fixed Pay elements applicable to all employees Like Basic, CPF, Special Allowance, Conveyance Allowance etc.
+{- Variable Pay elements based on parameters like options exercised by the employee, place of duty etc. (CCA,
+
+HRA, Recoveries Like LIC, NIC)
+
+K RIDE: FIN: ERP :
+Page 118 of 235
+
+\o2
+
+--- Page 11 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+re
+
+of (- ] Formula based Pay elements like (DA as a % of Basic) and combination of the above. p yp Wa | tpl
+ili)
+- Years of Service
+- Location .
+
+- Employee Status like Active, Contract Basis, Deputation, Casual, Consultants, Probation, Apprentice etc.
+
+The system should allow the calculation of pay based on Compensation Rules like
+
+- Grade
+
+-  Fype of Leave availed
+
+| - Others (user Defined)
+
+iv) The system should have provision to maintain/ configure pay elements like LTA and Medical, Service Reward
+
+etc.
+
+| v) The system should allow pay types based on user defined cycles of pay. (Monthly)
+
+——
+
+vi) The system should allow the user to override the standard rate of pay for individual employees. 4
+[ vii) The system should allow the setup of multiple payrolls with different payroll administrators & combining
+
+payroll. Allow administrator to categorize positions into different groups (by grade, executive)
+
+viii) The system should allow restriction of administrative functions to a few selected payroll users.
+
+ix) The system should have a data upload facility to upload history payroll data as well as transactional data for
+
+running payroll.
+
+x) The system should allow the maintenance of slab wise details for statutory elements like Income Tax,
+
+Professional Tax as well as user defined elements
+
+-—
+
+L xi) The systern should allow for the calculation of the following kinds of pay elements
+
+rr
+
+-  Basic/ Leave Encashment/ Joining Bonus
+
+- Special Pay/ Allowance/ Personal Pay
+
+-  Dearness Allowance a
+
+- House Rent Allowance
+
+- Conveyance Allowance
+
+- All Loans
+
+~ Accounting of CPF, LTS, Pension, Gratuity, Leave encashment etc.
+
+- Transport Allowance
+
+- Others (User Defined)
+
+>
+|
+xiii) The system should allow for deductions that might be either Central Govt. rules, State Rules or KRIDE rules
+
+xii) The system should Perform advance payments: Fixed Value amounts (e.g,, festival/ natural calamity advance)
+
+or Formula-based Amounts (e.g., pay advance on transfer).
+
+like
+
+-  Government/Contributory Provident Fund
+
+- Festival Advance
+
+- Natural Calamity Advance
+
+- Cycle/ Scooter Advance
+
+“A HANA
+Page 119 of 235
+J ra sS
+oo
+
+--- Page 12 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Income Tax/ Surcharge
+
+House Rent Recovery
+
+- Employee Welfare fund
+--- Others (User Defined)
+
+(xiv) che system should Allow the following calculation of onetime payment of allowance and / or deduction:
+
+- Incentive, arrear, ex-gratia ate.
+|
+
+- By Amount: enter amount to be deducted or payable |
+
+- By Days: enter number of Days for system to compute the amount based on Basic Pay or gross Pay and/or any
+
+other component of Pay
+
+xv) The system should Calculate recurring payments and / or deductions using the same criteria as onetime
+
+payment / deduction.
+
+xvi) | Allow for input of start and end date for recurring payrnent / deduction.
+
+xvii) | The system should be able to process payroll on the following frequencies:
+
+% Monthly
+
+n demand (i.e., terminations, vacation advance, court order, ratification)
+
+_ For each employee, systern should use Employee Master data of HRMS such as:
+
+’ xviii)
+=F
+
+~ Name of employee
+- CPF Account No.
+
+- Name of Father / Husband
+
+- Date of birth
+
+- Basic Pay
+
+EELELLL
+
+- Designation
+
+- Date of Joining service
+
+- Bank details
+
+-  Norination details:
+
+* ps
+- Name & address of nominee
+
+- Relationship with subscriber
+
+- Age of Nominee
+
+- Share payable to each nominee
+
+| Other user-defined fields
+
+xix) The system should Automatically update Payroll database for changes in employee record without interfering
+
+ith payroll processing (e.g,, Promotions in the middle of rnonth)
+
+x0 ~~ The system should be able to make Back dated calculations.
+
+s
+xxi) The system should reflect payroll adjustments in correct pay period.
+—_t
+
+xodi) The system should have a full and Final settlement process in place.
+
+xxiii) The system should provide a final settlement report for each terminated employee. |
+
+xxiv) The system should have provision to suspend Payroll runs or control final settlement processing on a case-to-
+
+case basis.
+
+No: K-RIDE/FIN/SAP/03/2022-
+
+--- Page 13 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+foxy) The system should have the provision to run separate ex-gratia/ incentive runs.
+rs
+~ovi) The system should have a provision to process Arrear and backdated Payment calculations.
+xovii) Provision to recover advances in subsequent pay periods with a single transaction based on various
+
+conditions.
+
+ovili) The system should support multiple banks or savings institutions.
+
+result in subsistence allowance calculation in Payroll.
+
+xxi) Linkage with Disciplinary Action module for Punishments. Suspension in Disciplinary action module should
+
+xxx) The system should have linkage to leave, promotion, location, qualifications.
+
+Required.
+
+xx0K4]) The system should handle LTA and Medical exemptions as per the Income Tax Rules
+
+f oxi) The system should handle Gratuity Calculations
+
+xxi) The system should perform what if analysis. i.e, Show the pension value through self-service - Clarification
+
+Soody) The system should handle Provident fund rules like
+
+- Calculate and deduct contributions according to the respective Statutory Acts/ policy etc.
+
+)
+
+Maintain individual CPF accounts and generate individual account slip for every financial year
+
+| Payroll Manager (Review user) before sending it to Cashier for payment.
+
+. Seow); There will be level of payroll processing. First it will be processed by playbill clerk & then it will be reviewed by
+
+~\\system allows checking of data prior to posting,
+
+roccvi There should be a report generated before posting of salaries at month end. This would ensure that the
+
+\ 130 System should allow to capture the below information
+D4
+
+i) The system should allow the capture of the following kinds of information for an employee:
+
+en —
+
+- PAN No
+
+- Ex Serviceman Information
+
+- Residential Status
+
+- Group Insurance Number
+
+- Disability Information
+
+rs
+Dependent info., PT exemption info. etc.
+
+| ii) Thesystem should capture different Employee Categories
+
+iii) The system should capture the following Organization information:
+
+- Tax Organization
+
+- PF Organization
+
+- Professional Tax Organization
+
+- ES! Organization
+
+-}——
+
+-  €stablishment
+4
+
+iv) The system should capture Previous Employment Information like
+
+- Designation
+
+- Annual Salary
+
+PF Number
+
+Mé &
+
+Page 121 of 235
+
+o>
+
+--- Page 14 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022
+
+PF Establishment code
+
+No of LTC availed in the previous biock
+
+- No of LTC availed in the current block
+
+K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Leave Encashment amount
+
+Gratuity Amount
+
+VRS Amount
+
+Gross Earnings for the current tax year
+
+PF deduction for the current tax year
+
+Professional tax paid in the current tax year
+
+TDS deducted for the current tax year
+
+The system should Capture Nomination Information like
+
+- Nominee Details
+
+- Percentage
+
+Relationship
+
+- Guardian Information for minors
+
+vi) The system should capture Information like
+
+- Legal Name
+
+- Establishment Details
+
+- TAN Number
+
+-  Circle/ Ward/ Range
+
+Employer Classification
+
+Income Tax Challan Details
+
+PF Information
+
+PF Chailan Details
+
+ESI Details
+
+- ES] Challan Details
+
+Profession Tax Information
+- Factory Information
+
+ar
+
+- Notice Period Pay
+
+vil) The system should Capture termination settlement details like
+
+Leave Encashment Information
+
+[ é
+
+- Retrenchment Compensation
+
+- Voluntary Retirement
+
+PF Settlement Details
+
+- Loan Recovery
+
+Gratuity details
+
+- LIEN payments
+
+Page 122 of 235
+
+uc. 169 | \e%
+
+--- Page 15 (OCR fallback) ---
+__| the effort in entering the details.
+1341 | System should support for Allowances, Reimbursements, etc.
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+ix) Option of a form to enable a new employee to enter his profile details into the ERP package. This shall reduce
+
+| IDUTSE
+- Support encashment of Leave, LTC and on retirement with consequent tax adjustments
+
+a.
+b.  Employee--wise recovery position, recovery list and outstanding balances list - month wise or as user defined
+
+c. Support calculation and payment of arrear/bonus with consequent tax adjustment
+
+d. Payment of medical reimbursement, allowances, recovery and taxation (if any)
+= |
+
+e. Support Recovery of club/ union contributions
+
+f. Housing loan/ other loan recovery of PFC and outside agencies and updating of it rebate/deductions and
+
+generation of reports
+
+g. Support payment of educational allowance, transfer allowances and any other user defined allowances with
+
+automatic updating of deductions, if any
+
+h. Support recovery of all other types of loans with reports like recoveries made, overdue list etc. |
+
+——
+
+( 132 |\System should allow to manage the taxation details such as
+
+Ja. Ability to Define tax rules to determine employees tax liability as per changes by the Central Govt./ local
+
+statutory legislation for actual tax liability of employee.
+
+ee |
+
+b. Facility to provide investment declaration form in electronic format. The employee will be required to fill and
+
+submit the form electronically to automatically updating of salary record and tax calculation by the system.
+Ic) The system should ensure support for major statutory reports / certificates of taxes like Form 16 and Form 24
+
+J
+in the user defined format (16AA, 12BA AND 27A).
+
+d. Also, should support generation of employee's individual tax returns and generation of ETDS data.
+
+e. The system should Record employees’ perquisites and other information relevant in computing their tax
+
+liability as tax components.
+
+f. The system should complete calculation and deduction of tax automatically / user defined
+
+g. The system should Project the tax liability of each employee for the period within a tax calendar based on the
+
+employee declaration of savings etc. and providing tax planners to the employee.
+
+h. Provision to manually adjust taxable earnings (in case of income from other sources, investments etc.)
+
+i. The system should Support separate tax tables for bonus pay calculations (Flat tax)
+
+j. The systern should handle Exemptions and Rebates as per the Incorne Tax cules
+
+m™ [ k. Professional tax deductions with exemptions, arrears and generation of related reports & challan
+
+133\| System sHould allow to maintain the deduction such as
+
+i) Provision to establish deduction limits for each deduction based on various parameters like:
+
+j
+se
+- Employee;
+|
+
+- Job Classification;
+
+- Organization;
+
+Benefit plan;
+
+- Salary
+
+ii) Provision to make deducti effective:
+
+ad
+
+--- Page 16 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+- In the current period; ,
+
+- In any pay period or periods selected; |
+- In any user-defined frequency selected;
+
+ee
+
+—
+
+- Between user-defined start and stop dates;
+
+7 Until a user defined limit is reached
+
+= 1
+- On the Employee Master file;
+
+L - On employee level
+
+ii) Start and ston dates for deductions shauld be maintained:
+
+en ae
+
+iv) Provision to reverse deduction to be included in next check if incorrectly withheld / Option with user
+
+—
+v) Ability to apply or stop various deductions based on employee status changes (e.g., Leave without Pay) |
+
+134 ' System should allow the Management of Allowances such as |
+i) The systern should have provision to sanction ex-gratia online to any / all employees month.
+
+ii) The change in perks / pay component should be maintained online. Ex. DA, HRA & Fringe Benefit allowance etc.
+
+iii) Benefit such as special allowances for acquiring higher education.
+
+~~ | iv) Special allowances for additional assignment, special assignment, facilities etc.
+
+(33s \ System should allow pay slip management such as
+4) The system should Provide for online ad-hoc calculation of employees pay slip amount.
+
+ig The system should Perform on-line calculation of pay and benefits for terminated employee based upon
+
+termination date.
+
+ili) The system should have the ability to evaluate different scenarios for change in pay-roll structures.
+
+iv) System should provide an impact analysis tool for analysis of impact of revision of any / all components like
+
+pay, allowances, deductions etc.
+
+v) Provision to run Payroll multiple times before finalization to ensure accurate pay computation
+
+vi) The system should post the amount of salary paid for each element of pay for an employee, based on the
+
+relevant GL account code and employee's profit & cost-center. Financial postings include:
+
+a. Description of pay code
+b. Amount
+
+| ¢ GL Account
+d. Cost Centre
+
+vii) The system should Post salary payment advice including multiple payment methods such as bank, cash and
+
+cheque to General Ledger
+
+|
+viii) Provision to issue third party payments.
+L x) Pay slip should be generated with following detail:- > \
+| __|
+
+. ’
+a. Taxable and non - taxable components in separate columns 9
+| alee
+
+b. Tax till date, Calculated, Recovered, Projected. o> -
+
+{—— >
+c. Loan balances and no. of instalments deducted / left
+
+d. Provident fund opening balance, interest till date, closing balance etc.
+
+x) CPF & Final Settlemen Jaa Se 5 nt
+
+eZ
+
+No: K-RIDE/FIN/SAP/03/2022
+i age 124 of 235
+
+\>\
+
+--- Page 17 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+= xi) System should support pooling the monthly contribution of PF, CPF in to the CPF portal.
+
+of PF loans.
+
+xii) System should Support PF settlement process including generation of settlement sheets and relevant
+
+vouchers for accounting.
+
+xiii) | System should support calculation of periodic interest and crediting the amount to the accounts.
+
+xiv) | Systern should perform PF application processing, loan sanctioning, loan disbursement, modification of loan
+
+instalments, loan short closure, recovery through payroll, final settlement during closing/transfer for different tyne
+
+xv) System should maintain nominee details and payment to nominee in case of death of an employee.
+
+xvi) PF Returns like 7ps, 8ps and other statutory forms.
+
++
+
+Bz
+
+xvii) Filing monthly ECR to RPFC office.
+
+OX 136) System should allow gratuity calculation such as ~~
+
+System should perform gratuity calculation, provision & accounting employee wise as per user defined rules.
+
+i)
+
+|_li) System should maintain nominee details and payment to nominee in case of death of an employee.
+
+HCM Related reporting requirement such as
+
+i) The system should have the mandatory forms and reports like
+
+IT declaration form:
+
+- Earnings/other income outside salary
+
+| 7) Payroll Register
+a
+
+7 Pay slip (including leave/other payment details, IT deducted)
+
+- Perks calculation
+
+- Leave encashment
+
+- Tax calculation (at any point of time)
+- Combined Master Card (Annual/ Abstract)
+
+- Form 16A
+
+t
+
+{it "The system should have an online Pay slip
+
+- Form 24Q
+- Form 12BA
+
+ae a
+
+Liliy The system should have provision for generating adhoc payroll reports
+
+[ iv) The system should have provision for generating user defined reports
+
+v) The system should provide the following current and year-to-date totals on earnings statements:
+
+- income tax;
+— 7
+
+- Professional tax; ‘
+
+- Any standard or user-defined deduction; :
+pe
+
+Any standard or user-defined pay type.
+
+vi) The system should display vacation status information on earnings statement
+
+| vii) The system should display absence status information on earnings statement
+y' play
+
+viii) TDS Challan at user-defined frequency (quarterly, yearly, etc.).
+
+No: K-RIDE/FIN/SAP/03/20
+
+4 HANA
+Page 125 of 235
+Imo
+
+--- Page 18 (OCR fallback) ---
+tr
+i)
+L/
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN; ERP-SAP/S-4 HANA
+
+ix) The system should be able to generate the reports for each employee to show individual employee records
+
+with regards to leave register/ expenses/ PF details etc. including:
+
+\2
+a
+
+dol
+
+| System-should provide-facility to hanelle-different-type of leaves: For-example, annual,sick,study-(with-pay;-half-pay
+and.without-pay etc.), Maternity;-etc. P= oD
+
+- 1
+System-to-maintain/enter date of resumption from leave to trigger future payments tothe employee. __ b—- OP/
+System to accrue leave-as of date 5 ae PL
+System to provide-all employees withinformation-on available leave-as-of any-datein.past.or-future
+
+System.to_provide for Number-of-days-of-ateave-to-be-rule-based: . OL
+System _to allow for-HR-users-to-confirm-above or similar calculations-or-adjustments-or-to-adjust in certainrcasesp. 9)
+
+System-to-provide- Workflow facility for leave application (Leave-application to-flow-as-per-organizatiorchart-and
+
+systermis expected to.checkleave-availability-on-line). ‘ _— hi)
+
+Ds | System to provide -facility-to-adjust-leave-or-giveleave credit to-an-employee..For-example, if person-on-out.of
+
+station-trip-and works-on-Sunday,-he gets leave.credit.with.reason, D 02)
+
+iS
+
+a
+
+146 | System should be-capable-of facilitating employéé/ HR.team/ Operation in-charge/HoD to hand-over-charges-of an
+
+employee-during-his teavé period-to-different1D-and-grant-of allowance -where-taking.charges-goes. beyond 14 days,- 4
+System-to-handle an-automated leave allowance or-deduction’process based upon the type of leave-transaction, for
+
+@g--T-ransportation Allowanee-deduction-during-Annual --eave— ? — O21 \
+
+250
+
+| £48
+B49 | System-should not-deduct-teave for holidays occurred during leave period of an-employee. p — il
+
+|
+System to. keep track.of holidays, -withthe-facility-to-define weekly.and_other holidays. P 221 4
+
+System _to calculatevalueof-balaneeeave-at-any-time.forany-date._ p—o2l
+
+ABE ‘| Suet -to-report_on leave-record-by-staff/unit/division/region etc. for-requested-period. P- O21
+
+152 | System-to-generate e-mails to thé line anager and employee-15-days in advance.about-schediiledteaves
+
+~ “ ;
+
+| System-to-handle direct-transfers of-Leavesettlementsetcy into’bank accounts, with-appropriate process through=
+
+Finance-dept-—— P- oO7\
+154 | System should enable incorne tax calculation such as
+i) The system should provide the functionality for: |
+- Online “savings” detail entry screen ; a
+~ Tn TDS deposit details and linkage against TDS deduction. ar |
+- CTS credit thrift society
+—s |
+
+-  Arrear Calculation medule. |
+
+E Master card (combined)
+
+- Monthly suramery
+
+__|
+- Payroll
+- Deduction schedule
+cee
+iii) Establishments
+et
+iv) Medical Reimbursement
+|
+v) Entertainment Reimbursement
+L
+vi) Telephone Reimbursemen
+
+No: K-RIDE/FIN/SAP/03/2022
+
+dge 126 of 235
+A
+
+Vx?
+
+--- Page 19 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+pe TA/ DA
+
+viii) Lease Payments
+
+ix) Refreshmént Reimbursement
+
+i a A Oe Se
+
+x) Advance to be dealt
+; xi) Establishment: - Uniform, lease maintenance, car/ scooter maintenance, etc.
+yi) Others like (Residential office maintenance, Briefcase, Raincoat etc.)
+
+|
+
+xiii) Should provide for monitoring the limits of reimbursable element of salary
+
+xiv) Should be able to generate CTC report for various level of employees, should also facilitate generation of
+
+_| Projected employee costs based on certain estimated hike.
+
+xv) Should be able to integrate with HR module to monitor attendance and leave records and use the data in
+
+payroll processing.
+
+| xvi) Should facilitate employee cost allocation based on pre-defined parameters.
+
+xvii) Should facilitate auto generation of e-return required u/s 205 of the | T Act.
+
+xviii) Should have the facility to adjust excess/ short deduction of TDS,
+
+xix) Annual & Periodical Service Verification etc,
+
+155 | i) System should provide every course with a unique code, specific topics and objectives.
+
+ii) Ability to use planning tools to determine course demand for a period based on pre-bookings and/or actual
+
+attendance from the previous year.
+
+156 | To define multiple companies, legal entities, org structure, department, cost center, profit center, Job, Grade,
+
+Positions etc. Por py ak
+
+157 | The system MUST be abie to build an organization structure, which caters to various organization types such as
+
+L_ departments, sections, sub-sections. These should then be in turn be converted into cost centers
+
+2. Project Management
+
+a
+S. Functional Requirement Specifications
+
+No
+al project initiation approval process be created, planned, managed and tracked in the system;
+
+2 different types of project lifecycle be defined and managed in the system with specific project plans including
+
+3
+
+detailed processes, timelines etc.
+information regarding the constitution of project management organization (PMO) for the project be made
+
+available in the system to all concerned departments /functions
+4
+
+4 individuals/team(s) be formed and allocated to the project activities in the system by various departments; be able
+to layout a project timeline and allocate manpower and resources as a result, predict critical inter-dependencies of
+
+labour and equipment, create reminders for sub-contractors and other staff, and adjust this schedule as a project
+
+progresses to account for external factors etc.
+
+No: K-RIDE/FIN/SAP/03/20 FIN: ERP-SA P/g) 4HANA
+} <wWy Page 127 of 235
+
+--- Page 20 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+5 Can a high-level project charter be defined, managed, and made available in the system which broadly covers
+information such as, project background and introduction, scope of work, major activities/components and their
+
+description, timelines, be capable to show impact of project cost due to over/under booking
+
+Can differently project templates be stored in the system ?
+
+Can various project activities be grouped at multiple levels in the system? _|
+
+activity dependencies and critical path be identified and managed in the system using tools such as Gantt charts or
+
+[pert charts etc. and quickly identify task interdependencies and project constraints. |
+
+9 Can the system use the skill set and other HR related details to facilitate allocation of manpower to project team?
+
+10 Can project team prepare cost estimate
+
+41 | Can project related and reference data be made available to the project team and the other stake holders across
+
+locations
+
+12 | Can project related details consisting resource utilization, expenses, progress, deviation, incidents etc. be made by
+
+project team
+13 | Based on the above information, can the project activities, resources, cost and progress be monitored and
+
+controlled centrally?
+
+Equipment Planning: Can standardized equipment list such as, Capital construction equipment, Light construction
+equipment, Transport vehicles etc. be made available in the system? Be able to capture assembling of new asset /
+
+capital repairs for existing equipment etc
+= 4
+
+Measurement & Payment:
+ee ym |
+
+14 | Can measurement book be created and maintained in the system in a user defined manner for capturing execution
+
+details of the project?
+
+15 | * Can measurements entered in the system be validated by authorized K-RIDE personnel as per Delegation of |
+power (DOP) and accepted by authorized Consultants? personnel?
+
+46 | Can payment invoice be created as per approved DOP in the system with reference to measurement books?
+
+17 | Canall material requisitions by Consultant be entered and tracked in the system and contractual terms and
+conditions compared with norms available in the system and alerts generated in case of deviations?
+
+18 T can the recoveries be estimated based on materials issued and linked to payment invoice? |
+
+49 | Can claims made by Consultants be managed and tracked in the system? _
+
+bo
+
+20 | Can payments made to the Consultant during the specified period be compared across various periods and linked
+
+to progress of work?
+
+21 | Can deviations alerts be generated from the system?
+
+22 | Can the schedule and customer deviations be updated and approved as per DOP?
+
+23 | Can penaities be imposed on Consultants due to delays or slippages in the contractual milestone as per the
+
+contract agreement?
+
+24 | Can alerts be generated on delay in payment of invoice
+
+25 | Can change orders be creatad-andttracked in the system in case there is change in the scope of work/ design?
+
+aX? GS
+No: K-RIDE/FIN/SAP/03/2022 Su ye K RIDE: FIN: ERRAS2
+
+—_
+
+we 195
+
+--- Page 21 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Can insurance and bank guarantees be tracked in the system against a contract?
+
+| 27
+
+29
+
+a
+
+28 | Can data regarding package-wise daily progress report be entered and made available in the system?
+
+Can amendments in quantity to be executed be made in the contract?
+
+Progress Monitoring & Reporting:
+
+Can weekly, monthly, quarterly, year to date expenses incurred be entered and compared with the planned costs?
+
+t
+
+unforeseeable delays (weather, job site challenges, etc.).
+
+Can a management dash board highlighting the critical activities and issues of the project be created, maintained
+and accessed in the system and alerts be generated in case of delays/deviations? be capable of workload
+automation to schedule tasks in the right order, allocating equipment or skilled workers over multiple projects,
+
+balance workload across multiple projects with the ability to quickly re-balance this workload in response to
+
+Can variations from schedules/ networks be identified at activity level and alerts at defined terms are generated?
+
+31
+|
+32 Can time, material, resource utilization and cost Information be made available in order to check the possibility of
+overrun, if any and special report generated in such cases?
+33 Can information pertaining to periodic progress, material and resources usage, planned and actual expenses as |
+entered by Project be made available for generation of exception/standard reports
+*Managing Customer Contracts: The functionalities of the ERP system will provide the users at K-RIDE the
+various tools to quote and Win Successful Projects. The system should assist projects in this stage by
+providing:
+34 | *Record the scope of work, as released in the Bid by the client.
+35 | *The ability to perform Estimation against various Cost Elements. |
+36 | Ability to perform Cost Estimation, against each activity of the Project Work Breakdown Structure
+37. | *Ability to retrieve the Estimated costs on to the Sales Contract
+38 | *Ability to submit quotation to the client.
+[ 39 | *Ability to repeatedly revise the scope of work, based on every round of Techno-commercial negotiation
+40 | *Ability to Submit revised quotations Z
+| * Ability to set Contract Baselines
+42 | *Ability to Award and Activate the Contract
+43 | Ability to record Interim Retention amount in percentage on the Sales Contract
+44 | Ability to record Final Retention amount in percentage on the Sales Contract
+45 | Ability to record various dates such as Planned Start Date, Planned Finish Date, Award Date, Actual Start, Date etc
+46 | Ability to record the various Taxes, Duties, Freight charges, as applicable
+47 Ability to Start the actual work on the contract
+43 Ability to — various Calculation methods such as Fixed, Per Unit, Rate Only
+
+--- Page 22 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+50 | Ability to perform Calculations on the basis of Cost Value or on the basis of Sales Value
+
+51 | *Ability to register the date when an Enquiry was received from the customer.
+52 | *Ability to create various Applications for Payment from the same Sales Contract.
+
+53 | *Ability to record the amount of work performed, in terms of quantity and raise the invoice for the corresponding
+
+amounts.
+
+54 | *Ability to Submit the Application for Payment to the client
+
+55 | Ability to record the work values, as certified by the client.
+
+56 | Ability to raise Invoice for the Certified amounts, considering the retentions.
+
+Ability to raise invoice for Final Retentions
+
+Ability to tightly integrate Sales Contract Management, Project and Sub contract Management
+
+LL Eid
+
+Ability to Complete the Sales Contract, once the complete scope defined in it has been completed.
+
+Ability to Close the Sales Contract, once all the payments have been received.
+
+|
+
+Project Planning ; At the planning stage the system would assist the K-RIDE Project team in the following manner:
+
+61 | *Quickly initiate and generate a project plan from the projects performed earlier. Material, manpower and other
+
+costs requirements would be automatically connected to the activities.
+
+62 | Identification and availability of Manpower requirement both internal and external
+
+| 63 Allow for Project Structure (WBS) with Multiple levels of Sub Projects |
+
+64 | Allow for Project Structure with Multiple Activities underneath each subproject.
+
+65 | Ability to define Predecessor and Successor activities. _|
+
+66 * Ability to connect requirement activities to the project structure such that it helps to: Identify project-specific
+
+items and Define demand planning for project-specific items separately by project
+=n
+
+67 | System would track Estimated, Planned, Committed and Actual costs. Have functionality to estimate total project
+
+expenses, track actual costs, create purchase indents/orders for both materials and services.
+
+68 | Committed values would be captured directly from the business objects (like purchase orders).
+
+Project Procurement: The system would permit Project specific procurements such that it captures:
+
+69 | Purchase requisitions connected to Activity and progress available on the Activity
+
+aan -
+
+70 | May buy both articles on stock or not on stock
+
+71 | System should be able to take advantage of the complete material and capacity planning; Tracking features are
+
+required to monitor and track that project are completed on time and within budget. This feature to have options
+
+of reviewing milestones and task deadlines using visual dashboards |
+
+72. | Material Procurement List from Project itself
+
+73 | Actual values should be created automatically from the project specific accounting entries generated; be capable to
+
+post relevant accounting entries for system transactions automatically
+
+Risk Handling Capability : Integration with 3rd Party Tools
+
+No: K-RIDE/FIN/SAP/03/2022
+
+Wei LT7
+
+--- Page 23 (OCR fallback) ---
+74
+
+76
+
+Proactive Project Management: The various functionalities that the ERP system should have been listed below:
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+*The project module will interface seamlessly two ways with Microsoft Project and/or Primavera. This would help
+to: Take advantage of the project planning tools scheduling functionality to do a critical-path analysis. information
+that will be shared includes: WBS with activity dates, Dependencies between activities and constraints inforrnation,
+Resources and resource allocations, Progress information, Exporting and importing can be repeated as needed,
+
+making it easier to re-plan and handle changes while the project is under execution.
+
+Project Execution: At the execution stage, ERP will provide with extremely simple and user-friendly ways to report
+time, cost, material and task progress. The various benefits which are likely to be provided by ERP at this stage
+would be: Control All Projects Related Activities from: a Single Functional Area, Detailed Task Performance
+Controls, Personalized Web Portal Reporting and Activity, Assignments, On-line Collaboration with Suppliers and
+
+sub-Consultants
+
+it should be possible to have both Project and Non-Project specific material planning and issue.
+
+77
+
+Cost and Progress of activity, sub project and project will be automatically updated.
+
+(8
+
+evaluated while the project is being executed enabling rapid corrective actions.
+79 | Analysing project performance by comparing performance indicators with planned/revised values and committed
+
+Perform project performance analysis like Earned Value, CP! (Cost Performance Index), which are automatically
+
+or actual values.
+
+80 | Staff and Management will receive role-based values of performance indicators. Operational staff receives
+operational values and management receive values at higher surnmarized level.
+81 | *The ERP should work with concept of exception-based project monitoring, The system should be able to identify
+
+| the form of email, SMS message etc. using event driven technology.
+
+the delays and exceptions such as activity delay, procurement delay, budget exceeded etc. and push to the user in
+
+Project Reporting: The various options available for project reporting will be —
+
+82 | Extremely simplified time and cost reporting, which directly updates the progress and costs of the activity.
+83 | Support for various methods of time reporting to cater also for the field staff at the sites. through client
+84 | *Support for various methods of time reporting to cater also for the field staff at the sites. through Web
+
+rut
+
+Support for various methods of time reporting to cater also for the field staff at the sites by uploading from a pre-
+
+| defined format in software like excel etc.
+
+Project Analysis
+86 | Users at all levels can utilize ERP Tools to analyses Project Cost and Performance broadly classified as: Transaction
+| Flows from Procurement into Project, Cost Analysis and Performance Tools, Revenue Analysis and Metrics
+87 | Project Activity Costs (committed and actual) and Progress should get updated automatically from Purchase |
+
+Orders
+
+No: K-RIDE/FIN/SAP/03/2022
+
+K RIDE: FINS
+
+-- 178
+
+“2
+
+--- Page 24 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Project Activity Costs (committed and actual) and Progress should get updated automatically from Time Reporting
+
+Project Activity Costs (committed and actual) and Progress should get updated automatically from AP Invoices
+
+90 | Project Activity Costs (committed and actual) and Progress should get updated automatically from Engineering
+activity and document development. Be
+
+91 | The users would be able to perform Project Progress Performance. The various options available should include
+"History"
+
+92 | The users would be able to perform Project Progress Performance. The various options available should include
+"Project Cost Performance"
+
+93 | The users would be able to perform Project Progress Performance. The various options available should include
+
+i. "Resource Utilization"
+
+94 | The users would be able to perform Project Progress Performance. The various options available should include
+“Project Exceptions"
+
+95 | The users would be able to perform Project Progress Performance, The various options available should include
+Personalized Projects Portal for Key Project Metrics : Project Status
+Project History Logging
+
+96 | Ability to log relevant project data
+
+97 | Ability to schedule History Logging (weekly, daily etc.)
+
+98 | Ability to manually log History
+
+99 | Availability of Graphical displays for easy follow up
+
+100 | Drilldown from graph to history details
+
+| Integration to Finance: The financial system and the project module should be tightly integrated to allow:
+
+Automatic synchronization of Project 1D and basic data in finance
+
+General Ledger information should be available in project forms
+
+Financial transactions should be marked with activity id
+
+101
+102
+a)
+103
+— {- :
+104 | Actual figures should always be fetched from GL
+105 | Drilidown from activities to financial transactions
+
+106 | Zoom from financial transactions to activities
+
+i
+
+Exception Based Project Management: The system should have the capability to perform "Exception Based
+
+Project Management”. In this regard it should be possible to:
+
+108 | Ability to create "Project portals? where one can set up a link to "Project exceptions" that summarizes all
+deviations from the project pian.
+
+109 | The portal should give all information and provide a ‘one-click away' interface to delayed purchase order, activities
+and exceeded budgets.
+
+110 | The system should provide Performance Portals to monitor the project based on Cost and Schedule Performance
+Indicators.
+
+--- Page 25 (OCR fallback) ---
+fa
+ha
+ba
+
+442
+
+113
+
+115
+
+114 | Flexible pricing structure
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HAN
+
+Project invoicing: The system should be capable of creating project invoices with complete
+financial system. The functionalities expected in this category are as follows:
+
+The syste should Nave the fexibiity for both fixed and time aad materiat-based invoicing pian
+
+it should be possible to define invoiceable and non-invoiceable cost heads so that the transactions under the
+
+invoiceabie head can be directiy passed on to the customers
+
+The project invoices created should end up in the accounts receivable module of the application for close follow up
+
+The system should have close follow up on the project cost and revenue.
+
+Sub contract Management: The system should have the ability to outsource works and capture the progress
+
+on them:
+
+116 |
+
+147 | Ability to record the costs of Subcontracting on the Project
+
+The ability to capture the scope of various Sub contracts given to various sub-Consultants.
+
+shaii be sent by the Site Supervisor.
+
+118 | Ability to capture the various dates, such as Planned Start Date, Planned Finish Date, Awarded Date, Actual Start
+Date etc.
+
+119 | Ability to release the Subcontract on to various prospective Consultants/ Suppliers
+
+120 | Ability to record the Submitted Quotations from various Vendors and compare the same.
+
+421 | Ability to record the dates when various Consultants / suppliers have submitted their quotations.
+
+4122 | Abijiity to record the reason of Awarding the Subcontract to a particular Vendor
+
+123 | Ability to Call OFF works, progressively, as per the need. - |
+
+124 | Ability to hit Committed Costs as soon as the Called Off work is released
+
+125 | Ability to capture the Sub Consultants? claim for the work done. |
+
+126 | Ability to record, the actual work which has been done on site. This shall be captured on the basis of a report which
+
+127 | Ability to retain certain amount of the total Sub-contracted value as an Interim Retention
+128 | Ability to retain certain amount of the total Sub-contracted value as the Final Retention
+129 | Ability to certify the claims which have been made by the vendor for the work performed.
+L = ae
+130 | Ability to raise invoices only for the Certified work values, retaining the Initial/Final Retention amounts
+131 | Ability to make payments against the Invoices.
+132 | Ability to record various Taxes, such as Service tax etc, as applicable.
+
+ge 133 of 235
+
+}<
+© Sane
+
+K RIDE: FIN: BRF-SA
+
+<< 180
+
+~y
+Nema!
+
+--- Page 26 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 . K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Budgeting & Forecasting
+
+134 | Be capable to have approver and requester features for project budgets; Ability to control all material costs, which
+
+exceed the budget; have functionality and controls for project budget planning at overall project level as well as
+
+individual work-centre level
+
+oe
+
+135 | Ability to compare Budgeted costs w.r.t Labour with the Actual costs incurred, at the end of the project.
+
+J :
+
+136 | Ability to repeatedly revise the Budgeted costs, if need be.
+
+Ability to draw S-Curves and Straight Line based on the forecasted costs.
+
+138 | Ability to define Budgeted costs on the basis of Estimated costs, functionality of zero-based budget etc.
+
+139 bbe capable to total up the budget distributed at multiple work-structure level and prevent posting of expenses in
+
+excess to approved budget.
+140 i
+
+Soft copy attachments in transactions for reference
+
+3. Material Management
+
+Functional Requirement Specifications
+
+1 Ability to capture vendor name, address, contact, banks, payrnent term, business, place of origin and statutory
+details (Tax and Legal Entities details)
+
+2 Ability to add new vendor to the vendor master based on approval _
+
+3 Ability to identify vendors by a unique coding system 2
+
+Ability to filter all vendors based on multiple parameters such as product code / Region, etc.
+
+5 Ability to view vendor comparison reports (rates within peer groups, vendor history, past performance); allow for
+
+a companywide integrated list of Suppliers that can be shared across all departments and Site Offices.
+6 Ability to allow authorized users to create, modify, block/un-block transactions on vendor records.
+"| Ability to create standardized formats/form for vendor selection, evaluation of existing vendors, contract renewal;
+i Ability. se-parforiva ‘supplier evaluation analysis/rating-baséd on: Delivery .schédulés; - Pricing; - Quality levels; -
+
+L wt Service levels etc.
+: a : Provision or syste
+
+s va
+
+*
+
+following information: - SuppliérjD;- Supplier Name; - Supplier Country; - Supplier's Multiple atidresées, -
+
+| ‘Supplier contacts; - Staridard-terms;- Default payment / credit terms; - Multiple Supplier bank account details; -
+x _Email address; - Website; Ability to. maintain multiple Suppliers with respective delivery and. payment terms and
+lead-time for-an item; Ability to maintain the list.of preferred suppliers at the product category level; support user
+defined approved Suppliertists by category, of iterns; Ability to setup Suppliec item .relationship so that for a
+supplier, the system shoud Jist only those items that ape supplied by that Supplier, (>, ¢ WO ~e2\—o2 Pal
+
+9 System should require approvals for creation of vendor code and ensure completion of ndndatory fields when
+
+creating vendor cade in system (such as TAN etc)
+
+10 Ability to have both manual pumbering / autornatically in nurnbering for vendor codes with provision for
+
+(oa (Mi Ce
+maintaining different nunib =f
+
+No: K-RIDE/FIN/SAP/03/2022 \
+
+--- Page 27 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+11 Ability to not allow Purchase orders/Payments to un-registered vendors (not listed in Vendor Master or without
+vendor code); Purchase Order register having all the information from Pl, PO, GRN, Vendor Invoicing to Vendor
+
+Payment
+
+i el
+12 Ability to restrict user adding vendor whose details are already available in the vendor master (Automatic
+
+Duplication Check); Ability to restrict the access of PO based on the departmental/section identification
+
+13 Ability to send confirmation emails/notification/alerts to the designated users once the vendor record is created
+
+14 Ability to Allow blocking /unblocking of Vendor based on approval for a period |
+
+415 Ability to Approve any modifications of record of a blocked vendor by a separate designated authority
+
+16 Ability to Provide view access of blocked vendors to all designated users |
+
+17 Ability to prevent new enquiries being sent to blocked vendors during the blocked period
+
+18 Ability to automatically reactivate the blocked vendors after blocking period with an intimation/ Notification to all
+concerned
+
+19 Ability to capture supplier feedbacks pertaining to any earlier orders. For Example: Reason for delay deliveries,
+
+20 Ability to Send a confirmation email to the designated users after blocking/unblocking the vendor record; allow
+confirmation of the services rendered against the service order/work order.
+21 Facility to classify vendor on criteria like indigenous/foreign, PSU/Non-PSU, Defence PSU, Pvt. Sector, Small
+
+Scale Industry etc
+
+|
+22 Facility to store multiple Addresses per Vendor
+
+23 Facility to store Bill-to-Entity Information for each Vendor (including currency, bank, account number and mode
+of payment) and Calculate and record the equivalent value of purchase Orders issued in foreign currency
+
+24 Facility to define Payment Profile for each Vendor (including currency, bank, account number, Taxes as applicable |
+
+and mode of payment)
+
+25 Facility to store variety of information in Vendor Profile (including items /services supplied , Order Histories incl.
+
+order value, annual turnover, solvency and key terms); Ability to fetch information from the purchase order when
+
+you enter the goods receipt
+
+acility to configure Ve nal and transpe tation )_ & Ability to report purchase-history, by”
+following: - Su
+28 Facility to define Payment Profile for each Vendor (including currency, bank, account number, Taxes as applicable
+
+and mode of payment) |
+
+29 Facility to configure Main / Default Vendor for an Item or service
+
+|
+
+ppliers; - Purchase prices; Delivery lead times. Dmde Woy— 6 22
+
+30 Capability to carry-out Vendor Performance Analysis (on the basis of quality of item / services offered, quantities
+
+supplied, delivery / timely completion performance and cost /price)
+
+31 Facility to generate Vendor Performance Reports (on the basis of quality of item / services offered, quantities
+
+supplied, delivery / timely completion performance and cost /price)
+
+32 il Ability to de-activate / activate / blacklist vendors with effective dates and assigning status to individual vendors
+
+33 Ability to check whether a vendor is also a customer and if so ability to set-off transactions frorn AP and AR as
+
+AZOPNENT A.
+RP HANA
+
+/ Page 135 of 235
+
+Oo
+
+per requirements
+
+No: K-RIDE/FIN/SAP/03/
+
+--- Page 28 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 , K RIDE: FIN; ERP-SAP/S-4 HANA
+
+lity to configure and allow one-time vendor
+
+Ability to restrict access to vendor master to specific users and enable filtered views of the vendor list for various
+
+Ability to conduct vendor registration process and vendor deregistration process as per predefined business rule;
+
+Ability to define an ‘Urgent/Emergency approval business rule.
+
+saad
+
+Ability of the indents to follow a configurable workflow so that they can be sent to the purchase organization
+
+Ability to raise service indents which includes service items
+
+35
+processes as per business rules
+36
+37
+online
+38
+39
+
+| Ability to categorize Indent documents as Revenue Purchase Indent, Capital Purchase indent and Proprietary
+
+Indent
+
+40 For the Capital Purchase Indent, ability to capture against the indent, the reference to budget approval document,
+
+justification for purchase, environmental clearance (wherever applicable)
+
+41
+
+For Proprietary Indents, ability to capture details of Proprietary certificates
+
+42
+
+Ability to direct the indent to the relevant approving / concurring authority as per the indent type (Capital /
+
+Revenue) and Delegation of Power
+
+43 Ability for senior officers/approvers to evaluate the indent online and reject / suggest modification / approve
+
+indent with detailed comments / notes
+
+44 Ability to rework and resubmit the indent for approval after necessary modifications
+45 Ability for the concerned purchaser to scrutinize the indent online and enter remarks if required
+46 Ability of the purchaser to reject an Indent if required with appropriate comments -
+| SF y to generate a unique indent numbers Allow-allocating fields.as mandatory-and-dptional. based-on the PI
+Ranier, ac 1 —- 134
+48 Ability to access information on past purchase details, current inventory status, pending orders, etc against a
+
+particular item
+
+—
+
+49 Ability to attach docs (approved note sheets / drawings / special requests etc).
+50
+
+Ability to track indent status at every approval stage / Initiator should be able to monitor the status of his
+
+purchase indent online.
+
+Ability for online budget monitoring and display of budget status during indent stage and accordingly display
+
+51
+alerts / messages on exceeding the budget
+rs |
+52 Ability to merge/demerge indents
+53 Ability for the indent to be routed via various levels of approvals before it can be converted into a requisition or
+Bid
+54 Ability for the indent to be converted into a purchase order if there exists a contract or purchase schedule
+55 Option to include Delivery Schedules and Quality Specs with support for manual entry and special text within the
+Requisitions
+= = Saree
+56 Ability for the indent to be blocked if there is no sufficient budget against the cost centre
+57 The indenter only be warned if there is no sufficient budget against the cost centre
+58 Indents should follow a pre-con
+
+K RIDE: FIN:(ERPSS
+
+--- Page 29 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+| Facility to retain indent History
+
+|
+
+2
+63
+4
+
+6 Ability to generate requisitions based on specific consumption and bill of materials
+
+\ ; .
+resérving budget at thetime Of creating Purchase Indent (PI) or at its approval yy Wo-o2fL
+65
+66
+
+59
+60 Ability to generate requisitions for items replenished frequently like Consumables, based on re-order level
+61 Facility to check the availability of free or reserved stock available at different storage locations while creating
+
+requisitions. Reserved items in the inventory should not be visible as available stock .
+
+Ability to generate indents based on the project requirements, when the oroject is being planned
+
+64 ° Facility to link indents to projects, departments, functions inking Purchase Indent to Budget_and-Gption of
+
+Facility for conversion/Copying/ Referring of indents into purchase ordersy/Ability to-track-the-version of.a-revised
+
+purchase order automatically”
+
+wre a CAA = \
+POFAR VID "Oye &
+
+Facility for automatically directing planned Purchase Orders to Vendors as per user- defined criteria (Single
+
+Source Supplier)
+
+67 Support for manual entry of Purchase Order and Capability to Issue PO for items which are supplied free of cost
+68 Automatic sequential Purchase Order numbering scheme and System should be able to define Purchase order
+
+numbers: - User-defined - System assigned
+
+69 Ability to create various types of Purchase Orders including Standard PO, Contract, Sub- Contract Order,
+
+Purchase Request, Sub-orders as sub-set of Original order, Stock Transfer Order etc.
+
+Ability-to-create-Purchase-Orders-for-Miscellaneous-(Non-|nventoried)-items-/-job work; After-the PG -is-raised,.
+ability to allow increase in quantity-(variationorder) to be accommodated in the original.PO.with-due~
+
+76
+
+direct & Indirect taxes.
+
+Ability to enter / remove Tax details required for ensuring compliance with indian Tax laws considering both
+
+he “ authorization, ability-to-allow. revision-in-prices.after-the-item.is partiallysupplied-in-the.purchase.order(price.
+cevision-te-be dene-with-proper-authority)— P— o2I ; |
+71 Facility to provide an option to create a purchase order without item code (for miscellaneous purchases)
+72 The system should support All Indian Statutory taxes and duties in the purchase process
+73 Ability to support the taxes and duties be picked up automatically based on item master details
+74 ar ayment terms be defined on the purchase order and Support updating of defaulted payment terms at PO from -
+supplier mastef level Deae We 62
+
+Ability to setup default currency for invoice/payment/ multiple currency and System should support handling a
+
+foreign currency PO
+
+77 Ability to configure various kinds of payment terms and indicate default payment term (e.g., | mmediate, 30 days
+
+—
+
+| etc.)
+DE include Quality Specifications on Purchase Orders (to be picked from item master). Quality check
+authorizes.the GRN-and pest approval the stocks are visible in the available Stocks. System should reflect the
+_ Stems ip-aetality check as provisional stock. | [2aQe_ Wo = oO _
+pr ipport for multiple types of Orders (including single, blanket, maintenance, return and subcontract, Job Work;
+
+——
+
+Me terial PO, Capita { PO; Import >O; Service PO; etc. ) (Reference Order); Ability to-create more-than-one PO fora
+
+eding overgye
+
+Page 137 of 235
+
+--- Page 30 (OCR fallback) ---
+80
+
+83
+
+84
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Facility to configure default Order Type by Project / Work Center / Item / Service / Production Order; capability
+
+of determining service codes manually or automatically.
+
+Option to cover multiple Requisitions by single PO and vice-versa; allow one PO being issued as a result of
+
+multiple Pls.
+
+Option to mandate multiple deliveries per item in a PO and Capability to process POs with multiple ship-to
+
+jocations
+
+Facility for Purchasing Unit of Measurement with conversion factors
+
+Ability to manage multiple Lead Time Components (including preparation lead time and order-to-stock lead time)
+
+Option to create Blanket Orders with cost and quantity limits
+
+Options to control the release of Blanket Orders
+
+a
+
+87 PO / Blanket Orders can contain one or more items
+; 33" é C Irder Number and-Systemshould allow recording: Purchase orders having Same
+items _ same suite to-be delivered, at different locations at different prices. Page WO 023
+89 Facility to specify special Purchasing Conditions for an item / job work
+
+90 Option to add "Inspection Required' flag on selected items / jobs
+- Qu \| Systenrto havea-capabitity-to attach-a-PO-output autematically-after-all ‘approval for future-reference. Please
+
+= 7 | © | notes System to-have.a_separate-storing-capacity-for-attachments-and-should-be available/visible-to-the-business
+| user.at-the transactional-level. 9 A?
+6 } .) { System-should.warn-creating-a Pos.to. “ieiwadwaodinns In-case-a-valid PO -for-the-items-exists:in- system. On
+wee mutuatagreement with vendor;customer-will-amend-PO-to-add.the required.quantity at the same valid-price. tke :
+
+Online Access to Part-Purchase History; The purchase order history be automatically updated as a result of the
+
+deliveries
+
+Facility to track used / unused material by job work vendor
+
+tae eel / Systérrtaallew creation/change
+
+Work Order with approval mechanism.
+
+Work Flow configuration to be based on various like PO wale
+
+Support for online review of PO prior to the release; provide report for open PO with supplier
+
+status of the PO, details of PO and execution status
+
+Ability to maintain PO Status (plan, firm planned, firm requisitioned, released and closed); capability to share the
+
+1
+
+99 | Ability to automatically generate a PO Number and assign to each PO Sequence
+
+100 Option to define separate PO Sequence for each business unit / work centre/item
+
+101 Ability to create PO for each division and cost to be allocated accordingly
+
+102 Ability to define various types of taxes on purchase order
+
+103 Ability to define ‘other charges’ like Freight, Insurance, Handling Charges etc to the inventory or Assets on PO
+
+104 Purchase order line should show both item price and landed cost
+
+105 The changes to the purchase orders after release follow an approval process; Changes to quantity, item or price
+
+etc requires the request to got back -k through the approval process ; Ability to capture comments during the
+
+approval process.
+
+E (canoe 2
+K RIDE: FIN: ERR¢SAP/S-4/4X
+
+No: K-RIDE/FIN/SAP/03/2022
+Page 138 of 235
+
+\35
+
+--- Page 31 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+106 Ability for tracking changes to the purchase orders and System should have a functionality to restrict change in
+
+material prices from the already maintained Supplier Price list at the time of PO creation
+107 PO should be allowed to be closed short (e.g., after receiving less than the total of the original order quantity);
+
+| Provision of maintaining material safety stock
+
+108 Facility to suspend a PO for a defined time period without short closing it
+
+109 Facility to calculate landed cost taking in to account freight, insurance, customs, clearing cost, even though the
+actual invoice is not yet received for each component; Automatically recalculates the order price based ona
+
+_| quantity change (changes to be done with proper authority)
+
+ser, Supplier and-item information defaults from Supplier and
+
+Litem’ master to churn order rbgels selection Page wWo- O Ie
+
+444 Ability to create a purchase commitment in finance as s00n as purchase order is approved; Ability to approve PO
+
+by a Procurement Committee members basis PO value
+
+1412 Facility to enter Purchase Quotations (with discount prices, percentages, and effective dates); Ability to copy
+
+suppliers quotation / Tender into Purchasing Order either as a whole or selected line items
+
+[348 e Order andAbility to-convért-NIT/ Quotations to POs “Maritial
+
+Process” Dxge Wo OF? 2. |
+
+x)
+
+114 Facility to include Quality Specifications on Purchase Orders (to be picked from iter master or indent)
+445 Facility to trace shipments by Order Number
+
+116 Ship-Complete or Partial-Ship Option
+
+eee
+
+4147 Option to define separate Due Date per item or job in a single Order
+
+118 Facility to configure follow-up triggers on released PO
+
+119 Automatic reminders for Due Deliveries / completion dates of jobs
+
+120 Provision to track Non-Recurring Charges associated with a line item in a PO, such as tooling or setup charges
+
+12” emote PO access:and printing of associated’ documentation; Ability to generate and-print provisional GRN/Gate
+Entry7 stock feceiving documents 4GRN) and Functionality to-set tolerance limit for-excéss-or-short quantity in
+
+PO leading-to-a check by system-at the-time.of GRN and Vendor invoice Verification v,.. . ro OZ
+
+122 Option to automatically create and maintain Sub-Contracted PO upon creation of sub- cov acted work orders
+
+Ability to send automatic reminder to service user for renewal of rate contract, service contracts
+
+——|
+124 Ability to modify order quantity in ongoing parallel Purchase Orders for service jobs.
+125 Facility for opening of LC/advance for import/local purchases _|
+
+126 Facility to link LC with landed cost
+
+127 Facility for recording and accounting of Import levies (duties, clearance etc.)
+
+128 Fechiey f for projection of payment commitments based on credit days and date of consignment receipt
+
+1297 { advancing P.Oss in line with requirement changes; all-cancelling.entire PO or |
+[A specific line in PO etc with approval if defined Pade wo 622
+130 Facility to prompt of a similar open order existing for an item so as to issue the vendor one more order on similar
+terms
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP
+
+i mm 3
+lyf
+
+‘a?
+
+--- Page 32 (OCR fallback) ---
+—plefeh_
+
+r
+f
+
+134 Option for Centralized or Distributed Purchase Monitoring
+135 Ability to configure PO Milestones (Internal Lead Time) by Product / jobs / activity / Work Center |
+36 | Ability to retain PO Data for audit purposes |
+137 Facility to maintain detailed Purchase Statistics (by country, Project, division, order type, supplier group, supplier,
+item, item group, Jobs, job groups)
+138 Facility to have a purchase budget department wise / project wise; adjust the budget reservation for the changes
+in PO
+139 Ability to track PO Maintenance History Online |
+140 Facility to report Shortages and Schedule Information to Vendors in real time; Ability to track the shortage or |
+excess or partial receipt of Products received against purchase orders
+141 Facility to have a purchase budget department wise / project wise and linking Procurement to purchase budget
+(2 the Ability-to generate-and-configure-discrepancies-report-for the-difference-betweetrordered-and-received-quantities
+tek 4d | and values (claims-report) p -— o2)\
+143 Ability to run multi-attribute Reports and Queries on Requisitions / Purchase Orders (planned and released) a
+144 Facility ‘oonainitsin and run multi-attribute Queries & Reports on Item Purchase History; Execute general
+purchase order analysis and reports |
+145 Ability to run multi-attribute Reports and Queries on Quotations as received from Vendors;
+NIT/RFQs/Quotations cornparison Reports
+146 Facility to configure Automatic Reminders for various Events (not delivered orders, corrective actions to be taken
+on ) Contract, etc.)
+Facility to recover chargeable cost towards mat./consumables / services es provided by MECL against each PO
+| 148 Facility to allocate cost of procurement like mat./consumables / services against a PO, item or cost centre
+149 Ability to generate report on pending purchase orders for vendor/s; referencing contracts to capture/fetch
+_| details like item, prices, terms and conditions at the time of PO creation.
+150 Ability to evaluate vendor performance based on price, quality, delivery schedule etc
+PEN 15 Provision, to.generate report.on.purchase order-based-on criteriatike item; vendor; dates etc; available-to-view
+a ) vr consolidated-stock /inventory-at.stores; available-to.view and track non=stock materials; available to view the
+. a4 wastage of materials.in Job work orders;Tracking goods-by quantity/Valife; Department wise tracking of itern
+: quantity-tssued;-able to-tracknon=moeving-spares and generate reports.on the same Pp 07)
+152 | Ability to manage Receipt by Project / Location / Lot Number / Site etc and to capture bin locations, inventory
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Ability to convert-the Pl budget-reservation into-commitment-and adjusting any-difference in-Pl-and-P© -prices-to
+budget-and Ability to generate-commitment transactions.and-reserve-budget-amounts when a PO is directly _
+created without-a Pt and-get-approved P- 021
+
+‘
+BLS
+
+A buyer can review the following prices that-might-be associated with an item: Last quotation ~ bast price paid
+Print-PQs directly -from the’system;-auto-shareit with Supplier-via-an-email copying all-stakeholders after  Higital
+signing of the same and-Enabling to-print-only the updated-information-when reprinting Pos (incase of
+
+amendment) D- 02
+
+class and codes etc
+
+No: K-RIDE/FIN/SAP/03/2022
+
+or 18T \gr
+
+--- Page 33 (OCR fallback) ---
+2 Facilityto-report Geeds-Arrivaland Receipt+Cheek-whether the deliveryis the same-as the-purchase-order-data,
+exe that-is;whether.the goods.that-were ordered-have been-delivered. P — A2\
+
+156
+157
+158
+
+159
+
+quality item back to vendor
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Ability to manage Receipt of consolidated POs on a single shipment; Ability to process purchase receipts without
+the need to create a Purchase order
+cy
+
+Ability to include Vendor Number, Quality Test Results and other user-defined details with Goods Receipt Not
+
+Facility to inform a notification to users / indenter upon registering the receipt af goods
+
+Facility to block the usage of goods till certified by user/indenter/inspector |
+
+Facility to generate reports on Rejected Items
+
+Ability to handle Return-to-Vendor Detail and Request for Replacement Shipments / damaged item/ inferior
+
+Ability to generate Claims for non-conformance receipt and for return of goods
+
+161 Ability to generate Goods Received Note |
+\162~~ /O pon receipt; allow capturing-of details like Time period-of the service/work performed,
+__ | location-where Services /work was renderéd, details of Meastirement Book No-or Invoice No. ete. Po Je Ke - 023]
+163 Ability to input and compare Supplier Invoice / Challan to Purchase Order
+164 Ability to update PO and Purchase Cost as per Invoice / Certified amount
+165 Ability to update Purchase Statistics, Financial Accounting and Project Accounting as per Invoice / Packing Lists
+| 166 Facility for Part-Rejection of received Goods
+167 Ability to generate debit notes on rejected items
+168 Ability to capture GST/excise/Customs etc details based on purchase order and claim input credit upon receipt of
+
+goods
+
+169 _| System should support service acceptance
+
+Facility to keep Receipt Transaction Records
+
+Cumulative tracking of Receipts / job completion certificates
+
+Trigger-aniotification-to-the-concern authority-for-approving the-work.completion and ability to generate-work
+
+completion-certificate —= P— 602
+
+i73
+
+/ Production Order
+
+Facility to purchase Material/services directly by cash/cheque/draft and account for the same for a project / job
+
+174 Facility for settlement of cash, job satisfaction report, deposit back additional cash
+175 Facility to purchase Material directly for a project / job / Production Order
+176 Facility to trace Purchased Items back to the project / job / production order |
+177 Facility for grouping of purchases by project / job / production order
+178 Generation of Receipt Documents
+179 Facility t 0 create Contracts racts | (general, service, by product-class and by | product) « utilizing pre- pre-defi ned Templates;
+able-to.capture pre-defined special information suchas vendor.contact details, date of manufacturing, warranty
+| information etc.at the time-of GRN for spares. Pate po oe3 [ 02.
+180 Facility to configure and monitor User-defined Contract Milestone Dates
+
+No: K-RIDE/FIN/SAP/03/2022
+
+Page 1417 of 235
+
+--- Page 34 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Maintenance of commercial documents such as General Conditions of Contract (GCC), Special Condition of
+
+Contract (SCC), etc
+
+Option to specify Delivery Date and Quantity along with Contracts (linked to Inventory)
+
+=
+
+Option to create Price and Discount Agreements
+
+Option to define Shipping and Handling Costs alongside a Contract —
+Option to associate and monitor Delivery Schedule with a Contract |
+186 Option to receive Online Acknowledgement from Vendor upon acceptance of Contract
+(E ART ‘ Contract Documentation-and Reporting: allow referencing-contracts to capture/feteh-details-tike-item; prices,
+. x terms._and.conditions-at-the timeof PO creation: allowattaching documents segregated with their types like
+yer Invoice-Coptes, Work performed completion certificate, Site-Pies-ete-while-confirming-service completion; Ability
+to_attach-decuments like--PAN;GST-registration, etc.(in-the-form-of Word; Excel, PDF etc.) in Supplier Master.
+Please note: System to have-aseparate storing capacity for-attachments and should-be available/visible tothe
+business-user-at the transactional level. p-o ye
+“a ‘ AR8- Ability-to designate.approval hierarchies .to.approve Purchase Indents, Purchase Orders and-supplier Quotations
+~ ve \ on-the-following criteria: item-range, type of purchase, amount-imit,department-etc; Facility for-amending-the
+on’® : Contract with-hierarchy-of approvals rP- O2\
+189 Facility to track and maintain the amendments to the Contract; restrict amending PO in case the supplier price
+| validity has expired. |
+190 Facility to report performance/completion of work, milestones against the contracts, especially the services
+contracts
+|
+191 Facility to report deployment of skills, expertise against the contracts
+192 Facility for Finalization of Billing Breakup |
+ria | Release of initial and interim advance, retention charges if any
+194 Post award execution & monitoring
+195 Closing of Contract
+196 Support user defined Supplier categories (e.g., Distributor, Supplier, manufacturer, OEM etc.). |
+
+197 Ability to create a new indent similar to an existing indent; Ability to create a Purchase Order from an existing
+
+Requisition
+198 | Ability to search the Vendor Record via any of the existing attributes viz PO, GRN, invoice, accounting document,
+
+vendor code, item no. etc.
+
+199 Ability to generate Reports by Vendor, Item or Service in due date sequence
+
+200 Ability to electronically transmit a Purchase Order to the Vendor (on mail ID extracted from predefined Vendor
+
+Profile) /auto generate letter and address label
+
+201 Interface with General Ledger to increase the Materials Account and Credit Accounts Payable upon receipt 7
+202 1ported, Excisable, able to mark each inventory instock as
+| aither-havinig been imported, or procuréd shreinghrtprorrctoapines ate. es) % Vn- 6 LY |
+203 Allow for multiple line description per item and Facility to search for existence bf an ltern based on multiple search
+| options;
+
+No: K-RIDE/FIN/SAP/03/2022
+
+--- Page 35 (OCR fallback) ---
+204
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Ability to extract and transmit PDF, Drawing Files and other Files to Vendors
+
+205
+206
+
+Facility to send automatic Reminder for Overdue Shipments to Vendors via Fax or e- Mail
+
+Ability to electronically transmit a Purchase Order to the Vendor (on mail 1D extracted from predefined Vendor
+
+Profile)
+
+Interface with General Ledger to increase the Materials Account and Credit Accounts Payable upon receipt 7
+|
+
+{—__
+
+Ability to create Item cade if certain with a cade generator (wizard)
+
+209 Ability to capture price for each material / Service supplied by a vendor and its corresponding quality, delivery
+schedule etc |
+[240° sion to activate multi-| se" strategy for purchase requisitions based on certain criteria for eg,
+value of purchase requisition; Systémto-have an-approval mechanism (as per Business DoP levels) for completion
+of the work performed by Service Partner from the atithorizéd- persons: PAY YO—oOD,y
+
+gu
+
+Ability to automatically identify potential sources of su pply for a material / Service requirement based on past
+orders or existing long-term purchase agreements; have the-eption of defining minimum and maximum inventory
+
+plant maintenance order. Spares would be blocked against work orders. Pa %e WO —ODU
+
+Jevels; and lead times for-each_item.~ Po Q Lyo- ork
+212 Ability to automatically check the purchase requisitions for budget availability
+213 Provision to create different kinds of purchasing documents like purchase order, contract or scheduling
+agreement
+214" | Ability to define various types of purchase orders like PO for local purchase, PO for imported items, PO for
+services, defifing-and segregating matétials-inito-Raw.Matétials; Semi-Finished-Materials, Finished Goods; Service
+Master; Capital Stock; Consumables, Non=Stock materials ete. pe 2 rv WO OLY
+215 Ability to define and procure services, including long term purchase order for services
+;
+216 Provision to activate multi-level “Release” strategy for purchase orders based on certain criteria for e.g., value of
+purchase order; Ability to have multiple user defined grouping levels / dimensions
+_217- | Ability to restrict ss of purchasing documents to:specified users for creation/ changing; allowcblocking certain
+
+iterns from being procured by marking so. in the masters. inventory items already_in-stock can be Feserved-fora
+
+Ability to record and track changes done in a purchase order including information about the date, time, user and
+
+218
+old and new value
+
+219 Allotment of new codes for material / Service, services and vendors
+
+2207 | Ability to group all items based on parameters like Spares, consumables, tools etc..Have-a-functionality of
+managing inventory in Batches forthe spare parts.and track spares, materials issued can be tracked based onthe
+batchNo. Pods poe o pu
+
+221 Assign unique category code to Sach category
+
+222 Assign Unique tem code for items
+
+223 Ability to regroup the items and retrieve the data as per user requirements
+
+224 Assign itern name. in.each category
+
+225 Ability to assign model, make, characteristics etc to each item -
+
+Page 143 of 235
+
+Sew!
+
+--- Page 36 (OCR fallback) ---
+227
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Ability to Map item code with vendor master; Support generating vendor master code number automatically ;
+Ability to map supplier with customer, if the supplier is also a customer
+Ability-te-identify duplicate-items-and send _alerts-e.g.,supplier-code-creation directly-in.
+
+Provision for traceability of materials at individual piece , especially the tools like drill bits
+
+02.
+
+Provision for scaling of coding structure
+
+233
+
+Ability to uodate the Bill of Materials for all the assets
+
+Provision to attach Technical Write up, end user certificate for import / Indigenous items
+
+Ability to identify place of inspection - Receipt / In-process / Pre-dispatch
+
+234
+
+Ability to link each item of an indent to equipment / project, department wise
+
+235 “Tl praision for differentiating items based on criteria such as capital or revenue
+
+Provisions for maintaining critical characteristics like shelf life (for chemicals) etc. for system alerts and decision
+regarding material movements and support material’ movemerit based-on Bar code scanning (Goods Receipts,
+
+Matérial issue-and Dispatch). Pade jo — 024 lors
+
+—-
+
+237
+
+Ability to configure an expiry alert date for chemicals. The system shall generate an expiry alert 'XX’ number of
+
+days before expiry as configured
+
+238
+
+239
+
+Ability to configure safety stock / economic order quantity based on enterprise stock management policies
+Provision to define various relevant information for each material like purchasing related information, inventory
+
+related information, sales related information, quality related information, accounting related information etc
+
+240
+
+Ability to define different stock keeping units for a material (for e.g., one unit for purchasing and other for
+
+issuing)
+
+241
+
+Ability to define authorizations for users for creating and changing material records
+
+242
+
+Ability to identify material requirements from user department or material planning & control (which n may include
+
+Demand-based approach to inventory planning)
+
+243
+
+Ability to generate consumption pattern for a material
+
+| 244
+
+Ability to generate ABC analyses, fast / slow / non-moving items reports
+
+245
+
+247
+
+ie
+
+Ability to carry out re-order/norms-based stock replenishment
+
+Provision to define storage locations, bins, go downs etc
+
+Ability toiinitiate indent to items whose stock levels are at or below ROL level or in safety stock levels; €hecking- of
+Stock.Level while preparing Plfor Stocks. Track the stock lévels of each inventory item-in the store, across all.
+
+plants.~ Pa%Me NWO — OVE
+
+if — o)
+
+248 Ability to raise Indent and restrict access for certain materials to authorized personnel (AR items by Stores only)
+
+249
+
+Ability to put following details in an indent: past purchase PO, last 3/5 years consumption, estimated value of
+purchase, estimated delivery date, type of purchase, nature of item (consumption, capital), where used details,
+total budget allocated to the dept, record change log of all actions taken on the PI. Ex.-date of action, Item Change
+
+detail, Business User details etc.
+
+(6 oar | Ability-to-raise alerts when-items each the re=orderlevel'and generate-indents-automatically»Modifi spore
+
+——— the workflew-and-an-alert message. anaes all ——— Ph exeater:
+
+|
+
+\a\
+
+--- Page 37 (OCR fallback) ---
+| 252
+
+No: K-RIDE/FIN/SAP/03/2022 __K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Ability to forward the indent to the respective approving authority through a defined workflow for clearance.
+
+253
+
+254
+
+Ability to evaluate the indent online and reject / suggest modification / approve indent with detailed comments /
+
+notes.
+
+Ability to access information on past purchase details, current inventory status, pending orders, etc required to
+
+evaluate an indent and sorting of approved approval hierarchy.
+
+Ability to attach scanned docs [ approved note sheets / drawings / special requests etc] if required; System.to
+alleW attaching required doedments for-the-reference of-buyers in-Pl,-Ex.-Material Specification; Design etc. Please
+note: System to-have a separate storing capacity for attachments and-should-be available/Visible-to the business
+
+user-at transactiorial levels Page WO - 0° Cc
+
+@
+
+259
+260
+
+Link-to-database for price history; Ability-te- Refer to previous-purchase price-om Pl; Capability to fetch material
+
+price at-the time of Pl/PO creation-from already-maintained supplier Price list. v— G24
+
+Ability to create internal indent by a unit / dept / etc. on another unit / dept. and for local as well as foreign
+
+purchases
+
+258 | Ability to raise indent for missing item / reject itern with appropriate auto generated reason code affixed with
+
+indent with adequate approvals; Ability for capturing-of the reasonas to why a-material fails the QC ede yo —O2 et
+
+Ability to classify indents such as revenue / capital indents/ Emergence / normal, import , trial, etc.
+
+‘| Ability to rework and resubmit the indent for approval after necessary modifications (edit after submission).
+
+=
+
+itern-by way-of using fliads-from both capital and.recurrent-budget-partially _ Pat WO- 02 wz
+
+‘Ability to allocate funds against an indent online from department procurement budget. Ability-to-purchase an—
+
+267 Ability to convert indent to a final stage by indenter, after these further modifications by indenter is restricted.
+268
+
+262 Ability to direct the indent to the relevant approving / concurring authority as per the indent type ( Capital /
+Revenue) and Delegation of Power
+
+263 Ability to differentiate between approved, pending for approval and ‘rejected indents
+
+264 Ability to link the Purchase indent with the respective Cost centre
+
+265 Ability to trace the indent to the indenter, department, shop floor etc. with the audit trail with regard to date
+
+Ability to track on indents raised per user dept / cost centre , buyer group/person
+
+Ability to specify whether items in the indent are proprietary or not and accordingly link proprietary certificate for
+proprietary items (same is true for Quality inspection specific items and relevant quality certificate)
+
+Ability to track the status of an indent from indent raising to approval, receipt of offers, placement of order, LC
+
+_| status, material in transit, receipt at stores, inspection, stock charging and payment
+
+270 Ability for online budget monitoring and display of budget status during indent stage and accordingly display
+alerts / messages on exceeding the budget.
+2747 Provision to use multi-budget codes for certain group of items; multiple level approval mechanism based on type
+: of Pi; department, value etc. O00 vm me taAre
+—<' ae cca |
+272 Without sufficient budget indents cannot be raised.”
+ai
+273 Ability to track items critical to Operation, critical to quality, insurance spares, having shelf life, etc for stock level
+[ and raise alarm for indenting.
+
+No: K-RIDE/FIN/SAP/03/2022
+
+Page 145 of 235
+
+--- Page 38 (OCR fallback) ---
+274
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Ability to provide a facility to the indenter for adding any remarks/description, Special instruction on Packing req,
+inspection req, sample submission (free/chargeable), legal transit needs, delivery scheduling, test certificate req,
+
+Pre-dispatch inspect
+
+Ability to specify whether 'Sample' is to be submitted with offer or after placement of order and attach 'sample
+
+| 275
+|_|
+
+approval criteria’ to the indent.
+
+276
+
+Ability to prepare an estimate based on standard cost data, past purchase and latest applicable taxes and duties (
+
+ED, Cess, entry Tax, etc), transport cost, etc giving landed cost.
+
+277
+
+Ability to identify existence of rate contracts at the indenting stage and link it accordingly with the indent. Ability
+
+78
+
+L | to link purchase indent (P{) to contract for which request is created
+2
+
+279 Ability to create a purchase requisition / Indent from an existing requisition and for local as well as foreign
+
+Ability to indent and track a free trial / paid trial item and record the performance.
+
+purchases
+
+| 280 Visibility of inventory of the items during indenting and approval cycle
+
+281
+
+L
+
+282
+
+Ability to track Purchase requisitions at various stages of approval hierarchy and consolidate the requirements
+
+based on material groups or other relevant criteria.
+
+—
+
+Ability to automatically book the department budget with actual value, upon placement of Approved Bid /
+
+Finalized contract
+
+283
+
+284
+Is
+285
+
+Ability to configure a committee for a specific department unit to generate local purchase indent
+
+System should facilitate planning for different materials based on the expected demand
+
+It should be possible to generate unique code, based on codification principles for materials, vendors and contract
+_categories etc. System should allow creation of numeric/alphanumeric unique codes for services.
+The coding scheme for the material master should enable the categorization of the materials in a user defined way
+including categorization into main groups, sub groups, sub-sub-groups etc; Functionality to create’supplier master
+withdletails like PAN, Lax-Registration numbers; Various [DS-Détails; Supplier Bank details, Supplier GST
+ND OLS / 02k a
+
+Support receipt inspection activities (including rejections) be recorded and used to generate inspection reminders
+
+Classification & etc.
+
+Supports creation of a stores receipt voucher be generated to record physical custody
+
+Ability to allow the store's inventory be reserved against specific indents and their utilization monitored
+“System s should allow the stores item issue be linked to reserved inventory, cost centres and exit gate pass with.
+detailstike:\tem-Code Item Description Quantity UoM-Assued-to-department/loeation Issued-By-Carried By’
+(Person-Name) Date and Time Vehicle No. Driver Name Work Order No. etc. Page pn — nr
+
+| 291 | Facility to have various item accounting like moving average, FIFO etc; be-able to track Stocks inventory on. moving
+average_basis; based-on the-GRNs: Dahm Wo -— ODF
+[ 292 Ability to review order details on-line at the time of receiving of goods
+293 Allows generation of receiving documents (e.g., GRN, and inspection record) against purchase order line item, with
+provision for partial receipts |
+294 Ability to generate bin instructions/labels for the storing of items in the store / storage areas |
+
+No: K-RIDE/FIN/SAP/03/2022
+
+\A%
+
+--- Page 39 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+295 Ability to record stock condition during all stock movements (such as issue, receipt, transfer and stock counts):
+
+allow transfer of the items from one location to another location
+
+296 Ability to manage accounting for the return of stock to suppliers
+
+297 Support for multiple Facilities, Stores and Other Inventory Locations, Processes multi-item type Purchase Orders
+
+298 Ability to adjust or update or define for differences or conversions in Unit of Measurement for service / works
+
+299 Capability to maintain Audit Trail of all transactions and for all the changes; Prints a Standard audit trail renort of
+
+purchase order changes
+
+300 Facility to manage Inventories of Internally-produced items
+
+301 Online Display of Resources and Inventory availability by Location
+}——_-
+
+302 Support for Reallocation of Reserved material / spares across Projects
+
+|
+303 Facility to classify items as new, refurbished, scrap, serviceable, etc.
+
+304 The system should facilitate tracking the refurbished materials with the original one till the final piece is discarded
+
+as scrap - the multiple versions of the material as it is serviced or refurbished
+
+305 The system should facilitate constitution of a committee to assess the returned materials for scrapping
+
+306 The system should record of findings of the committee and approval process
+
+307 The system should facilitate categorization of scraps
+
+308 The system should facilitate issue of scrap to successful Consultants against proof of payments
+
+—t-
+
+309 Provision to carry out value and quantity adjustments
+
+310 Ability to restrict adjustment transactions for authorized users only
+:
+314 Ability to reserve material against a job/department and further provision to block issue of such material for a
+
+stipulated period; allow issuance of material against a material reservation or without a material reservation to
+
+the respective departments. :
+312 The lifecycle of the procured item or system should be managed from despatch, receipt, inspection and storage
+
+313 The system should allow to track the Materials Receipt Certificate through the stages of ‘Receipt’, ‘Inspected’ and
+
+‘Taken into Stock’
+
+314 | Ability to crosscheck delivery challan against the corresponding purchase order
+
+315 Ability to register/record inward - material details unloaded
+
+316 Ability to retrieve the details of Materials ordered and received with the Purchase order number
+
+317 Ability to capture such particulars as - item name, Quantity/packing, date of receipt, inward register number,
+
+i purchase order number and name of the supplier
+
+318 Ability to alert the Concerned user department on receipts
+pore tS
+
+319 Ability to notify Purchase / Accounts departments about the rejected materials.
+
+320 Ability to receive notifications from Purchase department on approvals for returning rejected material
+
+321 Ability to notify Purchase department of excess / shortfall in material received |
+
+322 Ability to define different types of material that the cornpany procures, stores and sells
+
+|
+
+323 | Ability to record goods against a purchase order and highlight if there is variation between quantity ordered and
+
+received; The system should compare the goods receipt quantity with the purchase order quantity while receiving
+
+--- Page 40 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+324 Seamless real time integration between inventory and accounting applications for automatic update of inventory
+value in pre-designated accounts for each relevant inventory transaction. Create at least one accounting
+
+| document, which records the effects of the value of the goods receipt.
+
+Ability to report inventory level based on pending purchase requisitions, pending purchase orders and goods-in-
+
+transit
+
+326 Ability ta provide real-time inventory status at stores
+327 Ability to categorize different kinds of inventories. For e.g., unrestricted, blocked for inspection, blocked for
+project etc
+328 Ability to store item with material and serial number combination in inventory |
+
+Ability of record receipt of item/services identified for consumption. For e.g., directly for cost centre
+
+Ability to record the receipt of materials from project sites
+
+331 Ability to record the materials received from project sites as for inspection and further action (not for immediate
+reissue)
+
+332 Ability to categorize the materials received from field as serviceable, new, non serviceable etc on inspection bya
+committee
+
+333 Ability to link the receiving materials to originally issued
+
+334 The system should support different types of movement and issue of materials - with multiple locations of stores,
+
+project sites, and to workshop; Allow multiple receipts against one PO as well as against each line item in one PO
+
+335 The system should support automatic allocation of raw material against production order
+
+336 The system should support issue of raw material against production order
+
+337 System should allow the material issued be tracked i.e., specific consumption vs. actual usage; Ability to enter and
+
+track the damaged / disposal Products and their quantities and values by orders
+
+The system should help in monitoring and displaying the stock
+
+The system should facilitate issue of materials like tubes, rods and drill bits etc ona returnable basis to project
+
+sites / allow respective departments to raise return voucher for materials that are unused. to the main stores.
+
+340 The system should facilitate track the materials issued to project sites, when the materials are received at the
+project office and then at the central store
+
+341 The system should help in monitoring and displaying the stock
+
+342 The system should facilitate Issue of materials to maintenance based on the schedule of maintenance or work
+
+order for maintenance
+
+343 The system should facilitate Issue of materials to manufacturing based on the schedule of maintenance or work
+
+order for manufacturing
+
+344 The system should facilitate Issue of serviceable materials to manufacturing based on the categorization; System
+should be able to define multiple service categories as per business requirement like Civil works, Electrical Works,
+
+General, Housekeeping etc.
+
+345 The system should facilitate consolidating different requests for issues into single or multiple shipments
+|
+
+346 Ability to identify mechanisms for shipment or transportation
+
+oe |
+
+--- Page 41 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Ability to identify the transporter for shipment based on contracts
+
+Ability to use the transporter services
+
+System should facilitate transporter payments based on the receipt of goods at the destination.
+
+| System should allow the issue of stores items to employees be integrated automatically to the payroll system for |
+
+effecting recovery for items like laptops etc; have integrated subcontracting Module/Process ; Provision to
+
+Ability to support physical inventory check process and accommodate the accounting entries basis the ohysical
+
+351
+maintain the stock at Subcontractor location if required
+352
+| inventory process results.
+353
+returns are to be reconciled, etc; Subcontracting Item reconciliation etc
+354
+
+adjustments, write-offs, Printing inventory lists for manual inventory comparison, etc
+
+Ability to record difference and reconcile system stock and physical stock for e.g., Material issues and Material
+
+The Ability to allow physical and book stock be compared and discrepancies managed in terms of stock
+
+355 Facility to assign Adjustment Reason Codes |
+356 Audit Trail of Inventory Adjustments
+| 357 || Reporting of Overstock and Under stock Exceptions |
+4, Finance & Accounts
+S. No. 7 Functional Requirement Specifications
+——aee
+i 1 | Support defining multiple locations and segments |
+2 The access shall only be provided to authenticated and authorized users.
+3 Flexibility to define fiscal year including start month and end month
+4 | Ability to define 12 periods / month within fiscal year
+arenes £0
+5 Provision for separate logical periods for the purpose of annual closing activities
+6 | Multiple sets of same books of accounts are permitted.
+7 Allows closing of fiscal periods to restrict transaction posting,
+Allows to keep multiple periods open across financial years or within financial year and provide a functionality to
+8 enter transactions in new financial period be commenced even before the previous year is closed
+Ability to reopen closed period, subject to valid authorization. —
+[ 10 Ability to define exchange rates within multiple currencies vis-a-vis base currency.
+[ =
+Flexibility options for posting of these differences meet criteria defined by the Indian Accounting Standards.
+System should be able to post transactions from other modules such as Accounts Payable, Accounts Receivable,
+11 Fixed Assets, Payroll in online mode based on mapping of general ledger account codes
+Ability to draw complete set of books of accounts such as profit and loss account, balance sheet for the legal
+12 entity, each Authority, zone ete.
+Availability of various document types for different financial transaction and support drill down to transaction
+13 level from any module to the source document
+
+No: K-RIDE/FIN/SAP/03/2000
+
+Page 149 of 235
+19¢
+
+--- Page 42 (OCR fallback) ---
+14
+
+15
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Availability of system generated numbering for the documents based on the range specified for that document
+
+type. These numbers may be location-wise or common across all locations.
+
+Availability of option of manual numbering for certain documents and support preventing manual posting for
+
+accounts that are created and used in sub modules like AP, AR etc.
+
+System should have option of setting numbering sequence based on branch office for the same document type.
+
+Numbering sequence for all documents as defined by user e.g., per fiscal year
+
+Flexibility to control posting to specific ledger accounts with specific documents /document types
+
+18 Flexibility to date formats, number formats per user.
+
+System should be able to have input controls for various fields in a transaction based on the nature of
+
+19 transactions Critical fields for certain transactions should be mandatory for posting
+System should be able to allow configuration of certain critical fields as mandatory fields at transaction entry
+20 stage and master definition stages
+21 Record and tracking of audit objections and corrective actions taken
+22 Reconciliation of all units in the field and head office
+23 Support definition of Organization structure as legal entity, its divisional offices, Regional, circles etc.
+Support definition of country, regions, sub-regions to meet legal requirements such as GST, state taxes and
+24 local corporation taxes & duties. Provide purchase register as per GST, GST Report monthly & yearly
+
+25
+
+| The system shall provide security mechanisms to ensure confidentiality of documents in electronic format.
+
+26
+
+27
+
+The scanned copies of submitted bills and other documents shall be kept with high standards of security for
+
+record-keeping and audit.
+
+Receipt of electronic submissions, including the date and time of submission, shall be acknowledged
+
+immediately, and shall also be sent electronically
+
+29
+—_
+
+The system shall enable creation of detailed reports based on the various parameters as per the requirement.
+
+28 These reports shall be available at the click of a button.
+
+The system shall enable exporting these reports in different formats like Doc, xls, .pdf etc. or as desired by the
+
+user
+
+The system shail have provision for alerts to be automatically raised, as defined by the process requirement and
+
+30 sent to the concerned recipients by email/SMS. These alerts can be of confirmation, status update or escalation.
+The system shall enable definition of workflow for the process and easy configuration of user interface by the
+
+31 administrator
+
+32 The system shall allow raising of invoice and options to upload scanned documents.
+
+33
+
+i. Mobilization advance
+
+a The system will provide templates for raising the invoice to the for different types of work:
+_|
+
+ii, Provisional Payment
+
+oan
+
+iii. Payment against Measurement Book
+
+Final payment
+
+--- Page 43 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+v. Payment against Price variation etc.
+
+36 The system shall confirm whether the bill is approved by the competent authority.
+
+34 All the invoices will be raised by the Consultant. All the invoices will be raised through the system.
+
+The system shall aid in generating the invoices by fetching the rates from the contract and the quantity from
+
+the measurement book.
+
+38 System shall have option for mobilization advance payments, recovery, with holding of payment etc.
+
+System shall allow authorized users to access invoices, approved rates, quantities, required certificates, RF! ete,
+
+to check/validate invoice manually.
+
+Project Manager shall be provided option to issue certificates related to work completion etc.
+
+System should have provision to manage Bills/ vouchers, available with Finance Department for record keeping.
+
+40 All these documents should be available in form of invoices in system.
+pop
+
+Once approved by the competent authority, the system shall make necessary entries in the books of accounts
+
+Once accounting entries are made, the system shall allow the payment process. System should provide provision
+to Banking Official of Finance for selecting mode of payment with suggestion for selection of these modes
+based on account details available in Invoice. Integrate with banks to make payment to vendors directly through
+
+system. Following modes should be available for payment.
+
+-
+
+iii. RTGS
+
+iv. Cheque
+
+i. Payment Advice :
+
+ii, NEFT
+
+System should be able to auto generate the payment instruction file; Competent Authority should be able to
+
+review the auto generated file and should be able to edit the file if required.
+
+System should provide provision to make payments through cheques also.
+
+ cheaues should be printed through System and System should provide provision for digital signature by the
+Competent Authority. There should also be a provision to assign a system generated number on the cheque.
+
+System should generate a list of payment based on Printed cheques, which should be reviewed and reconciled
+
+with the bank statement received online/ in soft copy and automatically print the cheques when using either
+
+46 automatic payment run, or manual payment run
+
+47 Functionality to make advance payment against a contract and PO with matching
+
+48 i employee with or without reference to Purchase Order.
+
+Functionality to enter and track various type of advance / deposit / loan payrnent and receipt from supplier and
+
+49 Support adjusting of advances to different invoices.
+
+50 Automatically send payment confirmations to suppliers via Email & SMS with UTR number.
+
+——F
+
+51 with the actual cheque print
+
+Supporting printing of payment stub containing the details of supplier invoices (invoice no. date, amount) along
+
+Page 151 of 235
+
+--- Page 44 (OCR fallback) ---
+55
+
+-
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Support accommodating & printing different online payment forms as per banks requirement to submit online
+
+payments.
+
+Support sending notification before security deposit, bank guarantee, earnest money deposit expires may be by
+
+way of notification, mail or alert
+
+Functionality to add more than one supplier bank account details for single supplier & option to select specific
+
+| bank at the time of invoice or payment.
+
+System based process of employee advance payment & reimbursement expense. Employee should be able to
+generate different type of advance payment & reimbursement expense request. Request should be internally
+approved by respective HOD before submitting to accounts department for payment. Functionality of
+
+Adjustment of advance with employee reimbursement expense and tracking of the same.
+
+Support payments to employees for expenses by cheque, bank transfer.
+
+58
+[
+
+59 expenses
+60 Support recording of spoiled cheques and issuing of new cheques for the spoiled cheques
+
+Functionality to attach scan document for advance payment & employee reimbursement expenses request
+
+approval raised by employee.
+
+Support for accounting excess or shortage by debiting or crediting expenses for employee's reimbursement
+
+62
+
+61 accounts department through ERP
+
+Functionality for HR Department to send different type of payment order (leave encashment, loan, advances) to
+
+64
+
+63 GST, Labour cess etc
+
+Provide tracker for the cheques i.e., used, unused, printed, spoiled etc.
+
+System should provide provision to make payments to all government organizations, statutory authorities for,
+
+After payments, mode of payment/ reference numbers are captured along with the paid bills/ vouchers for
+
+record keeping and system also gets updated with these details/reference numbers.
+
+65 | ask for the reason for the same
+
+System shall provide overriding authority to select authorized official to overrule FIFO method, but mandatorily
+
+Ls
+
+System shall also support exception scenario such as cheque revalidation, cancellation, duplicate cheque
+
+rinting, etc.
+| p g
+
+67 System shall send reconciliation statements to concerned officials as defined by rules.
+System shall facilitate the user in matching of the cheque issued/ ECS or NEFT Transaction Id against the
+cheque realized/ ECS or NEFT executed based on the information received from the bank. Provision shall be
+
+68 made to receive statement from the bank in the soft format through the portal and do auto reconciliation.
+The system should be able to categories project based on the funding agency and should provide the
+
+69 statements needed by these agencies to support the demand of funds.
+
+70 | System should be able to generate project wise Report for
+
++
+
+i. Expenditure during the year till date of demand including management fees and common expenses (pro rata
+
+K RIDE: FIN: ERE
+
+age 152 of 235
+yaa
+
+\
+
+--- Page 45 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Revised/ Latest estimated cost of project (including expected Price variation)
+
+a ii. -
+iii, Status of physical progress of the project
+
+iv. Revised completion target
+
+=
+
+| v: Management fees as per agreement
+
+71
+
+System should be able to calculate balance funds available for project expenditure.
+
+72
+
+ae
+
+Consultant should be able to furnish Details of Insurance and Bank Guarantee (BG) in a pre- defined format
+
+through the System and original documents should be submitted to finance department of boards.
+
+| 73
+
+System should be able to check whether Insurance and BG are as per contract terms and conditions e.g,
+
+amount, date of validity, Project name, number & location, date of submission of documents, Vendor Code &
+
+Customer code, Vendor & Customer Name, Purchase order/Work Order, etc. The system shall auto assign the
+
+Bank Guarantee to respective project.
+
+System should provide provision to Project Manager/Project director for verification and approval of details of
+
+74 Bank Guarantee (BG) and Insurance documents.
+75 System should provide the checklist for verification for the same.
+System should provide provision to the Consultant to make covering letter for BG with the help of templates
+76 | available in the System.
+After pre-screening, in case of BG, System should be able to record the confirmation about genuineness of BG
+with relevant details. System should provide provision to finance official for file confirmation letter received
+77 from bank in case of BG and upload scanned copy of letter on system.
+| System should provide intimation (email) to Finance Official and concerned project manager before 2 months of
+78 expiration of BG or Insurance. Also, in case of BG intimation goes to Bank as well.
+— System should provide provision for approval of extension Request of BG and Alert on expiry of Bank Guarantee
+79 | issue or received.
+80 The System should provide for the following Global settings to be defined for Finance and Accounts
+81 | Accounting Structure:
+The system should be able to capture common expenditure pertaining to projects like:
+L i, Distribution of common expenses between/among projects and then sub-heads.
+ii, Distribution of management fee being changes on the projects as per the specified percentages on those
+specific projects.
+p-—— °
+iii. Calculation of depreciation on assets on any specific date may be provided by the system. Automatically
+generate & post entries of depreciations if required by the company.
+iv, The assets should be linked with the user
+[ v. All dues/outstanding of any customer/Consultant/Consultant and employee should be available on a single
+_| window as status at any point of time. .
+Ability to define Legal entity, HO, Regional boards, other units etc. with automatic General Ledger level
+| 82 consolidation
+
+No:
+
+K-RIDE/FIN/SAP/03/2022
+Page 153 of 235
+
+SW)
+
+--- Page 46 (OCR fallback) ---
+83
+
+84
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Ability to support flexible Chart of Accounts design for capturing information to meet various reporting and
+
+analysis requirements of KRIDE without duplication of data.
+
+Ability to view & maintain the chart of accounts online with the provision to prevent deletion of any data.
+
+85
+
+Ability to define rules that ensures validity of various combinations of chart of accounts.
+
+86
+
+Set up security by various user groups to restrict access for those account ranges that belong to a different
+
+387
+
+Account level security by user should be available. e.g. The system should restrict user entering or reviewing
+
+balances for certain account or range of account
+
+System should be able to restrict the ability to perform changes to posted documents to authorized users only.
+
+departments/ group ,
+
+System should not allow to change already posted document except fields like text & narrations without
+
+reversing the document. Audit trail should be generated for list changes made.
+
+Ability to restrict an account posting to a specific cost centre or project etc.
+
+90
+
+91
+92
+93
+
+Ability to create account only for budgeting purposes and for limited periods.
+
+Centralized account maintenance capability. This will ensure that any addition or change in the account code in
+
+the master chart of account will be available automatically in all the ledgers/books.
+
+Ability to group the accounts by different types (user defined) e.g., assets, liabilities, etc.
+
+Ability to define more than one Chart of Accounts, if required by KRIDE
+
+94
+
+| Ability to support multiple GAAP representations to meet statutory and regulatory requirements.
+
+95
+
+96
+
+Ability to assign an activity status to accounts (e.g., active, inactive)
+
+Ability to retrieve an account master record via account alias
+
+The System should be able to handle creation, edit and deletion of Voucher entries for Ledger Accounting. The
+
+9O7 following Accounting Vouchers would get automatically maintained:
+
+i, Journal Voucher (requires Plan head, Source of fund, Name of project, Head of expenditure, Ledger heads)
+
+(Plan Head, source of fund, Name of Project combined makes a cost centre)
+
+ii, Payment Voucher
+
+iii. Receipt Voucher |
+
+The System should be able to generate Expenditure statements of regional boards along with the comparison
+98 with budget.
+—
+99 The System should be able to convert Bank Statement extracts to relevant Ledger entries within its database
+The System should be able to handle reconciliation of Debit & Credit entries and be able to prevent entries for
+L 100 | which debits do not equal credits. _|
+The System should be able to generate the Bank Reconciliation Report and capable to automatically reconcile
+101 the bank transactions with the bank statements received from the bank in the prescribed format
+102 Support AR receipt creation for direct receipts while doing bank reconciliation
+103
+
+Support AP payment creation for direct charges while doing bank reconciliation
+
+No: K-
+
+ites
+
+Ta
+
+RIDE/FIN/SAP/03/20 K RIDE: FIN: GRR
+
+--- Page 47 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN; ERP-SAP/S-4 HANA
+
+Support the matching of bank statements with the user defined criteria such as cheque number for payments,
+
+date and/or amount for receipts
+
+105 Support to allow manual reconciliation where automatic reconciliation is not feasible.
+
+106 | Provide a list of unreconciled bank transactions
+
+107 | Support carry forwarding the unreconciled transactions to the next date or period
+
+108 | Report in cheque issue but not cleared more than 3 months
+System should be able to provide approved invoice/bills with uploaded supported documents by different
+
+109 | departments of KRIDE.
+
+.
+
+System should be able to capture expenditure details of boards with supported documents/vouchers on weekly
+
+110 basis.
+
+Based on expenditure details received from boards and approved invoice/bills, System should be able to
+
+111 | maintain following Accounting Vouchers (voucher entries performed) for Accounting:
+
+i. Journal Voucher (requires Plan head, Source of fund, Name of project, Head of expenditure, Ledger heads)
+
+112 | (Plan Head, source of fund, Name of Project combined makes a cost centre)
+
+113 | ii, Payment Voucher
+
+114 iii. Receipt Voucher
+
+System should allow a validation of certain procedures to be completed before period closure. (e.g., depreciation
+
+115 tallying of inter-company accounts, tallying of GL accounts with sub-ledgers)
+
+116
+—= >
+
+System should be able to calculate correct deduction of statutory dues.
+
+117 | System should be able to take care of proper head of allocation according to chart of accounts is written on it.
+
+118 | System should be able to provide voucher details with supported bills/challan/office order for payment.
+
+119 | System should provide Vouchers related to payment in following voucher types:
+120 | i. Cheque Pay Voucher (For electronic cheque printing)
+121 | ii. Payment - Head Office (HO) (For manual cheques)
+
+122 iii. Payment RTGS (For funds transfer, where account of beneficiary is in any bank other than transferor bank)
+
+123 iv. Payment Advice (Funds transfer to accounts of beneficiary, where account is maintained in same bank)
+
+= |The
+
+he system shall allow execution of the payment process for online transfer of money (RTGS, NEFT). An
+
+124 | electronic payment advice would be generated by the System which will be sent to the Bank
+
+I
+
+System should be able to check that every entry should pass in such a way that every credit and debit toa
+
+125 party/employee can be traced with the entry.
+ee ane
+The system should provide the facility prints would be taken from the System of the electronic vouchers along
+
+126 | with their supporting vouchers and would be kept in the space provided by KRIDE
+
+In System, The Chart of Accounts should also accompany by a scheme of cost centres that helps to identify
+
+127 | expenses on a project and
+
+No: K-RIDE/FIN/SAP/03/2 K RIDE: FIN: E
+
+Page 155 of 235
+
+AN ao
+
+--- Page 48 (OCR fallback) ---
+128
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+After making posting entries on respective Ledger heads, System should send vouchers online to concerned
+official for payment. System should be able to make payments related to PlUs/branches directly, after payments
+
+entries are passed in System.
+
+The System should be able to extract Ledger Account entries for Trial Balance
+
+132
+133
+134
+
+The system shall alert the concern F & A official on predefined time to perform trial balance.
+
+The system shall send alert to all concern approval authorities for finalization of accounts
+
+The system shall prepare financial statement of 3, 6 and 9 months.
+
+The System should be able to initiate Audit of Accounts and capture results of the Audit
+
+The System should allow revision of Ledger Accounts data for Financial Statements preparation
+
+135
+
+136
+
+|
+The System should be able to trigger approval workflows for Finalization of Accounts
+
+The system will generate summarized Financial statements
+
+137
+
+nn a
+
+ii. Customer Name
+
+System should be able to maintain an Accounts Receivable master record with the following details:
+
+i. Customer Code
+
+iii. Customer Address
+
+iv. Customer phone no.
+
+v. Customer e-mail id
+
+vi. Customer Credit
+
+vii. Customer payment terms
+
+viii, Customer Bank Account details
+
+| ix. Prior Payment History
+
+x. Description
+xi. Invoice Number and Date
+
+Jit Pte
+
+138
+
+Should be able to generate Invoices for a customer/service based on automatic capture of data
+
+139
+
+Should generate receipt for cash / check payments
+
+Should generate reports on Ageing analysis for payments due and Generate creditor ageing report for pending
+
+un
+
+Should be able to separate the creation and approval of customer invoices and modifications
+
+Should be able to generate a list of inactive customers and then delete it after necessary approval
+
+140 | payments based on payment terms and user defined ageing buckets
+142 | Should be able to account for cash receipts
+
+143 | Should display the account balances for customer
+
+144 | Should be able to reverse Invoices
+
+145
+
+4146 | Should be able to print/reprint invoices
+
+147
+
+Should be able to do accounting of Invoice & realizations in foreign currency
+
+No: K-RIDE/FIN/SAP/03/20
+
+4 Page 156 of 235
+wwe. 203 90%
+
+--- Page 49 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Should be able to calculate interest on overdue balances as it may be specified by the user, Provide for
+incorporating the loan terms and conditions including schedule of repayment , Provision for interest calculation
+for term loans, Provision for accrual entries for term loans, Provision for payment schedules for term loans,
+
+148 | Provision for alert on monthly repayment schedule, Provide notification for expiry of term for all term loans
+
+149 | Should have the provision of trail balance, aging reports and accounts receivables action reports
+
+150 Should be able to allocate cash receipts to invoices including the ability to hold unallocated reports:
+
+151 “Should be able to analyses customer payment performance
+
+152 | Should maintain a Payables register with the following entirely:
+
+i. Invoice Number ii. Date of receipt iii. Amount
+
+=
+
+iv. Date sent for approval
+
+v. Person sent for approval
+
+TT
+
+[vi Approval receipt date (later)
+
+vii. Transmittal number (later)
+
+=
+
+153 | 153 | Should be able to perform centralized receipt and payment of invoices
+
+54 | Should provide:
+
+invoice register facilities
+
+ee certification of invoice values
+| Should update General Ledger: - i. at the time of bill passing
+at the time of approval of GRN
+
+iii. Service receipts in case of service type payment
+
+156 | Should enforce additional check for verification for period specified invoices
+
+157 Should alert at the time of invoice receipt and entry as to whether the invoice is duplicate
+
+Should be able to reference GRN under which the items were received
+
+In case of a service contract, should be able to provide a unique reference
+
+Should check for duplicate Consultant invoice numbers
+161 | Should be able to copy details automatically from the purchase order to the invoice
+Functionality of three-way match control at the time of invoicing i.e., Matching of invoice with PO price, GRN
+
+162 quantity, inspection quantity and accepted quantity.
+
+163 | Functionality to set tolerance limit for excess or short quantity at the time GRN/invoice based on PO
+
+ne
+
+164
+165
+
+Support to book various type of Service invoices -Project Bill -Civil Contractor -AMC & Miscellaneous
+
+Functionality to enter supplier invoices without PO.
+
+Support to auto calculate and deduct liquidity charges from the supplier invoice, this liquidity charges are
+
+166 | calculated based for delay in delivery of good beyond the agreed dates.
+
+167 | Functionality to book partial Invoice (invoice qty lesser then PO or GRN qty) against PO and GRN
+
+Functionality of maker and checker concept. Document entered by junior user should be verified and post by
+
+168 senior user after verification.
+
+K RIDE: FIN¢
+
+204
+
+No: K-RIDE/FIN/SAP/03/2022
+
+LOY
+
+--- Page 50 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Functionality for system-based process for medical bills payment. medical department should review employee
+
+169 | medical claim and send a payment request to finance department for payment to employee using ERP system.
+
+[ap
+
+170 Should be able to edit copied details from the purchase order
+
+|_ 473 Should be able to process invoices with both debit and credit lines
+
+176 | liability
+| 177 Should be able to search by:
+
+171 | Should be able to customize cheque printing format
+
+172 | Should be able to process credit notes
+
+174 | Should be able to process more than one accounting period typically previous and future periods
+
+175. | Should be able to handle accruals with automatic reversal in the next period
+
+Should be able to match invoices to goods and services received which have generated, on receipt, an accrued
+
+no
+
+ii. supplier short name iii. post code
+
+i. supplier name
+
+iv. invoice number
+
+v. invoice reference
+
+++
+
+vi. purchase order number vii. cheque number
+
+ta transaction date
+
+ix. transaction value
+
+[% other please specify
+
+}—
+
+178 | Should be able to process unmatched GRN at the end of any date/month
+
+179 | Should be able to check with payment-terms of PO to get schedule of payment on respective date.
+
+Should be able to provide screen vision of receipts of imported materials/Equipment/ Eng.-spares before
+
+180 Basse bills of clearing-agents.
+
+181 | Should generate liability statement for transporters invoices as against materials already received by KRIDE
+
+182 | ina way that individual transactions can be tracked based on its ‘open’ status.
+
+Ability to allow definition of GL accounts and sub-ledgers/ control accounts such as customer/ vendor accounts
+
+183 | Should be able to maintain open items in both local and foreign currency
+
+184 | Should be able to maintain standard currency exchange rates for each foreign currency
+
+185 | Should be able to handle multiple standard exchange rates for a given currency based upon effective dates
+
+All postings and account balances should be maintained in both local currency and user- defined foreign
+
+186 currencies
+
+187 _| Should be able to calculate foreign exchange gains/losses
+
+188 | Should generate numbers to Vouchers automatically
+
+189 | Should be able to process manual cheques
+
+190 | Should be able to display manualcheques appear on the cheque register
+
+K RIDE: FIN:
+
+~~ 205
+
+No: K-RIDE/FIN/SAP/03/2022
+
+--- Page 51 (OCR fallback) ---
+191
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Should be able to do automatic processing of recurring payment transactions
+
+Should maintain project codes, contract codes, and job codes or assigned cost centres.
+Should be able to maintain task codes or activity codes assigned within projects.
+
+System shall allow user to define various budget heads and allow grouping of budget heads. Capital Budget and
+
+| 194 | Revenue budget heads should be provided.
+195 | Should be able to create and maintain accounts and account information on-line
+Should be able to delete inactive accounts in-line if date of last activity is in the prior year and the account
+196 [ balance is zero
+| 197 | Should be able to create memo accounts for collecting non-financial statistical information
+Should be able to make multiple accounting periods to be open at one time
+Should be able to post pre-payments like depreciation, internal charges for manpower, fixed assets depreciation,
+199 | etc.
+200 | Should be able to post adjustments to prior year
+Should be able to segregate expense accounts by Cost/Profit centre, department, Corridor and Contract &
+201 =| Consultant .
+202 | Should be able to set starting and ending period/year for recurring entries
+203 | Should be able to close a batch of journal entry transactions that is not balanced
+204 | Should be able to create automatic recurring journal entries
+205 | Should be able to carry out reversal of journal entries |
+| 206 | Should be able to post journal entries in batch |
+207 | Should be able to sort information from a header record in each transaction |
+208 | Should be able to repeat details from the previous journal (e.g., date, description)
+[ 209 | while at the same time preventing duplication of journal entry
+210 | Should be able to debit or credit a control account by the same journal Voucher
+
+212
+
+213 | Should be abie to create multiple batches of journal entry at one time
+2414 | Should be able to automatically accept and post journal entries from Account
+
+215 Payable, Accounts Receivable, etc.
+
+Should be able to enter description for each detail line of a journal
+
+Should not be able to post balances without an associated transaction
+
+LL
+
+216 | Should have unique number for each journal entry
+217 =| Should prevent duplicate posting to the same account
+
+Should be able to check before a period close that all the vouchers have been authorized and posted and Should
+218 | give a warning if some unauthorized /un-posted voucher remains in the system
+219 | Should ensure at year-end close that all entries are in balance and that all periods have been closed
+
+Should be able to automatically post accrual/reversal entries after closing Should automatically roll-up detail
+220 | accounts to summary accounts
+221 | Should be abie to calculate and maintain current, prior, and previous year comparative information
+
+———
+
+--- Page 52 (OCR fallback) ---
+223
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Should be able to generate Cash Payment vouchers based on these settlement expenses
+
+224
+
+225
+
+226
+
++
+
+Should be able to maintain Bank required formats for Employee payment advice
+
+Should be able to generate unlimited number of financial reports such as trial balance, profit & loss account,
+balance sheet (including schedules thereto), income statement, supporting schedule, cash flow, value
+information required in the notes to accounts as per Ind AS for each location (e.g., branch, segments,) as well as
+
+the company as a whole, inventory (balance stock, aging, project stock) and other specific account analysis
+
+Should be able to perform statistical calculations such as percent to total, or other statistical analysis of
+
+accounts
+
+227
+
+Should be able to specify the contents of each column with no restriction i.e, current month, current budget,
+
+year to date, budget to date, last year to date
+
+228
+229
+
+Should be able to capture petty cash transactions in different locations on areal time basis, Support specifying
+
+limits for maximum payments in a single petty cash voucher and prepare petty cash register
+
+Should be able to add and maintain the cheque book No. issued by the bank
+
+230 | Should have provision for classification of expenses, grouping at various levels, grouping at various criteria
+
+238
+
+231 Should provide for capturing expenses based on activities
+232 | Should provide comparisons across periods and automatically analyse variances
+Should take depreciation entries from the fixed assets module and allocate depreciation to multiple levels up to
+
+233 | the cost centre/unit defined
+234 | Should allow for multiple cycles of allocating overheads, iterative allocation and multiple basis for allocation
+235 | Should be possible to generate reports which segregate between direct and allocated expenses
+
+| The system should provide for budgeting at a level which may be the profit-centre (at the lowest level) or any
+236 | consolidation level of profit centres
+
+237 | Depreciation budgets and grants and finance charges
+
+In addition to the profit-centre budgets, the system should provide for the overhead expense, Capital expense,
+
+The system should provide budgeting based on previous period budgets/ actuals and historic trends and should
+
+have the following:
+
+Functionality to prepare budget for source of fund and application of fund ledger of financial statement
+
+ii | Budget auto Check with actual at department level & Item level
+
+Provide the functionality of budget changes or updates with approvals (multi-level approval)
+
+iv
+
+Project budget functionality
+
+aI
+
+Support to send notifications on reaching certain percentage of monthly budget or quarterly budget or yearly
+
+budget
+
+vi
+
+Support commitment and expenditure budgets for other expense
+
+vil
+
+Provide for closing for balar
+
+No: K-RIDE/FIN/SAP/03/20
+
+JANA
+
+NG
+es. 2
+Page 160 of 235
+
+--- Page 53 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Have budget checking functionality for capital expenditure including asset item invoice, capital expense related
+
+service contract invoices and direct invoices in AP
+
+Support providing the flexibility of overriding transactions which are exceeding budget amounts
+
+|__* Support entering budgets manually by authorized users.
+
+xi Support allowing budget revisions and tracking of the same.
+
+Provide reports on the budget utilization such as budget, actual, committed, available, projections, revised etc.
+
+Asset number, extension number, Asset Description, service date, Asset location, Asset category, Asset
+classifications (user defined), Procurement (Consultant, PO, invoice, project) information, Depreciation method,
+Insurance Warranty details, Asset disposition date and value, Tax basis by disposal value, Flag assets as
+
+depreciable and non-depreciable and Financial Information viz. Original Cost, YTD Depreciation, Cumulative
+
+xii
+| 239 | The system should maintain the following asset information
+240 Depreciation
+241
+
+Functionality to enter main asset and components capturing with components (sub assets) having different life
+
+242 | Functionality for recording of asset transfers such as inventory to FA and FA to inventory transfers
+243
+
+Functionality to add freight and other expenses, capitalization for fixed assets and charging to Assets.
+
+‘a
+
+Functionality for transfer of asset to inventory for disposal. This would transfer from fixed assets to inventory
+
+Provide for asset disposal and perform the asset retirernent with sale proceeds, cost of removals and profit and
+
+L
+
+244 | Provide for subsequent expense capitalization after asset has been created
+245
+246 | loss entries
+| 247 Functionality to stop asset depreciation when asset is decided to be sold and transferred to inventory
+248 Functionality to calculate revaluation of assets
+249 | Functionality to maintain WIP assets in systern including cost maintenance, transfers from inventory.
+250 Functionality to accumulate the cost as work in progress (WIP) assets
+251 Functionality to not to calculate the depreciation on WIP assets until the assets are capitalized
+252 | Functionality to capitalize wip assets when asset is ready for put to use
+
+253 [ Multiple work order for Project work (CWIP Assets)
+254 | Bifurcation of project work nature wise (revenue or capital in nature)
+~T denafiestion of Project. Whether it is for City Gas distribution project (pipeline laying), Common Carrier,
+255 Dedicated line or CNG, Common Project.
+Functionality to post first material received for project in inventory module. Material should be further issue to
+project code as project expenses and CWIP. Functionality to auto capitalization directly at the time of GRN.
+256 | Functionality to tag assets for project at the time of GRN.
+F The system should provide projects current year's depreciation by cost centre as well as adding a future year's
+257 | capital budget; then projects the future year's depreciation by cost centre
+
+258
+
+a:
+
+Ara
+
+page 161 of 235
+
+208 208
+
+--- Page 54 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+259 | Records the tax cost at the time of the acquisition by using a percentage of the asset cost
+260 Expense account for G/L depreciation
+261
+
+Tracks asset transfers between different locations
+
+2
+
+268
+
+65
+266 | Creates unique asset tag numbers by using tag controls
+267
+
+[+ —
+
+r 262 | Tracks both the book and tax depreciation balance at the date of its transfer
+Provides depreciation (tangible & intangible asset) calculation for monthly/annually (Companies act 2013 &
+263 Income Tax) results for current and future year /pericd
+264 | Assets may be tracked by parent/child relationships a
+
+Assets can be tracked by asset number, description, type, tag number, CITY, SPECIFIC location IN THE OFFICE,
+
+PO, invoice number, or lease. Also, tracking of some assets by employee.
+
+Automatic update of the G/L accounts at end of period (on monthiy basis)
+
+Supports project WIP (work in Progress) (Capitalization) transactions
+
+269 | Ability to process physical count transaction
+
+270 | Workflow capabilities exist for approval routing
+271 Ability to renumber a fixed asset, without losing its historical transactions and information
+
+Depreciation based on different depreciation methods (Straight Line Method is a requirement) and Charge the
+
+2r2 depreciation to cost centres based on the asset movement details
+273 Automatic update of the G/L accounts
+| 274 | Review depreciation expenses
+275 | Ability to calculate depreciation with retroactive beginning date and for future periods
+276 | Ability to restart depreciation of a retired fixed asset after extending its life due to additions or maintenance
+Designates adjustments as amortizations or expenses to cost, depreciation method, production capacity, or
+277 | salvage value
+278 | Maintains up-to-date data on depreciation for a group of assets |
+279 | Multiple asset retirement options based on period, cost, with trade-ins, etc.
+280 | Allow Retirement functionality such as
+i | Fully retired
+ii _[ Partially retired
+iii Lt Retire by cost
+iv suspend depreciation for period or multiple periods
+281 | Allow Flexible asset depreciation calendars |
+282 | Depreciation may be calculated year-to-date or period-by-period
+283 User defined depreciation rates OR can be rules-based.
+284 | User-defined prorate conventions and retirement conventions
+285 Standard and user-defined depreciation calculations
+286 Straight-line, declining balance, sum of year's digits, units of production, and flat rate depreciation methods etc.
+
+z
+
+--- Page 55 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Allow to conduct asset transactions and reconciliations among multiple companies and/or divisions
+
+Flexible parameters for depreciation books
+
+Any number of assets can be listed in depreciation books
+
+Any number of fiscal periods or calendars can be listed in depreciation books
+
+Reports transfers between company and divisions in individual reports and consolidated reports
+
+Enters and tracks expensed items for property control
+Automatic end-of-period updates to G/L
+Year wise receipt & utilization of funds (Consolidated)
+Estimates for funds & expenditures as on date / year
+Summary of expenditure on Projects
+Head wise breakup of actual expenditure incurred on projects during the year
+Month wise / Year wise expenditure status with percentage
+299 | Project Expenditure summary
+300 | Statement of year wise approved outlay
+| 301 | Statement of bonus paid for yearly completion of projects
+302 | Break up of Project Expenditure
+Ability to produce the following financial reports in multiple level and for a user-defined period (for the month,
+303 | year to date), but should not be limited to:
+o schedules or more as per annexure to balance sheet -
+L © Profit and loss account
+o Analysis of Profit and Loss account
+ar Trial Balance
+
+o Cash flow statement
+
+o Notes to the financial accounts (account breakdowns)
+
+o Composite ledger
+
+oe Activity ledger
+|}
+
+o Maintenance ledger
+
+po
+
+o Analysis of operating expenses
+iP Balance sheet
+o Analysis of Balance Sheet
+
+o Expenditure type ledger
++
+
+o Nature of expenditure
+
+o Subsidiary ledgers such as contracts, employees, parties, fixed deposit |
+
+‘To Support providing asset details for asset register like description, asset category, location of the asset,
+employee holding the asset, insurance details on the asset, date on which the asset is capitalized, acquisition
+amount, acquisition year, depreciation for the year, accumulated depreciation, scrap value, put to use date, use
+full life of assets, expiry date of assets & etc.
+
+|
+o Physical Assets invento
+
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: :
+
+/Page 163 of 235
+¢ a)
+
+arn &
+
+--- Page 56 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+| ° Generate detailed CWIP report for the items which are issued for capitalization from inventory
+
+304
+
+305 maturing amount, interest/month, expiry/maturity date
+g ty / piry/ ity
+
+306
+307
+
+308
+309
+
+Should be able to generate exceptional report (e.g.) Debits having credit balance, negative ledgers, negative
+
+stock, overdue receivables, overdue payables)
+
+Support capturing the details of the fixed deposits (FD) such as bank FD number, FD Principal amount,
+
+Support generation of interest accrual entries at the period end for terms deposits or FDs
+
+Provide intimation on expiry of term deposit by way of notification, mail or alert
+
+Interest calculation on bank FD and post accrual entries on quarter ends based on calculated interest by ERP
+
+Reconciliation report of interest credited by bank on FD vs interest calculated by ERP.
+
+Reconciliation of all types: Taxes: Direct (TDS) & Indirect (GST), etc. along with generation of reconciliation
+reports as and when required. Advance Income Tax payable calculation at quarter end and TDS report (salary &
+
+non-salary)
+
+Support calculating and book GST, VAT & TDS from supplier invoices
+
+Functionality to deduct TDS on GST from supplier invoices
+
+Functionality to change the incidence of TDS deduction from invoice booking to making advance payment or
+
+vice versa. Functionality to track the advance given against invoices and adjustment of the same against invoice.
+
+Functionality to deduct TDS either at the time of invoice booking and/or at the time of making advance
+
+314 payment
+| 315 | System should be able to automatically generate TDS challans
+
+316 | System should be able to generate E-TDS returns
+
+317 _| System should be able to automatically generate TDS certificates at predefined intervals
+Provide for audit trail for changes in system for example changes in supplier invoices, supplier payments,
+
+318 | customer invoices, customer receipts etc.
+
+319 | Functionality to calculate moving average price & standard price of material as per Indian accounting IND-AS
+
+320 | Provide different basis for cost allocations such as based on area, value, quantity etc.
+Support generating debit note with or without reference to Purchase order
+The scanned copies of submitted bills and other documents shall be kept with
+
+321 | high standards of security for record-keeping and audit. |
+Support posting, tracking and ageing of Security deposit, Bank Guarantee and Earnest money deposit from
+
+322 | supplier.
+
+323 | Provide vendor balance confirmation as per required formats
+
+5. Quality Management
+
+Ss. No
+
+| Functional Requirement Specifications
+
+1
+
+fa)
+
+No: K-RIDE/FIN/SAP/03/202.
+
+Facility to include Quali Be aeecstlons on Purchase Orders (to be pick om Tegan
+leis E(coane)e
+
+Page 164 of 235
+
+zl\
+
+--- Page 57 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+Ability to include Vendor Number, Quality Test Results and other user defined details with Goods Receint Note
+
+| 2
+
+3 Ability to configure items - requiring quality check / quality check not required
+
+4 Ability to specify whether items in the indent are proprietary or not and accordingly link proprietary certificate
+
+for proprietary items (same is true for Quality inspection specific items and relevant quality certificate)
+
+K RIDE: FIN: ERP-SAP/S-4 HANA
+Page 165 of 23
+9. E Z
+
+ce
+
+No: K-RIDE/FIN/SAP/03/20
+
+€
+er)
+>
+ee
+
+5]
+
+4
+
+--- Page 58 (OCR fallback) ---
+No: K-RIDE/FIN/SAP/03/2022 K RIDE: FIN: ERP-SAP/S-4 HANA
+
+SECTION VI:
+CONTRACT FOR CONSULTANT'S SERVICES
+
+between
+
+General Manager (Finance),
+K-RIDE (Rail Infrastructure Development Company (Karnataka) Limited),
+
+#8, 1et Floor, Samparka Soudha, Dr. Rajkumar Road, Opposite Orion Mall
+
+Rajajinagar 15* Block, Bengaluru-560010
+Tel +91-9535688982
+
+E-mail: gmfinance@kride.in___
+
+and
+
+[Name of Consultants]
+
+No: K-RIDE/FIN/SAP/03/2022 ANA
+Page 166 of 235
+Q | %
+
+\ >
+
+ber

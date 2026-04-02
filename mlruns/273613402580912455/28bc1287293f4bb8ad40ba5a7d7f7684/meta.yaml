@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/admin/smartidh3/mlruns/273613402580912455/28bc1287293f4bb8ad40ba5a7d7f7684/artifacts
+end_time: 1764248289621
+entry_point_name: ''
+experiment_id: '273613402580912455'
+lifecycle_stage: active
+run_id: 28bc1287293f4bb8ad40ba5a7d7f7684
+run_name: suave-sloth-865
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764248286195
+status: 3
+tags: []
+user_id: admin
